@@ -1,0 +1,43 @@
+name: Original Destiny C++ documentation
+
+on:
+  push:
+    paths: ['destiny_docs/**', 'include/**', 'src/**', 'tests/**', '.github/workflows/destiny-docs.yml']
+  pull_request:
+    paths: ['destiny_docs/**', 'include/**', 'src/**', 'tests/**', '.github/workflows/destiny-docs.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-reference:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: destiny_docs/requirements.lock
+      - name: Install locked documentation dependencies
+        run: python -m pip install --require-hashes -r destiny_docs/requirements.lock
+      - name: Install checksum-pinned Doxygen
+        run: python -m destiny_docs.bootstrap
+      - name: Test extraction and failure detection
+        run: python -m unittest discover -s destiny_docs/tests -v
+      - name: Reject stale artifacts and validate portable HTML
+        run: python -m destiny_docs check
+      - name: Generate distributable reference
+        run: python -m destiny_docs build
+      - name: Validate delivered reference
+        run: python -m destiny_docs validate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-destiny-cpp-reference
+          path: |
+            build/destiny-docs/html/
+            build/destiny-docs/extraction/doxygen/xml/
+            build/destiny-docs/validation.json
+            build/destiny-docs/check.json
+          if-no-files-found: error

@@ -1,0 +1,591 @@
+{
+  "accounted_doxygen_warnings": 10,
+  "behavioral_completeness_claimed": false,
+  "compiler_resolved": false,
+  "counts_by_kind": {
+    "ambiguous_declaration": 1,
+    "class": 52,
+    "concept": 0,
+    "constructor": 61,
+    "destructor": 17,
+    "directive": 36,
+    "enum": 7,
+    "enumerator": 56,
+    "explicit_instantiation": 0,
+    "field": 284,
+    "friend": 14,
+    "function": 29,
+    "include": 234,
+    "lambda": 10,
+    "linkage": 2,
+    "local": 2040,
+    "macro_definition": 75,
+    "macro_undef": 1,
+    "macro_use": 1171,
+    "method": 809,
+    "namespace": 1,
+    "operator": 47,
+    "parameter": 1744,
+    "struct": 18,
+    "template": 0,
+    "template_parameter": 0,
+    "test": 74,
+    "typedef": 36,
+    "union": 0,
+    "using": 3,
+    "variable": 74
+  },
+  "files": [
+    {
+      "census_sha256": "961140d0d2245dcb291abe6ac7810ee85894135a17dee19e24d374351dba5f2a",
+      "emitted_occurrences": 16,
+      "expected_occurrences": 16,
+      "path": "include/IEveBallpark.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "fe5c465d9f5ef3676be9428fab5e29f56518435751a91ae69845783c85393038",
+      "emitted_occurrences": 7,
+      "expected_occurrences": 7,
+      "path": "include/IEveReferencePoint.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "f0458c1a56ea2fa94b0b932dcff14206cdbe10ab999dec5f57cbd1b106b44572",
+      "emitted_occurrences": 18,
+      "expected_occurrences": 18,
+      "path": "src/AABB.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "b59f26f5be535250ca34af12ce3cc90fab08f12f7e26240f9760853215194bc3",
+      "emitted_occurrences": 18,
+      "expected_occurrences": 18,
+      "path": "src/AABB.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "58a0c80781c82b0440915c41e4ce83c9472a36324f55ba1e55ee880b87b5b9f9",
+      "emitted_occurrences": 485,
+      "expected_occurrences": 485,
+      "path": "src/Ball.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "d12b4e0b3e97674ea9115a5b419c2e4f3f536e835bc19cc227892134737a2eaa",
+      "emitted_occurrences": 334,
+      "expected_occurrences": 334,
+      "path": "src/Ball.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "1629d56d181644aa2c866aad1c6baafbd24bca713ad2255560cd61d856013e99",
+      "emitted_occurrences": 81,
+      "expected_occurrences": 81,
+      "path": "src/Ball_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "435305f878a974347d898168a13fcc0e0c501126523000209b4daf1ff30f5c0e",
+      "emitted_occurrences": 1413,
+      "expected_occurrences": 1413,
+      "path": "src/Ballpark.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "9b97d770d57a54dc9204e469229dfcdbd2080067edf423e589b960e931b981b4",
+      "emitted_occurrences": 796,
+      "expected_occurrences": 796,
+      "path": "src/Ballpark.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "6193a10dea89424e9e596842ba1d95754d90a0245e6b280d50393d349f2ef502",
+      "emitted_occurrences": 110,
+      "expected_occurrences": 110,
+      "path": "src/Ballpark_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "2c6dd676bc7803c8d0f673c421007b9f771c6cb535e172d4e8efa532fb65c04d",
+      "emitted_occurrences": 57,
+      "expected_occurrences": 57,
+      "path": "src/Box.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "e55b340574532d12ca92abaabd1c4f9be29205244f2209920b1212bbe039f49c",
+      "emitted_occurrences": 47,
+      "expected_occurrences": 47,
+      "path": "src/Box.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "da33ed0558e4bdb83d1b18d0022670ce10f734b00e65501b0fa017779d56e576",
+      "emitted_occurrences": 94,
+      "expected_occurrences": 94,
+      "path": "src/BoxShape.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "831d141ec1a4e4e069513e762e0db2de1e2792b50f0c78514c436d1182b8240a",
+      "emitted_occurrences": 71,
+      "expected_occurrences": 71,
+      "path": "src/BoxShape.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "084282a84755918eb3baf46286eb87e18e0964333d0a046edde89ed37b01ab50",
+      "emitted_occurrences": 125,
+      "expected_occurrences": 125,
+      "path": "src/Capsule.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "8dd8e76056a8e5e5722e3a9ed4dfb60d3343008151d9cab05bd725d2469df26b",
+      "emitted_occurrences": 50,
+      "expected_occurrences": 50,
+      "path": "src/Capsule.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "bda9f3dd2f3dfeed31c077ff0265fcb5bf35bd96c7e4b1dad8927564c890e5ef",
+      "emitted_occurrences": 18,
+      "expected_occurrences": 18,
+      "path": "src/Capsule_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "0205415f5b1943436ff80931cdeda425ac8aaac173de5f4d7fae5fee634a5e95",
+      "emitted_occurrences": 61,
+      "expected_occurrences": 61,
+      "path": "src/Collision.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "8b252873aaeacea385b025cda9b4ee6c89805213f89472f967e7504af2a31a14",
+      "emitted_occurrences": 40,
+      "expected_occurrences": 40,
+      "path": "src/Collision.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "68f9f547ddf585d6dcdfcc4dda42b8ffccf5c312dec6bd32dd8ed711b2bb4299",
+      "emitted_occurrences": 42,
+      "expected_occurrences": 42,
+      "path": "src/CollisionBallProperties.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "7ad69ec9303ad10e1dab37771bf0b6044581d86dad2c5f802a578e44a102bed0",
+      "emitted_occurrences": 35,
+      "expected_occurrences": 35,
+      "path": "src/CollisionBallProperties.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "cb84e1ddd59659d776085071f73ff8bade280aa30d3b7f4de6f23528bdd2ddda",
+      "emitted_occurrences": 3,
+      "expected_occurrences": 3,
+      "path": "src/CollisionStructures.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "2ae119d94f94374ec5002cfab80553bc7460b90f3e9414573c815ef827bb32e6",
+      "emitted_occurrences": 24,
+      "expected_occurrences": 24,
+      "path": "src/CollisionStructures.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "aa9b38444ec0a228831eeb2afba7d21268929b67e9fe7e1b83a739fae2dde9fb",
+      "emitted_occurrences": 40,
+      "expected_occurrences": 40,
+      "path": "src/DstConstants.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "cd62b6f304647acaf79ece2537d268e9c8162ce8c21084985a8356070fee40a7",
+      "emitted_occurrences": 4,
+      "expected_occurrences": 4,
+      "path": "src/IBall.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "bedb3920b90d8e834a620e64eea9ddd0380d5e9b1705830e71e0d014878b669a",
+      "emitted_occurrences": 46,
+      "expected_occurrences": 46,
+      "path": "src/IDstConstants.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "c77fabf5c88864a324952aab9c5e4a44f22ec027e85f0a61aa2d23b97eeb1bed",
+      "emitted_occurrences": 42,
+      "expected_occurrences": 42,
+      "path": "src/MapOfBalls.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "43d4dd04a84b0f673b559fdd2d4e0904baf70186eb0695135ce6fdcb06ca0429",
+      "emitted_occurrences": 10,
+      "expected_occurrences": 10,
+      "path": "src/MapOfLongLongs.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "7aa266d88c6124cc070935cbafda8da1682b57acf87de64c4ade497c50dceaa2",
+      "emitted_occurrences": 10,
+      "expected_occurrences": 10,
+      "path": "src/MiniBall.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "f3be2df521819534e70271dcf0ccf87f3d168d3bb58ebf45d24cafa5d0710a7a",
+      "emitted_occurrences": 18,
+      "expected_occurrences": 18,
+      "path": "src/MiniBall.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "967ffac63cf460121f12149ee73b19650c53d822a7a61fb94049fe192220cb24",
+      "emitted_occurrences": 10,
+      "expected_occurrences": 10,
+      "path": "src/MiniBox.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "5f7422f62b0f8a1e0718dc4f5c25412fab40d9f6837abe7bb4440fc71372e1c1",
+      "emitted_occurrences": 21,
+      "expected_occurrences": 21,
+      "path": "src/MiniBox.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "183af4e473a7fd86ae7650e474640aebb87e81f558b93ec5596d6e2abe793c5c",
+      "emitted_occurrences": 21,
+      "expected_occurrences": 21,
+      "path": "src/MiniBox_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "9313274aa49b660ff934fc572b334a98256766f3aa194835d441433f6781aaf9",
+      "emitted_occurrences": 10,
+      "expected_occurrences": 10,
+      "path": "src/MiniCapsule.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "d1ef19c07ae3bf4932833cb80a6b8e38108a2c8d820b890081392a5f9f57aa6a",
+      "emitted_occurrences": 20,
+      "expected_occurrences": 20,
+      "path": "src/MiniCapsule.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "485f82699b3328966f76bea59c30262e52ef426063c33f94e23dd4ad1a013aea",
+      "emitted_occurrences": 16,
+      "expected_occurrences": 16,
+      "path": "src/MiniCapsule_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "bd62bc344ba6368f28097fcd23ad5110c12a37bd3a1c8ea754cb68a4c7b41f22",
+      "emitted_occurrences": 13,
+      "expected_occurrences": 13,
+      "path": "src/Miniball_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "d665af36131b9ddaa0ff1aaade0be500f844540b1294aab31f68b6425d751db8",
+      "emitted_occurrences": 74,
+      "expected_occurrences": 74,
+      "path": "src/OrientedBox.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "6ab47c26c870eba498c05c04b3419f387fb117e7421165f02536594300d360f2",
+      "emitted_occurrences": 50,
+      "expected_occurrences": 50,
+      "path": "src/OrientedBox.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "aec6355ac396620aeaa7f1174bf4a0cad238b965bd5c61c394cdf5a325079433",
+      "emitted_occurrences": 14,
+      "expected_occurrences": 14,
+      "path": "src/OrientedBox_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "d15b096285de850c37275956c7c2579a8d68d8b542f007a86f3bbc0f187cf089",
+      "emitted_occurrences": 139,
+      "expected_occurrences": 139,
+      "path": "src/Partition.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "ec88c0d30dd9e2090141868f6cbe55275d6e75d5e46c2290f9c636dc4fc76609",
+      "emitted_occurrences": 135,
+      "expected_occurrences": 135,
+      "path": "src/Partition.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "26bbdd232d799ed96b1d141bc418757f6b5e487266858421eb156043260cd1da",
+      "emitted_occurrences": 14,
+      "expected_occurrences": 14,
+      "path": "src/Partition_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "16ca21fa43256a2c36f73b8107ce620b214cd936e8918c26cea46d96ba4bd532",
+      "emitted_occurrences": 3,
+      "expected_occurrences": 3,
+      "path": "src/Partitionable.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "57fd96aa23810617420a74d49b40ba86261f118bc5bfbc4ae86c592ac161e9a4",
+      "emitted_occurrences": 34,
+      "expected_occurrences": 34,
+      "path": "src/Partitionable.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "494092757a6eaf29a35e14441c3e526c39be57db9fe95511b93fc7baacba9b15",
+      "emitted_occurrences": 5,
+      "expected_occurrences": 5,
+      "path": "src/Plane.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "93dd5ecce33c7980eab9cbb39dd1b8c59fea9a9683aa0fe201dfc2260e716bdb",
+      "emitted_occurrences": 8,
+      "expected_occurrences": 8,
+      "path": "src/Plane.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "0931990b70287d8a473d942c30b2f8a720d5c69b37e7dc9de25e22cd71325bb4",
+      "emitted_occurrences": 38,
+      "expected_occurrences": 38,
+      "path": "src/Quaternion.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "bd27ff87a0b1b05ca4b8d3bf10370b5e737f93e0cd3c578bdd70483a2c3b8ad0",
+      "emitted_occurrences": 16,
+      "expected_occurrences": 16,
+      "path": "src/Random.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "f332c2d2986b7b9944db5dc0b09576656e9c3e796832ae1ea3b1187a6ba1df2a",
+      "emitted_occurrences": 11,
+      "expected_occurrences": 11,
+      "path": "src/Random.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "f51767f82e11fb46cf9578e37d2d4cbfd0d7c0b4ea7c6287b0e5717343b6c0f8",
+      "emitted_occurrences": 21,
+      "expected_occurrences": 21,
+      "path": "src/Settings.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "0635ac97ce9b6775b20e769ad7fdb0184ecabc7911c911bbc6541f3c83ded41d",
+      "emitted_occurrences": 35,
+      "expected_occurrences": 35,
+      "path": "src/Settings.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "7e9dd5a4c7bfb9283b66cc5fc2d9413956981d23dc3286eee4b3577baba9b903",
+      "emitted_occurrences": 24,
+      "expected_occurrences": 24,
+      "path": "src/Settings_Blue.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "a8902570523a3d109f5e69898b104e1d02de76db36f8644e1934d0466db1cff6",
+      "emitted_occurrences": 20,
+      "expected_occurrences": 20,
+      "path": "src/SortedSets.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "372535a27fc35b6d7df03a7ece64bc34c9b8a6f469c41a0737910a1390f834fd",
+      "emitted_occurrences": 14,
+      "expected_occurrences": 14,
+      "path": "src/StaticCollidable.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "64fbb28183fd0945e28f62ccee2cd31fd5d8168ae177fa83a6daa34a924356c4",
+      "emitted_occurrences": 25,
+      "expected_occurrences": 25,
+      "path": "src/StaticCollidable.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "c9da9c0e25a934c6f56aba176b950f7fd3f4a96288c2b53e236961bdded8d6e8",
+      "emitted_occurrences": 11,
+      "expected_occurrences": 11,
+      "path": "src/StdAfx.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "54c327c9dc38b00b8908db405a9c647babdd85aa9d89eca4b92b16c735beb78b",
+      "emitted_occurrences": 17,
+      "expected_occurrences": 17,
+      "path": "src/StdAfx.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "463747f086c17225e1b9d85019b8dfe58386e38bce28bc887695659735fc4051",
+      "emitted_occurrences": 1059,
+      "expected_occurrences": 1059,
+      "path": "src/Thunkers.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "4cc31508208169efd96bf467abcdf0a799b7da33706819b06259de609e0273ac",
+      "emitted_occurrences": 44,
+      "expected_occurrences": 44,
+      "path": "src/Triangle.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "babe3e5c4dcba80a4d972392ffa2f92b88b814952fad332548949dbb82ca4b4e",
+      "emitted_occurrences": 15,
+      "expected_occurrences": 15,
+      "path": "src/Triangle.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "fbf32268959b714ff553821857cca08c3ea9802439350380ff44bee92a6ca2e5",
+      "emitted_occurrences": 77,
+      "expected_occurrences": 77,
+      "path": "src/Vector3d.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "010b4d59057ec1a93ba4afc0d85ed95c8d64da5aafaf1eeba37d768f099c5f46",
+      "emitted_occurrences": 9,
+      "expected_occurrences": 9,
+      "path": "src/autoversion.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "05f833e246817145369a90cd5ca8eeadd27dcb9a33c5c026e8ef7182b1c4a854",
+      "emitted_occurrences": 47,
+      "expected_occurrences": 47,
+      "path": "src/destiny.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "63eaa418cd14863b81a653bcf3024276ed6678bc36807bc02299449013dcc5e5",
+      "emitted_occurrences": 10,
+      "expected_occurrences": 10,
+      "path": "src/destinyId.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "abaeaf8c6a24baad4d6f2d0f58761a9e01cb4553de1688bfbe024928856fb67c",
+      "emitted_occurrences": 5,
+      "expected_occurrences": 5,
+      "path": "src/resource.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "9063d9d659a25b13cad2906484e3b4c8b934f2edcaa29835806ca6b78cc61b20",
+      "emitted_occurrences": 9,
+      "expected_occurrences": 9,
+      "path": "src/version.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "fe22a6872b35bea70b5ba49a196de13928308ef492ff243154b17238f4a47c8c",
+      "emitted_occurrences": 1,
+      "expected_occurrences": 1,
+      "path": "tests/StdAfx.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "608e80de0f6c084a9f1ff46304600cf4c841df2af434531c5d6f61da957cb202",
+      "emitted_occurrences": 28,
+      "expected_occurrences": 28,
+      "path": "tests/StdAfx.h",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "9a1e8ebb58f0ed3c8602db21d65c2d2042a464e019f102bd188b7dee9a7c175d",
+      "emitted_occurrences": 99,
+      "expected_occurrences": 99,
+      "path": "tests/TestAABB.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "a1718afef50752ce006f79a581478679c805579262eb96be6d214780adab30c1",
+      "emitted_occurrences": 240,
+      "expected_occurrences": 240,
+      "path": "tests/TestBoxShape.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "fbd0c9f9539067a269196a1ecbd092287c3b621a16cbc805aed3da090cab32f3",
+      "emitted_occurrences": 154,
+      "expected_occurrences": 154,
+      "path": "tests/TestCollision.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "f3e980deb820d9c1a2c922faa630555db040e653d56523ff658ce22e73a64668",
+      "emitted_occurrences": 6,
+      "expected_occurrences": 6,
+      "path": "tests/TestPartition.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "2ebfa64ef53df4fe3a56f69ba3ffba7f84eb89768325f7270e044ef1ce2fbd04",
+      "emitted_occurrences": 8,
+      "expected_occurrences": 8,
+      "path": "tests/TestPlane.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "d268dafd2f793a60648d6bdc6d945e97d6ff5a44cae0d1d298c14dd09a3c0a02",
+      "emitted_occurrences": 123,
+      "expected_occurrences": 123,
+      "path": "tests/TestTriangle.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "dbcfa36425a95d035d72b18172ecb57515bd2e57768701ef778acb43a4b15611",
+      "emitted_occurrences": 22,
+      "expected_occurrences": 22,
+      "path": "tests/TestVector3d.cpp",
+      "unhandled_syntax": 0
+    },
+    {
+      "census_sha256": "28f53401e441ccff79d0795a7e4b309c67b179aa5df98eb86f14bef496db0764",
+      "emitted_occurrences": 6,
+      "expected_occurrences": 6,
+      "path": "tests/destinyTest.cpp",
+      "unhandled_syntax": 0
+    }
+  ],
+  "missing_occurrences": 0,
+  "notice": "Completeness is relative to the pinned source grammar/declarator census and recorded adapters. No preprocessor configuration, dependency expansion or type resolution is implied.",
+  "occurrences": 6896,
+  "schema_version": "1.0.0",
+  "source_files": 77,
+  "source_revision": "114e89fa584f0e1a81eb0a679aabf41af8870072",
+  "status": "COMPLETE_SOURCE_CATALOG",
+  "unaccounted_xml_declarations": 0,
+  "unhandled_syntax": 0,
+  "xml_ambiguous_matches": 0,
+  "xml_documentation_matches": 1087,
+  "xml_external_namespaces": 2
+}

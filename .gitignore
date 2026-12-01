@@ -32,6 +32,7 @@ CMakeUserPresets.json
 
 .cmake-build*
 cmake-build*
+/build/
 
 ### Project ###
 # Ignore folder where we copy dependencies to run benchmarks

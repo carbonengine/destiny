@@ -1,0 +1,529 @@
+{
+  "doxygen": "1.18.0",
+  "files": [
+    {
+      "bytes": 508,
+      "lines": 34,
+      "path": "include/IEveBallpark.h",
+      "sha256": "5dc182b40553fc2f21e0f264331fe3e71975f8470bc031cf8ba49f8fc560ef25"
+    },
+    {
+      "bytes": 298,
+      "lines": 15,
+      "path": "include/IEveReferencePoint.h",
+      "sha256": "04a1ee635807fd0dfdd5f0e5439cebef4e41bbe46155b935fd39446143b023ec"
+    },
+    {
+      "bytes": 1492,
+      "lines": 63,
+      "path": "src/AABB.cpp",
+      "sha256": "46a52de07c56060c49665918e74bfcb7ee59504ef0122a35a5467cb256369113"
+    },
+    {
+      "bytes": 355,
+      "lines": 18,
+      "path": "src/AABB.h",
+      "sha256": "30c9e27ac95c8109ae978cbd0d31e3d1da42cfca59af7aa5099606994773f24d"
+    },
+    {
+      "bytes": 68300,
+      "lines": 2549,
+      "path": "src/Ball.cpp",
+      "sha256": "cac570282018a3703fc5f08b857140fe6f55de2c30b1267a65a1273fbe12aae4"
+    },
+    {
+      "bytes": 20580,
+      "lines": 608,
+      "path": "src/Ball.h",
+      "sha256": "c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b3"
+    },
+    {
+      "bytes": 13390,
+      "lines": 617,
+      "path": "src/Ball_Blue.cpp",
+      "sha256": "cff5977cfabb09dfc69de51b90470ea5329ea8bc22971dada402f06db9fd018b"
+    },
+    {
+      "bytes": 208413,
+      "lines": 6803,
+      "path": "src/Ballpark.cpp",
+      "sha256": "c8d462d295edbb24567e953bce983db8d0af791fb9aafb9189fb7ad00fb0162a"
+    },
+    {
+      "bytes": 43364,
+      "lines": 1233,
+      "path": "src/Ballpark.h",
+      "sha256": "2fc7d886c089d9e477a36ec635c86305bcfd5d775051fb366ab55e9b81117ffb"
+    },
+    {
+      "bytes": 15641,
+      "lines": 756,
+      "path": "src/Ballpark_Blue.cpp",
+      "sha256": "5436575b6391c480894ace92aa4305a12d136d0ed91f569f96642ebd4bc4c338"
+    },
+    {
+      "bytes": 7126,
+      "lines": 282,
+      "path": "src/Box.cpp",
+      "sha256": "d72b01c8fc00bb5ac0381c7936fa698a57231812995a3becedba0d2efe4e0fd8"
+    },
+    {
+      "bytes": 1476,
+      "lines": 73,
+      "path": "src/Box.h",
+      "sha256": "c12df62ee09a04437da7edb073cd86c71d67d4d3863c26fc103117f6ce97cecd"
+    },
+    {
+      "bytes": 8953,
+      "lines": 306,
+      "path": "src/BoxShape.cpp",
+      "sha256": "56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c19535"
+    },
+    {
+      "bytes": 1700,
+      "lines": 68,
+      "path": "src/BoxShape.h",
+      "sha256": "b79b21412f0d2958f220d0090ff902ef156a29ba6fc323ebb343c47a2d458603"
+    },
+    {
+      "bytes": 15092,
+      "lines": 581,
+      "path": "src/Capsule.cpp",
+      "sha256": "9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7dac"
+    },
+    {
+      "bytes": 1112,
+      "lines": 33,
+      "path": "src/Capsule.h",
+      "sha256": "42295c4d67f46395a3aeae761e735183e7c368e881b78e0e9373cf20e7267df1"
+    },
+    {
+      "bytes": 1405,
+      "lines": 28,
+      "path": "src/Capsule_Blue.cpp",
+      "sha256": "945953e5b7e5d4ca9454a29b4cd72c95e49c2629b194e07bfb2897c3c6cab4a0"
+    },
+    {
+      "bytes": 4070,
+      "lines": 159,
+      "path": "src/Collision.cpp",
+      "sha256": "0c10833be7e92783d04ba7e74873dcca06637c178a7139c80c6695c76dc774fb"
+    },
+    {
+      "bytes": 2271,
+      "lines": 46,
+      "path": "src/Collision.h",
+      "sha256": "6ccc852b58dc3558d5a64b24383ed559b1b5008b1e92e434d2b993d2961f5679"
+    },
+    {
+      "bytes": 7716,
+      "lines": 260,
+      "path": "src/CollisionBallProperties.cpp",
+      "sha256": "d34bbd39972304abfd5d7f205a281dca01ca5942c2601cc05c68f00a73935097"
+    },
+    {
+      "bytes": 2933,
+      "lines": 78,
+      "path": "src/CollisionBallProperties.h",
+      "sha256": "3dac15d8d5999e10b4df0ed0c8c098170eb188ba9037805b1b2cdf27bd5790d2"
+    },
+    {
+      "bytes": 268,
+      "lines": 19,
+      "path": "src/CollisionStructures.cpp",
+      "sha256": "3393b69d26ba10ae1411d49739d3af02b4c92bccbc9a4cd2df7fe915dd847200"
+    },
+    {
+      "bytes": 1496,
+      "lines": 47,
+      "path": "src/CollisionStructures.h",
+      "sha256": "cd6b5985a1b40dd4749fe6a321a4d7cbe1fcc37bb7b8ba2db39da2bd4dd80a26"
+    },
+    {
+      "bytes": 2362,
+      "lines": 130,
+      "path": "src/DstConstants.h",
+      "sha256": "4994095815eb73505e465c0dd1c9f87ac46a7977dfe7453c0c30ac48df085d00"
+    },
+    {
+      "bytes": 137,
+      "lines": 10,
+      "path": "src/IBall.h",
+      "sha256": "0eac9f7c1cf6d715f40116674910c7730ce37e5e87fd64b11aa77e5304523ecf"
+    },
+    {
+      "bytes": 1576,
+      "lines": 82,
+      "path": "src/IDstConstants.h",
+      "sha256": "90d722e6815d83b183a3903fcd9ffc25f1473aeb876f8615c30f0a601a5e27d8"
+    },
+    {
+      "bytes": 2285,
+      "lines": 135,
+      "path": "src/MapOfBalls.h",
+      "sha256": "7751125fe7ca8d4ab70b67618cc20470053089174cf7fb6da8294157888aef3d"
+    },
+    {
+      "bytes": 625,
+      "lines": 29,
+      "path": "src/MapOfLongLongs.h",
+      "sha256": "dcdb36c2741f6b11dddb7b7fcd6c263b00c351c12fb33fdbfe339db208efc085"
+    },
+    {
+      "bytes": 854,
+      "lines": 43,
+      "path": "src/MiniBall.cpp",
+      "sha256": "c8f961b90b1e96c2129e714727a77caf1f7056e221f44d16cbb66d07e3a4ed17"
+    },
+    {
+      "bytes": 453,
+      "lines": 35,
+      "path": "src/MiniBall.h",
+      "sha256": "6844d5089b0a69292c210fdd6bed24e57830a8350854520539a1c98502194a1c"
+    },
+    {
+      "bytes": 956,
+      "lines": 46,
+      "path": "src/MiniBox.cpp",
+      "sha256": "52cb5e758e85c03c2db67dfc4122fa262f6eb7087b10260618c18a96704f9968"
+    },
+    {
+      "bytes": 510,
+      "lines": 38,
+      "path": "src/MiniBox.h",
+      "sha256": "8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6a"
+    },
+    {
+      "bytes": 2753,
+      "lines": 136,
+      "path": "src/MiniBox_Blue.cpp",
+      "sha256": "e95856942d0a01b145e638ce6a0b95de455a504e1d9ff601f46a48c0665890e2"
+    },
+    {
+      "bytes": 958,
+      "lines": 46,
+      "path": "src/MiniCapsule.cpp",
+      "sha256": "6fa84bb53f117d1db10e4457ad0e21a3fef7ebce3200d28c4d079372c1a001cb"
+    },
+    {
+      "bytes": 522,
+      "lines": 37,
+      "path": "src/MiniCapsule.h",
+      "sha256": "cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3d"
+    },
+    {
+      "bytes": 2407,
+      "lines": 102,
+      "path": "src/MiniCapsule_Blue.cpp",
+      "sha256": "9c2161372d4839767a5e17ae7fb239666d6989577bcb4b503897ee2327d6db7c"
+    },
+    {
+      "bytes": 1490,
+      "lines": 72,
+      "path": "src/Miniball_Blue.cpp",
+      "sha256": "6b7b495b1197e6152b01ad55188f97a199a213e4c86426f24fef9706534251fd"
+    },
+    {
+      "bytes": 8230,
+      "lines": 322,
+      "path": "src/OrientedBox.cpp",
+      "sha256": "09e5ddfa96b8056279cb1cdbd6f4f1ad28d2e2dc06fa6a148b6869da46b12933"
+    },
+    {
+      "bytes": 1097,
+      "lines": 39,
+      "path": "src/OrientedBox.h",
+      "sha256": "cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85df"
+    },
+    {
+      "bytes": 681,
+      "lines": 30,
+      "path": "src/OrientedBox_Blue.cpp",
+      "sha256": "788f52bb5a1c467fbacfe2761fc1b945015b1d12b0b2a2f789cb84383181e729"
+    },
+    {
+      "bytes": 18166,
+      "lines": 554,
+      "path": "src/Partition.cpp",
+      "sha256": "ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a44677"
+    },
+    {
+      "bytes": 7146,
+      "lines": 221,
+      "path": "src/Partition.h",
+      "sha256": "31bfaf15eedd3f5bf73d7f661376a06b363457c0b045f38e35517260bdc68398"
+    },
+    {
+      "bytes": 794,
+      "lines": 34,
+      "path": "src/Partition_Blue.cpp",
+      "sha256": "54cea2bb98ba95d4fa2ccdd516e081ba2feded233b0f3b58d14daeb7bf01c8c1"
+    },
+    {
+      "bytes": 271,
+      "lines": 18,
+      "path": "src/Partitionable.cpp",
+      "sha256": "39190aeb458e8bea2aae4ea09d53b9f251338bbf738b116d0538ae6c4dc93fea"
+    },
+    {
+      "bytes": 1111,
+      "lines": 45,
+      "path": "src/Partitionable.h",
+      "sha256": "f7c8d7c6172877c2b8f1873092634508c7d2b2e53ffd83e955bff20f1ffd3785"
+    },
+    {
+      "bytes": 167,
+      "lines": 10,
+      "path": "src/Plane.cpp",
+      "sha256": "5a3a6502829f6ca6fae81f28c79deb0bbb53664db0e9fad04254b8700a317919"
+    },
+    {
+      "bytes": 195,
+      "lines": 16,
+      "path": "src/Plane.h",
+      "sha256": "b97c0af7c16cd94004c8cb3996c81a20cb4bce9b00feb023764a19d51d7ca730"
+    },
+    {
+      "bytes": 1851,
+      "lines": 59,
+      "path": "src/Quaternion.h",
+      "sha256": "a0311a2fbef3d973f6675fcebe718c7be6978aa0a15927a51fc4cf0aa40c64dc"
+    },
+    {
+      "bytes": 1686,
+      "lines": 67,
+      "path": "src/Random.cpp",
+      "sha256": "06e6c6140cdf91964bd2cf034c7ba4545a83b3e4f37599bcd47f8e4067e96f67"
+    },
+    {
+      "bytes": 820,
+      "lines": 33,
+      "path": "src/Random.h",
+      "sha256": "d01fa71d948e5d7c0fe6003ac3ebb1e0b6d71d4afb5fc0605646fd89a3e055b5"
+    },
+    {
+      "bytes": 2586,
+      "lines": 65,
+      "path": "src/Settings.cpp",
+      "sha256": "88db66374e0623b10626fee2c2e5e1acfc97d3b990ae51bd3a17cd99ff5bc9cc"
+    },
+    {
+      "bytes": 1517,
+      "lines": 49,
+      "path": "src/Settings.h",
+      "sha256": "8d6fc829a2620c5f7e3efc073485645a48bd9ca9bc183210eca60b2ea5ecfdf8"
+    },
+    {
+      "bytes": 2129,
+      "lines": 66,
+      "path": "src/Settings_Blue.cpp",
+      "sha256": "7d0bceba8440594504a9d972a1b0e8c6b4255602fe4525ff790e68bb87a1d553"
+    },
+    {
+      "bytes": 678,
+      "lines": 33,
+      "path": "src/SortedSets.h",
+      "sha256": "8d1482f2204b28d7bc16827b460432708d0ef4e36eb95faeae37c88618326cfc"
+    },
+    {
+      "bytes": 1670,
+      "lines": 63,
+      "path": "src/StaticCollidable.cpp",
+      "sha256": "752a22a1adbdca6f60bd2607e4442eb4469729549f9dc8a8612012ab363d374a"
+    },
+    {
+      "bytes": 1722,
+      "lines": 45,
+      "path": "src/StaticCollidable.h",
+      "sha256": "a295866dc809a2237f41de304b270ab79d78f733ba4ca498735616d8c9ee7e84"
+    },
+    {
+      "bytes": 617,
+      "lines": 25,
+      "path": "src/StdAfx.cpp",
+      "sha256": "d41b2f5a079a76ee0a878f727b0e6df521f4bef8d85b185d9e9acdac7281fced"
+    },
+    {
+      "bytes": 1258,
+      "lines": 50,
+      "path": "src/StdAfx.h",
+      "sha256": "899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d7"
+    },
+    {
+      "bytes": 81289,
+      "lines": 3531,
+      "path": "src/Thunkers.cpp",
+      "sha256": "61acb87a22569561e7a608cd7a9a82698145afd2d5a3671365c24372a035ea17"
+    },
+    {
+      "bytes": 1794,
+      "lines": 99,
+      "path": "src/Triangle.cpp",
+      "sha256": "2c64bc0eb39abbc4b9f397174b15ba3828684593b8138a3befeb3c7405cf4809"
+    },
+    {
+      "bytes": 316,
+      "lines": 23,
+      "path": "src/Triangle.h",
+      "sha256": "db9d44e7efbe630b717414e02197331e9a6eebf115d96bea867736f1eda395aa"
+    },
+    {
+      "bytes": 3299,
+      "lines": 89,
+      "path": "src/Vector3d.h",
+      "sha256": "7d74c8349232c6b31f01f3bbac0f5de2a0fc387c98dfa8449fc71b6035b96238"
+    },
+    {
+      "bytes": 567,
+      "lines": 17,
+      "path": "src/autoversion.h",
+      "sha256": "c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d1"
+    },
+    {
+      "bytes": 1738,
+      "lines": 75,
+      "path": "src/destiny.cpp",
+      "sha256": "c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b8"
+    },
+    {
+      "bytes": 360,
+      "lines": 20,
+      "path": "src/destinyId.h",
+      "sha256": "3e9f0ceea6f3f1ab9f847c75f02c17b5498c06a5c320f07f3c72932d81ce1e3e"
+    },
+    {
+      "bytes": 469,
+      "lines": 18,
+      "path": "src/resource.h",
+      "sha256": "cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a73"
+    },
+    {
+      "bytes": 391,
+      "lines": 17,
+      "path": "src/version.h",
+      "sha256": "c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b60"
+    },
+    {
+      "bytes": 50,
+      "lines": 3,
+      "path": "tests/StdAfx.cpp",
+      "sha256": "05520199b2d94026b7264d981f4839fdca2f8b8d7f456d4e21080d9729decd94"
+    },
+    {
+      "bytes": 676,
+      "lines": 35,
+      "path": "tests/StdAfx.h",
+      "sha256": "882772ad14609f85e49cee59dd7e1e86d8860729a5b13f5f00a2d876a4cb8f01"
+    },
+    {
+      "bytes": 3543,
+      "lines": 141,
+      "path": "tests/TestAABB.cpp",
+      "sha256": "f7c7b5333819824115fe4016c6a1cc68204bf2dc40ab063f273c8b13865e991e"
+    },
+    {
+      "bytes": 10027,
+      "lines": 346,
+      "path": "tests/TestBoxShape.cpp",
+      "sha256": "1dbc77986657b9aea70714f3c402ccb1106c2b76e7cc720ee50b472642241090"
+    },
+    {
+      "bytes": 5888,
+      "lines": 214,
+      "path": "tests/TestCollision.cpp",
+      "sha256": "67e2fb2f820eaaedc3ec033db2f2f2c8eb59cdf44dd87787b6e821faec7960d7"
+    },
+    {
+      "bytes": 343,
+      "lines": 13,
+      "path": "tests/TestPartition.cpp",
+      "sha256": "5a79644d159a425515a3464322473e05160c472dc6b65c769c2f2d27440ff8f6"
+    },
+    {
+      "bytes": 233,
+      "lines": 12,
+      "path": "tests/TestPlane.cpp",
+      "sha256": "9db5d1d3abb21b8704bbcebc267b8f6e75933dcba8d359f7f8978cfd94f92417"
+    },
+    {
+      "bytes": 3440,
+      "lines": 151,
+      "path": "tests/TestTriangle.cpp",
+      "sha256": "d83861fc6b46824f3ff5d59196e1e1188c7909a140ad751003949ee28e1c1d92"
+    },
+    {
+      "bytes": 624,
+      "lines": 36,
+      "path": "tests/TestVector3d.cpp",
+      "sha256": "7bf10ccf4a0d05daf45aed07c75de958b4c146f6bb1d1704d3164a02a28e6a7f"
+    },
+    {
+      "bytes": 202,
+      "lines": 12,
+      "path": "tests/destinyTest.cpp",
+      "sha256": "2acd8625eb659f41760e01f9373db26aaace1331ec79b04105eee67d2a1aff9e"
+    }
+  ],
+  "generator_files": {
+    "Doxyfile.in": "2f6cdabdacecfd7e6ab3501d067835ef6774fcf60f79b04786c2e059ce27181a",
+    "__init__.py": "d37f75f1d995db7df9d6c7692c2801b2b9e2f1def034e8cddc0fae9dd15febc3",
+    "__main__.py": "2f962e71b2c121c713e7af9ef9b79e16172fcc98e3040ed00f5a864b569e80a6",
+    "bootstrap.py": "28f70172319dda8a1c5bdeb3bc31df7e097705100946325524510dd23cd53016",
+    "catalog.py": "d7d7177547b3a75ac0223c696ce66901a1ba43f1f2d58352b50d06dbdbdf3ae1",
+    "catalog.schema.json": "029d6c09d2e48558713426ff7d3da7fdb5898882e5e8012fe65edb8285175abd",
+    "census.py": "bc68aa3086ebef121cb6ab9aee7450b3f050ebccec2e69b248433953b5ccf2a8",
+    "doxygen.py": "4902f31078331b58efc4e7eaad4f9c85470355a663c064a7e2b3124f7ac5d4d3",
+    "extract.py": "aa5055f2bd807110ce0b84db0715836a3be976d6c1383507778071d16ff738a8",
+    "inventory.py": "9e0f0a5831796086b06907634be1d35458c0c1a97479539df060717a87685aca",
+    "pipeline.py": "c3ad4b7c988b466dd80a157621bd55462b224957ddafddf3a2dd6c72931c4366",
+    "render.py": "b3df5204f0fe7b963cfafd7cea8a6088ff01c0e24c6a9636c767d47986bc04ad",
+    "requirements.lock": "f6ae8006d2aae4417d4444b2933dbf8401ac36ef5f3f3136a4174d7ff29c39dc",
+    "reuse.json": "a797e8a9b97eeb21f04f33f775a245f4c37a2d149136d59f3c380febf5a3e217",
+    "source-inventory.json": "c042701a0f0ba52dc064b5d9ba1871044ccabf798a95b86ff30bcc8b466863e7",
+    "source/about.md": "3b1bcbb39a60e247b442ce8543e74541ad92c0cd599c265769e940300dd93f3c",
+    "source/conf.py": "94e95871b3ffb072cd1a6bb03979759ae851894d27c69e1783995de63239a1c0",
+    "source/index.rst": "4d3acfd37210d8d05045ff350ab85cf3ca123294494c4eb2ad2b3ff302664308",
+    "syntax.py": "c7518c5b6d5be35096c0acfda253e5e99cdb0c996224c4dd93a382118d620a43",
+    "validation.py": "f77f0af0bc363516341552ab5b9a81648061378324bc7cdedf4116b30013d457"
+  },
+  "packages": {
+    "breathe": "4.36.0",
+    "jsonschema": "4.26.0",
+    "lxml": "6.1.3",
+    "myst-parser": "5.2.0",
+    "sphinx": "9.1.1",
+    "sphinx-rtd-theme": "3.1.0",
+    "tree-sitter": "0.25.2",
+    "tree-sitter-cpp": "0.23.4"
+  },
+  "python": "3.12",
+  "schema_version": "1.0.0",
+  "source_manifest_sha256": "d9817472cb8535f4cfc4f21c084087b127e9fa6bd05a648c5914a0eaa681f2b5",
+  "source_revision": "114e89fa584f0e1a81eb0a679aabf41af8870072",
+  "trinity_reuse": {
+    "adaptation": "Doxyfile and Sphinx configuration adapted; index replaced; Trinity rendering guides excluded.",
+    "files": [
+      {
+        "path": "trinity_docs/Doxyfile.in",
+        "sha256": "52cadd412a9160eed6bc8ea47ff546c1d318d2034701fc6fad81024c541d9dce"
+      },
+      {
+        "path": "trinity_docs/source/conf.py",
+        "sha256": "7b235a8561305ef161fc99853e8382c3e8da1b6f9f87729bf79a14f6fd68d8ee"
+      },
+      {
+        "path": "trinity_docs/source/eve/generic-pp-effects.rst",
+        "sha256": "90ccfd3acbbb6851fa748ed6503214eb15087528a6ac91b9b64667050f081ff7"
+      },
+      {
+        "path": "trinity_docs/source/eve/modular-assembly.rst",
+        "sha256": "353699b2ba6dbf521430fbfee28d5cd2ce833357ae0744eeb8cb47bc8772f633"
+      },
+      {
+        "path": "trinity_docs/source/index.rst",
+        "sha256": "a667cb016eb3a4877efe66a67d5c88ff44801ccb37ad0fe03722281f2fbdd76a"
+      }
+    ],
+    "origin": "supplied trinity_docs starter"
+  }
+}
