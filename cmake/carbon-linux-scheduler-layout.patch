@@ -1,0 +1,9 @@
+diff --git a/linux-overlay-ports/carbon-scheduler/portfile.cmake b/linux-overlay-ports/carbon-scheduler/portfile.cmake
+--- a/linux-overlay-ports/carbon-scheduler/portfile.cmake
++++ b/linux-overlay-ports/carbon-scheduler/portfile.cmake
+@@ -18,4 +18,4 @@
+-vcpkg_cmake_config_fixup()
++vcpkg_cmake_config_fixup(TOOLS_PATH bin)
+ set(BUILD_PATHS
+   "${CURRENT_PACKAGES_DIR}/bin/*.dll"
+   "${CURRENT_PACKAGES_DIR}/debug/bin/*.dll"

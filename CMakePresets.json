@@ -172,6 +172,24 @@
         "VCPKG_TARGET_TRIPLET": "x64-osx-trinitydev",
         "VCPKG_HOST_TRIPLET": "x64-osx-trinitydev"
       }
+    },
+    {
+      "name": "x64-linux-release",
+      "displayName": "Linux x64 Release",
+      "inherits": "common",
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Linux"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "VCPKG_TARGET_TRIPLET": "x64-linux-release",
+        "VCPKG_HOST_TRIPLET": "x64-linux-release",
+        "VCPKG_OVERLAY_PORTS": "${sourceDir}/build/carbon-linux/linux-overlay-ports",
+        "VCPKG_OVERLAY_TRIPLETS": "${sourceDir}/build/carbon-linux/vcpkg-registry/triplets",
+        "VCPKG_CHAINLOAD_TOOLCHAIN_FILE": "${sourceDir}/build/carbon-linux/vcpkg-registry/toolchains/x64-linux-carbon.cmake"
+      }
     }
   ]
 }
