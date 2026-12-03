@@ -574,7 +574,17 @@ fn e2e(endpoint: Option<&str>, reference_image: &str) -> Result<()> {
 }
 
 // Keep prior local evidence separate. A failed stage cannot publish an old success report.
-fn start_evidence(dir: &Path) -> Result<File> {
+struct EvidenceGuard(File);
+
+impl Drop for EvidenceGuard {
+    fn drop(&mut self) {
+        if let Err(error) = self.0.unlock() {
+            eprintln!("shadow evidence lock release failed: {error}");
+        }
+    }
+}
+
+fn start_evidence(dir: &Path) -> Result<EvidenceGuard> {
     fs::create_dir_all(dir)?;
     let lock = File::options()
         .create(true)
@@ -583,6 +593,7 @@ fn start_evidence(dir: &Path) -> Result<File> {
         .open(dir.join(".workflow-lock"))?;
     lock.try_lock()
         .map_err(|e| fail(format!("cannot own this checkout's shadow evidence: {e}")))?;
+    let evidence_guard = EvidenceGuard(lock);
     let stamp = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
     let previous = dir.join("history").join(stamp.to_string());
     for entry in fs::read_dir(dir)? {
@@ -608,7 +619,7 @@ fn start_evidence(dir: &Path) -> Result<File> {
             fs::rename(&path, previous.join(name))?;
         }
     }
-    Ok(lock)
+    Ok(evidence_guard)
 }
 
 pub fn differential() -> Result<()> {
@@ -766,7 +777,9 @@ mod tests {
             fs::read(old.join("promotion-v1.json")).unwrap(),
             b"earlier attempt"
         );
+        let _duplicate = guard.0.try_clone().unwrap();
         drop(guard);
-        assert!(start_evidence(root.path()).is_ok());
+        start_evidence(root.path())
+            .expect("failed to reacquire evidence lock after dropping guard");
     }
 }
