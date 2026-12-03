@@ -573,6 +573,18 @@ const Be::ClassInfo* Ballpark::ExposeToBlue()
 		)
 		MAP_METHOD_AS_METHOD
 		(
+			"ConfigureFixedTicks",
+			PyConfigureFixedTicks,
+			"Sets the interval on a new, externally clocked park"
+		)
+		MAP_METHOD_AS_METHOD
+		(
+			"StepFixedTick",
+			PyStepFixedTick,
+			"Advances exactly one native step without the wall clock"
+		)
+		MAP_METHOD_AS_METHOD
+		(
 		    "GetBallIdsInRange",
 			PyGetBallIdsInRange,
 			"Get all ball ids within range of given ball"

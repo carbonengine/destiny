@@ -24,9 +24,15 @@ class Actions(object):
         """
         self._park = park
         self._system_history = []
+        self._shadow_native_call = None
         self.on_ball_made_global = Signal()
         self.on_add_to_system_history = Signal()
         self._stamp_for_system = self._get_initial_stamp_for_system()
+
+    def _call_native(self, action, native_method, *args):
+        if self._shadow_native_call is not None:
+            return self._shadow_native_call(action, native_method, *args)
+        return native_method(*args)
 
     def _get_initial_stamp_for_system(self):
         if self._park.currentTime == 0:
@@ -335,7 +341,7 @@ class Actions(object):
         :param src_id: The ball which is no longer global.
         :type src_id: int
         """
-        self._park.SetBallGlobal(src_id, False)
+        self._call_native("SetBallGlobal", self._park.SetBallGlobal, src_id, False)
         if src_id not in self._park.balls:
             logger.error("Attempted to make ball local, but it's not in the park %s", src_id)
             return
@@ -357,7 +363,7 @@ class Actions(object):
         :param src_id: The ball to make global
         :type src_id: int.
         """
-        self._park.SetBallGlobal(src_id, True)
+        self._call_native("SetBallGlobal", self._park.SetBallGlobal, src_id, True)
         self.add_ball_to_client_parks(src_id)
         self.on_ball_made_global(src_id)
 
@@ -379,7 +385,7 @@ class Actions(object):
         if ball.isGlobal:
             # Need to notify all interactive bubbles of this removal
             self._notify_remove_global_ball(src_id)
-        self._park._parent_RemoveBall(src_id)
+        self._call_native("RemoveBall", self._park._parent_RemoveBall, src_id)
 
     def _notify_remove_global_ball(self, src_id):
         self._add_to_system_history(

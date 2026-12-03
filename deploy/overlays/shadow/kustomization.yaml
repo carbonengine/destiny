@@ -1,0 +1,28 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: destiny-shadow
+resources:
+  - ../../base
+  - namespace.yaml
+configMapGenerator:
+  - name: destiny-routing
+    literals:
+      - replicationTarget=http://destiny-replication.destiny-shadow.svc.cluster.local:50051
+replicas:
+  - name: destiny-matchmaker
+    count: 1
+  - name: destiny-replication
+    count: 1
+patches:
+  - target:
+      group: autoscaling.agones.dev
+      version: v1
+      kind: FleetAutoscaler
+      name: destiny-simulation
+    patch: |-
+      - op: replace
+        path: /spec/policy/buffer/minReplicas
+        value: 3
+      - op: replace
+        path: /spec/policy/buffer/maxReplicas
+        value: 6

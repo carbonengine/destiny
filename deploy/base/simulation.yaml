@@ -1,0 +1,96 @@
+apiVersion: agones.dev/v1
+kind: Fleet
+metadata:
+  name: destiny-simulation
+spec:
+  scheduling: Packed
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  template:
+    spec:
+      container: simulation
+      ports:
+        - name: grpc
+          portPolicy: None
+          containerPort: 50051
+          protocol: TCP
+      health:
+        initialDelaySeconds: 30
+        periodSeconds: 5
+        failureThreshold: 3
+      template:
+        metadata:
+          labels:
+            app.kubernetes.io/name: destiny
+            app.kubernetes.io/component: simulation
+        spec:
+          terminationGracePeriodSeconds: 30
+          securityContext:
+            seccompProfile:
+              type: RuntimeDefault
+          containers:
+            - name: simulation
+              image: destiny-services:local
+              imagePullPolicy: IfNotPresent
+              securityContext:
+                runAsNonRoot: true
+                runAsUser: 65532
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: [ALL]
+              env:
+                - name: DESTINY_ROLE
+                  value: simulation
+                - name: DESTINY_HTTP_PORT
+                  value: "8081"
+                - name: DATABASE_URL
+                  valueFrom:
+                    secretKeyRef:
+                      name: destiny-secrets
+                      key: DATABASE_URL
+                - name: DESTINY_CREDENTIALS_FILE
+                  value: /var/run/destiny/credentials.json
+              ports:
+                - name: http
+                  containerPort: 8081
+              readinessProbe:
+                httpGet:
+                  path: /readyz
+                  port: http
+              livenessProbe:
+                httpGet:
+                  path: /livez
+                  port: http
+              resources:
+                requests:
+                  cpu: 250m
+                  memory: 128Mi
+                limits:
+                  memory: 512Mi
+              volumeMounts:
+                - name: credentials
+                  mountPath: /var/run/destiny
+                  readOnly: true
+          volumes:
+            - name: credentials
+              secret:
+                secretName: destiny-secrets
+                items:
+                  - key: credentials.json
+                    path: credentials.json
+---
+apiVersion: autoscaling.agones.dev/v1
+kind: FleetAutoscaler
+metadata:
+  name: destiny-simulation
+spec:
+  fleetName: destiny-simulation
+  policy:
+    type: Buffer
+    buffer:
+      bufferSize: 2
+      minReplicas: 3
+      maxReplicas: 30

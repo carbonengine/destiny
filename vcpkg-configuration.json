@@ -2,6 +2,7 @@
   "default-registry": {
     "kind": "git",
     "baseline": "242ac6932a9cd2607332969129e9572516f28d65",
+    "reference": "ed403b337098c6dab8fbdf4dfdba9ec89612eb27",
     "repository": "https://github.com/microsoft/vcpkg.git"
   },
   "registries": [
@@ -9,6 +10,7 @@
       "kind": "git",
       "repository": "https://github.com/carbonengine/vcpkg-registry.git",
       "baseline": "f0325d62b39d94fcd91216ba8eb6786ce2c00364",
+      "reference": "6f0b932b3a9859d541d6c9a7a9ad780a1f4da50e",
       "packages": [
         "python3",
         "carbon-*",

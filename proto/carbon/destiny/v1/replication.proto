@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package carbon.destiny.v1;
+
+import "carbon/destiny/v1/ballpark.proto";
+
+service ReplicationService {
+  // A gateway may watch only an authorized ego. Replicas follow the match's
+  // committed tick stream and reevaluate visibility on each complete frame.
+  rpc WatchView(WatchViewRequest) returns (stream WatchViewResponse);
+}
+
+message WatchViewRequest {
+  MatchAuthority authority = 1;
+  BallRef ego = 2; // Required. Authorize this specific live replicated ball.
+  optional uint64 after_tick = 3; // Omit when switching match, epoch or ego.
+}
+
+message WatchViewResponse {
+  TickHeader header = 1;
+  BallRef ego = 2;
+  repeated BallState upserts = 3;
+  // Includes balls that left visibility and balls that were removed from the park.
+  repeated BallRef removals = 4;
+}

@@ -1,0 +1,46 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: destiny-role-smoke
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 360
+  template:
+    spec:
+      automountServiceAccountToken: false
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: smoke
+          image: destiny-services:local
+          imagePullPolicy: Never
+          command: [/opt/destiny-native/bin/destiny-native, --python, /tests/cluster_smoke.py]
+          env:
+            - name: DESTINY_TEST_CREDENTIALS
+              value: /var/run/destiny-test/credentials.json
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: [ALL]
+          volumeMounts:
+            - name: test
+              mountPath: /tests
+              readOnly: true
+            - name: credentials
+              mountPath: /var/run/destiny-test
+              readOnly: true
+      volumes:
+        - name: test
+          configMap:
+            name: destiny-role-smoke
+        - name: credentials
+          secret:
+            secretName: destiny-secrets
+            items:
+              - key: credentials.json
+                path: credentials.json

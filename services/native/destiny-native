@@ -1,0 +1,38 @@
+#!/bin/sh
+set -eu
+
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${DESTINY_NATIVE_BUILD_DIR:-}" ]; then
+    module_dir=$DESTINY_NATIVE_BUILD_DIR
+    dependency_dir=${DESTINY_NATIVE_DEPENDENCY_DIR:-$module_dir/vcpkg_installed/x64-linux-release}
+    python_dir=$here/../../python
+else
+    module_dir=$here/../lib
+    dependency_dir=$here/..
+    python_dir=$here/../python
+fi
+
+exefile=$dependency_dir/tools/carbon-exefile/exefile
+if [ ! -x "$exefile" ] || [ ! -f "$module_dir/_destiny.so" ]; then
+    echo 'Carbon runtime unavailable. Install the native bundle or set DESTINY_NATIVE_BUILD_DIR to a built Linux Release directory.' >&2
+    exit 1
+fi
+
+export LD_LIBRARY_PATH="$dependency_dir/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export PYTHONPATH="$module_dir:$dependency_dir/lib:$dependency_dir/bin:$dependency_dir/lib/python3.12/lib-dynload:$dependency_dir/bin/python:$dependency_dir/lib/python3.12:$python_dir"
+export PYTHONHOME="$dependency_dir"
+export PYTHONHASHSEED=0
+export PYTHONDONTWRITEBYTECODE=1
+export BUILDFLAVOR=release
+
+if [ "${1:-}" = --python ]; then
+    shift
+    if [ "$#" -eq 0 ]; then
+        echo 'A Python script or interpreter arguments must follow --python.' >&2
+        exit 1
+    fi
+    exec "$exefile" /inherit /buildflavor=release /py "$@"
+fi
+
+# Keep native startup diagnostics off the controller's protocol stream, too.
+exec "$exefile" /inherit /buildflavor=release /py "$here/driver.py" "$@" 3>&1 1>&2

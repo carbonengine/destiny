@@ -1,0 +1,5 @@
+images:
+  - group: agones.dev
+    version: v1
+    kind: Fleet
+    path: spec/template/spec/template/spec/containers[]/image

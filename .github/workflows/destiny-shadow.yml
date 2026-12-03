@@ -1,0 +1,320 @@
+name: Destiny shadow comparison
+
+on:
+  pull_request:
+  push:
+    branches: [main, master, distributed-dev]
+  workflow_dispatch:
+    inputs:
+      promote_canary:
+        description: Promote the compared image to the canary environment
+        type: boolean
+        default: false
+      capture_run_id:
+        description: Approved run containing destiny-live-capture-v1
+        type: string
+      capture_sha256:
+        description: Approved SHA-256 of live.ndjson in that artifact
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  acceptance-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check roadmap coverage and the external test driver
+        run: |
+          python tests/e2e/run.py --audit
+          python -m unittest discover -s tests/e2e -p test_runner.py -v
+      - name: Exercise the public comparator with known agreements and divergences
+        run: python tests/e2e/run.py --category shadow_gameplay_comparison --report comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('comparison.json') != ''
+        with:
+          name: destiny-acceptance-comparison
+          path: comparison.json
+
+  differential:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      candidate_id: ${{ steps.images.outputs.candidate_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test capture, replay, and failure handling
+        run: python -m unittest discover -s shadow/tests -v
+      - name: Validate promotion inputs
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          CAPTURE_RUN_ID: ${{ inputs.capture_run_id }}
+          CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH"
+          [[ "$CAPTURE_RUN_ID" =~ ^[0-9]+$ ]]
+          [[ "$CAPTURE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+      - name: Build native reference and candidate service
+        id: images
+        run: |
+          set -euo pipefail
+          docker build --platform linux/amd64 -t destiny-native:ci -f services/native/Dockerfile .
+          docker build --platform linux/amd64 --build-arg NATIVE_IMAGE=destiny-native:ci \
+            -t destiny-services:ci -f services/Dockerfile .
+          printf 'candidate_id=%s\n' "$(docker image inspect -f '{{.Id}}' destiny-services:ci)" >> "$GITHUB_OUTPUT"
+      - name: Test capture through the original server ticker
+        run: |
+          set -euo pipefail
+          mkdir -p build/shadow
+          docker run --rm --network=none --user "$(id -u):$(id -g)" \
+            --volume "$PWD/shadow:/observer/shadow:ro" --volume "$PWD/build/shadow:/evidence" \
+            -e DESTINY_SHADOW_TEST_CAPTURE=/evidence/ticker-integration-v1.ndjson \
+            destiny-native:ci --python /observer/shadow/tests/live_native.py
+      - name: Start isolated manually clocked candidate
+        id: candidate
+        run: |
+          set -euo pipefail
+          docker network create destiny-shadow-ci
+          docker run -d --name destiny-shadow-db --network destiny-shadow-ci \
+            --tmpfs /var/lib/postgresql/data -e POSTGRES_DB=shadow -e POSTGRES_USER=shadow \
+            -e POSTGRES_PASSWORD=shadow postgres:17-bookworm
+          deadline=$((SECONDS + 60))
+          until docker exec destiny-shadow-db pg_isready -q -h 127.0.0.1 -U shadow -d shadow; do
+            (( SECONDS < deadline ))
+            sleep 1
+          done
+          docker run -d --name destiny-shadow-candidate -p 127.0.0.1::8080 \
+            --network destiny-shadow-ci -e DATABASE_URL=postgres://shadow:shadow@destiny-shadow-db:5432/shadow \
+            -e DESTINY_ROLE=shadow -e DESTINY_BIND=0.0.0.0 -e DESTINY_HTTP_PORT=8080 \
+            destiny-services:ci
+          origin="http://$(docker port destiny-shadow-candidate 8080/tcp)"
+          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-connrefused \
+            --retry-delay 1 --retry-max-time 60 "$origin/readyz"
+          printf 'endpoint=%s/shadow/v1/step\n' "$origin" >> "$GITHUB_OUTPUT"
+      - name: Record and mirror the native scenarios
+        env:
+          CANDIDATE_ENDPOINT: ${{ steps.candidate.outputs.endpoint }}
+        run: |
+          set -euo pipefail
+          mkdir -p build/shadow
+          reference="$(python -c 'import json, os; print(json.dumps(["docker", "run", "--rm", "-i", "--network=none", "-v", os.getcwd() + "/shadow:/observer/shadow:ro", "destiny-native:ci", "--python", "/observer/shadow/reference.py"]))')"
+          printf 'DESTINY_REFERENCE_ARGV=%s\n' "$reference" >> "$GITHUB_ENV"
+          for fixture in shadow/scenarios/*.ndjson; do
+            name="${fixture##*/}"
+            test -f "shadow/oracle/v1/$name"
+            python -m shadow mirror "$fixture" "build/shadow/${name%.ndjson}-reference-v1.ndjson" \
+              --reference-command "$reference" --reference-revision "$GITHUB_SHA" \
+              --candidate-http "$CANDIDATE_ENDPOINT" --timeout 20
+          done
+      - name: Replay both runtimes against the pinned monolith observations
+        env:
+          CANDIDATE_ENDPOINT: ${{ steps.candidate.outputs.endpoint }}
+          CANDIDATE_ID: ${{ steps.images.outputs.candidate_id }}
+        run: |
+          set -euo pipefail
+          for capture in shadow/oracle/v1/*.ndjson; do
+            name="${capture##*/}"
+            python -m shadow replay "$capture" --require-source fixture --scenario "shadow/scenarios/$name" \
+              --reference-command "$DESTINY_REFERENCE_ARGV" --candidate-http "$CANDIDATE_ENDPOINT" \
+              --candidate-identity "$CANDIDATE_ID" --repeat 3 --timeout 20 \
+              --report "build/shadow/${name%.ndjson}-differential-v1.json"
+          done
+          python -m shadow replay build/shadow/ticker-integration-v1.ndjson --require-source live \
+            --candidate-http "$CANDIDATE_ENDPOINT" --candidate-identity "$CANDIDATE_ID" \
+            --repeat 3 --timeout 20 --report build/shadow/ticker-integration-differential-v1.json
+      - name: Reject a known divergence committed through Summer
+        run: |
+          set -euo pipefail
+          docker run -d --name destiny-shadow-faulty -p 127.0.0.1::8080 --network destiny-shadow-ci \
+            --volume "$PWD/shadow/tests:/observer:ro" -e DESTINY_NATIVE_BIN=/observer/fault-native \
+            -e DATABASE_URL=postgres://shadow:shadow@destiny-shadow-db:5432/shadow \
+            -e DESTINY_ROLE=shadow -e DESTINY_BIND=0.0.0.0 -e DESTINY_HTTP_PORT=8080 destiny-services:ci
+          origin="http://$(docker port destiny-shadow-faulty 8080/tcp)"
+          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-connrefused \
+            --retry-delay 1 --retry-max-time 60 "$origin/readyz"
+          status=0
+          python -m shadow replay build/shadow/ordered-reference-v1.ndjson \
+            --candidate-http "$origin/shadow/v1/step" --repeat 1 --timeout 20 \
+            --report build/shadow/unexpected-pass.json 2>build/shadow/expected-divergence.txt || status=$?
+          test "$status" -eq 1
+          test ! -e build/shadow/unexpected-pass.json
+          rg 'candidate tick 2\.ball\[9007199254740993:1\]\.positionM\.x' build/shadow/expected-divergence.txt
+      - uses: azure/setup-kubectl@v4
+        with:
+          version: v1.34.3
+      - name: Exercise all Destiny roles on an ephemeral Agones cluster
+        timeout-minutes: 30
+        env:
+          CANDIDATE_ID: ${{ steps.images.outputs.candidate_id }}
+        run: bash shadow/ci/cluster-smoke.sh "$CANDIDATE_ID" build/shadow/cluster-smoke.txt
+      - name: Run the roadmap against Carbon delivery and the manually clocked candidate
+        env:
+          CANDIDATE_ENDPOINT: ${{ steps.candidate.outputs.endpoint }}
+          DESTINY_E2E_LEGACY_IMAGE: destiny-native:ci
+        run: |
+          set -eu
+          python -c 'import json,os; print(json.dumps({"shadow_candidate_http":os.environ["CANDIDATE_ENDPOINT"]}))' > build/shadow/endpoint.json
+          runner=(python tests/e2e/run.py --profile tests/e2e/legacy/profile.json --profile build/shadow/endpoint.json)
+          status=0
+          "${runner[@]}" --category shadow_interchange_and_integrity --report build/shadow/e2e-interchange.json || status=1
+          "${runner[@]}" --category legacy_update_delivery --report build/shadow/e2e-delivery.json || status=1
+          "${runner[@]}" --name 'test_a_candidate_reader_loads_a_pinned_legacy_full_state*' \
+            --name 'test_translating_an_isolated_scene*' --name 'test_simulating_two_noninteracting_groups*' \
+            --name 'test_replaying_a_session_with_all_ball_ids*' --report build/shadow/e2e-replay.json || status=1
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('build/shadow/e2e-*.json') != ''
+        with:
+          name: destiny-acceptance-runtime
+          path: build/shadow/e2e-*.json
+      - uses: actions/download-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.capture_run_id }}
+          name: destiny-live-capture-v1
+          path: build/approved-capture
+      - name: Gate canary on the approved live capture
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        env:
+          CANDIDATE_ENDPOINT: ${{ steps.candidate.outputs.endpoint }}
+          CANDIDATE_ID: ${{ steps.images.outputs.candidate_id }}
+          CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+        run: |
+          python -m shadow replay build/approved-capture/live.ndjson --require-source live \
+            --capture-sha256 "$CAPTURE_SHA256" --candidate-http "$CANDIDATE_ENDPOINT" \
+            --candidate-identity "$CANDIDATE_ID" --repeat 3 --timeout 20 \
+            --report build/shadow/promotion-v1.json
+      - name: Preserve the verified candidate image
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        run: |
+          set -euo pipefail
+          docker save destiny-services:ci | gzip -1 > build/shadow/candidate.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        with:
+          name: destiny-compared-candidate-v1
+          path: |
+            build/shadow/candidate.tar.gz
+            build/shadow/promotion-v1.json
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: destiny-shadow-fixture-v1
+          path: |
+            build/shadow/*-reference-v1.ndjson
+            build/shadow/*-differential-v1.json
+            build/shadow/expected-divergence.txt
+            build/shadow/cluster-smoke.txt
+          if-no-files-found: error
+          retention-days: 14
+      - name: Remove isolated candidate
+        if: always() && steps.candidate.outcome != 'skipped'
+        run: |
+          docker logs destiny-shadow-candidate || true
+          docker rm --force destiny-shadow-candidate || true
+          docker logs destiny-shadow-faulty || true
+          docker rm --force destiny-shadow-faulty || true
+          docker rm --force destiny-shadow-db || true
+          docker network rm destiny-shadow-ci || true
+
+  canary:
+    needs: [differential, acceptance-contract]
+    if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: destiny-canary
+    concurrency:
+      group: destiny-canary
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      packages: write
+    env:
+      EXPECTED_IMAGE_ID: ${{ needs.differential.outputs.candidate_id }}
+      CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: destiny-compared-candidate-v1
+          path: compared-candidate
+      - name: Verify and publish the compared image
+        id: publish
+        env:
+          REGISTRY_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          jq -e --arg image "$EXPECTED_IMAGE_ID" --arg capture "$CAPTURE_SHA256" \
+            '.version == 1 and .result == "pass" and .runs >= 3 and
+             .capture.source == "live" and .candidate_identity == $image and
+             .capture_sha256 == $capture' compared-candidate/promotion-v1.json > /dev/null
+          docker load --input compared-candidate/candidate.tar.gz
+          test "$(docker image inspect -f '{{.Id}}' destiny-services:ci)" = "$EXPECTED_IMAGE_ID"
+          repository="ghcr.io/${GITHUB_REPOSITORY,,}/destiny-services"
+          image="$repository:$GITHUB_SHA"
+          printf '%s' "$REGISTRY_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag destiny-services:ci "$image"
+          docker push "$image"
+          digest="$(docker image inspect "$image" | jq -er --arg prefix "$repository@" \
+            '.[0].RepoDigests[] | select(startswith($prefix))')"
+          [[ "$digest" =~ @sha256:[a-f0-9]{64}$ ]]
+          printf 'image=%s\n' "$digest" >> "$GITHUB_OUTPUT"
+      - uses: azure/setup-kubectl@v4
+        with:
+          version: v1.34.3
+      - name: Roll out canary by verified digest
+        env:
+          CANARY_KUBECONFIG: ${{ secrets.CANARY_KUBECONFIG }}
+          CANDIDATE_DIGEST: ${{ steps.publish.outputs.image }}
+        run: |
+          set -euo pipefail
+          test -n "$CANARY_KUBECONFIG"
+          umask 077
+          kubeconfig="$(mktemp)"
+          manifest="$(mktemp)"
+          trap 'rm -f -- "$kubeconfig" "$manifest"' EXIT
+          printf '%s' "$CANARY_KUBECONFIG" > "$kubeconfig"
+          export KUBECONFIG="$kubeconfig"
+          kubectl --namespace destiny-canary get secret destiny-secrets > /dev/null
+          kubectl kustomize deploy/overlays/canary > "$manifest"
+          python shadow/pin_image.py "$manifest" "$CANDIDATE_DIGEST"
+          kubectl apply --server-side --dry-run=server -f "$manifest"
+          kubectl apply --server-side -f "$manifest"
+          kubectl --namespace destiny-canary rollout status statefulset/destiny-postgres --timeout=300s
+          kubectl --namespace destiny-canary rollout status deployment/destiny-matchmaker --timeout=300s
+          kubectl --namespace destiny-canary rollout status deployment/destiny-replication --timeout=300s
+          deadline=$((SECONDS + 300))
+          while (( SECONDS < deadline )); do
+            if kubectl --namespace destiny-canary get gameservers.agones.dev \
+              -l agones.dev/fleet=destiny-simulation -o json |
+              jq -e --arg image "$CANDIDATE_DIGEST" 'any(.items[];
+                .status.state == "Ready" and
+                any(.spec.template.spec.containers[]; .name == "simulation" and .image == $image))' > /dev/null; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo 'Canary Fleet did not report a ready GameServer' >&2
+          exit 1

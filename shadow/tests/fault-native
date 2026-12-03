@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+native=${DESTINY_SHADOW_REAL_NATIVE:-/opt/destiny-native/bin/destiny-native}
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$native" --python "$here/fault_native.py"

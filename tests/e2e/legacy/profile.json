@@ -1,0 +1,10 @@
+{
+  "channels": {
+    "legacy": {
+      "argv": ["sh", "{suite}/legacy/run-carbon.sh", "candidate"]
+    },
+    "legacy_reference": {
+      "argv": ["sh", "{suite}/legacy/run-carbon.sh", "reference"]
+    }
+  }
+}

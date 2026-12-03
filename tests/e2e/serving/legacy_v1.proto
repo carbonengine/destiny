@@ -1,0 +1,31 @@
+// Frozen minimal v1 consumer. Field numbers correspond to the public contract.
+// The consumer knows only the original route fields and the motion modes it renders.
+syntax = "proto3";
+package carbon.destiny.v1;
+message MatchAuthority { int64 solar_system_id = 1; string match_id = 2; uint64 epoch = 3; }
+message BallRef { sint64 ball_id = 1; uint64 generation = 2; }
+message Vector3d { double x = 1; double y = 2; double z = 3; }
+enum BallMode { BALL_MODE_UNSPECIFIED = 0; BALL_MODE_GOTO = 1; BALL_MODE_STOP = 3; }
+enum FrameKind { FRAME_KIND_UNSPECIFIED = 0; FRAME_KIND_SNAPSHOT = 1; FRAME_KIND_DELTA = 2; }
+message TickHeader {
+  MatchAuthority authority = 1; uint64 tick = 2; uint32 tick_interval_ms = 3;
+  FrameKind kind = 4; uint32 chunk_index = 5; bool final_chunk = 6;
+}
+message BallState {
+  BallRef ball = 1; Vector3d position_m = 2; Vector3d velocity_mps = 3;
+  float radius_m = 4; BallMode mode = 5;
+}
+message Placement { MatchAuthority authority = 1; string simulation_target = 2; string replication_target = 3; }
+message PlaceTogetherRequest { int64 solar_system_id = 1; repeated string affinity_keys = 2; }
+message PlaceTogetherResponse { Placement placement = 1; }
+message SpawnBall {
+  string affinity_key = 1; optional sint64 object_id = 2; Vector3d position_m = 3; Vector3d velocity_mps = 4;
+  double mass_kg = 5; float radius_m = 6; float max_speed_mps = 7; bool is_free = 10; bool is_global = 11;
+  bool is_interactive = 13;
+}
+message ApplyCommandRequest { MatchAuthority authority = 1; bytes command_id = 2; oneof command { SpawnBall spawn = 3; } }
+message ApplyCommandResponse {
+  MatchAuthority committed_by = 1; bytes command_id = 2; BallRef ball = 3; uint64 committed_tick = 4; uint32 command_index = 5;
+}
+message WatchViewRequest { MatchAuthority authority = 1; BallRef ego = 2; optional uint64 after_tick = 3; }
+message WatchViewResponse { TickHeader header = 1; BallRef ego = 2; repeated BallState upserts = 3; repeated BallRef removals = 4; }

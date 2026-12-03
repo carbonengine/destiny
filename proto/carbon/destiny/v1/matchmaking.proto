@@ -1,0 +1,65 @@
+syntax = "proto3";
+
+package carbon.destiny.v1;
+
+import "carbon/destiny/v1/ballpark.proto";
+
+service MatchmakingService {
+  // Atomically bind all affinities to one Ballpark before enabling interaction.
+  // An overlap with an existing match pins placement there, regardless of load.
+  rpc PlaceTogether(PlaceTogetherRequest) returns (PlaceTogetherResponse);
+  rpc ResolvePlacement(ResolvePlacementRequest) returns (ResolvePlacementResponse);
+  // Scheduler only. Compare the expected authority, fence the former owner and
+  // activate the entire match on one replacement worker at a higher epoch.
+  rpc RelocateMatch(RelocateMatchRequest) returns (RelocateMatchResponse);
+  // Scheduler only. Atomically fence an empty match with no admitted commands
+  // and release its keys. An earlier placement alone does not reserve a spawn.
+  rpc RetireMatch(RetireMatchRequest) returns (RetireMatchResponse);
+}
+
+message ServiceEndpoint {
+  string binding = 1; // "grpc" or "http-protojson".
+  string uri = 2; // The service origin for this binding.
+}
+
+message Placement {
+  MatchAuthority authority = 1;
+  string simulation_target = 2; // Nonempty gRPC target for the tick owner.
+  string replication_target = 3; // Nonempty gRPC target for authorized views.
+  repeated ServiceEndpoint simulation_endpoints = 4;
+  repeated ServiceEndpoint replication_endpoints = 5;
+}
+
+message PlaceTogetherRequest {
+  int64 solar_system_id = 1;
+  // At least one distinct nonempty key. Order has no effect. Use "public" for
+  // open space. Include every group the proposed activity could affect at once.
+  repeated string affinity_keys = 2;
+}
+
+message PlaceTogetherResponse {
+  Placement placement = 1;
+}
+
+message ResolvePlacementRequest {
+  int64 solar_system_id = 1;
+  string affinity_key = 2;
+}
+
+message ResolvePlacementResponse {
+  Placement placement = 1;
+}
+
+message RelocateMatchRequest {
+  MatchAuthority expected_authority = 1;
+}
+
+message RelocateMatchResponse {
+  Placement placement = 1; // Same logical match and affinities, new owner.
+}
+
+message RetireMatchRequest {
+  MatchAuthority authority = 1;
+}
+
+message RetireMatchResponse {}

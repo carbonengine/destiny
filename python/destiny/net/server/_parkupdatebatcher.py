@@ -29,6 +29,7 @@ class ParkUpdateBatcher(object):
         self._character_interests = character_interests
         self._client_interests = client_interests
         self._bubble_updater = bubble_updater
+        self._shadow_post_tick = None
         self.on_add_to_character_history = Signal(signalName="on_add_to_character_history")
         self.on_add_to_bubble_history = Signal(signalName="on_add_to_bubble_history")
 
@@ -54,6 +55,8 @@ class ParkUpdateBatcher(object):
         Performs narrowcasts and singlecasts.
         Should be called in the ballparks DoPostTick method.
         """
+        if self._shadow_post_tick is not None:
+            self._shadow_post_tick()
         clients_waiting_for_bubble = set()
         clients_with_character_history = self.get_clients_with_character_history()
         # We send the total number of DoDestinyUpdate batches that

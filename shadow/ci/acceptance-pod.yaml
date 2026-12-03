@@ -1,0 +1,39 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  generateName: destiny-acceptance-
+spec:
+  restartPolicy: Never
+  activeDeadlineSeconds: 1200
+  automountServiceAccountToken: false
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 65532
+    runAsGroup: 65532
+    seccompProfile:
+      type: RuntimeDefault
+  containers:
+    - name: probe
+      image: destiny-services:local
+      imagePullPolicy: Never
+      command: ["/bin/sleep", "1200"]
+      securityContext:
+        allowPrivilegeEscalation: false
+        readOnlyRootFilesystem: true
+        capabilities:
+          drop: ["ALL"]
+      volumeMounts:
+        - name: workspace
+          mountPath: /tmp
+        - name: client-credentials
+          mountPath: /var/run/destiny-test
+          readOnly: true
+  volumes:
+    - name: workspace
+      emptyDir: {}
+    - name: client-credentials
+      secret:
+        secretName: destiny-secrets
+        items:
+          - key: credentials.json
+            path: credentials.json

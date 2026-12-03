@@ -1,0 +1,82 @@
+syntax = "proto3";
+
+package carbon.destiny.v1;
+
+// Identifies exactly one authoritative Ballpark on one worker.
+message MatchAuthority {
+  int64 solar_system_id = 1; // Positive Destiny solar-system ID.
+  string match_id = 2; // Opaque, nonempty, never reused.
+  uint64 epoch = 3; // Positive fencing token issued by matchmaking.
+}
+
+// One ball lifetime, scoped to the enclosing logical match. On reuse of a
+// native ID, its generation increases. Ownership changes preserve both values.
+message BallRef {
+  sint64 ball_id = 1; // Nonzero native ID, including allocated negative IDs.
+  uint64 generation = 2; // Positive and allocated by the simulation worker.
+}
+
+message Vector3d {
+  double x = 1;
+  double y = 2;
+  double z = 3;
+}
+
+message Vector3f {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+}
+
+// Unit rotation from the ball frame to the ballpark frame. Identity has w = 1.
+message Quaternion {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  float w = 4;
+}
+
+// Map DSTBALLMODE by name. Native DSTBALL_GOTO has numeric value zero.
+enum BallMode {
+  BALL_MODE_UNSPECIFIED = 0;
+  BALL_MODE_GOTO = 1;
+  BALL_MODE_FOLLOW = 2;
+  BALL_MODE_STOP = 3;
+  BALL_MODE_WARP = 4;
+  BALL_MODE_ORBIT = 5;
+  BALL_MODE_MISSILE = 6;
+  BALL_MODE_MUSHROOM = 7;
+  BALL_MODE_BOID = 8;
+  BALL_MODE_TROLL = 9;
+  BALL_MODE_MINIBALL = 10;
+  BALL_MODE_FIELD = 11;
+  BALL_MODE_RIGID = 12;
+  BALL_MODE_FORMATION = 13;
+}
+
+// Complete observation at a tick boundary. The ball, position and velocity are required.
+message BallState {
+  BallRef ball = 1;
+  Vector3d position_m = 2;
+  Vector3d velocity_mps = 3;
+  float radius_m = 4;
+  BallMode mode = 5;
+  Quaternion orientation = 6; // Present when supplied by the engine.
+  Vector3f angular_velocity_rad_s = 7; // Present with dynamical orientation.
+}
+
+enum FrameKind {
+  FRAME_KIND_UNSPECIFIED = 0;
+  FRAME_KIND_SNAPSHOT = 1; // Replace the entire set on the final chunk.
+  FRAME_KIND_DELTA = 2; // Apply to the preceding tick on the final chunk.
+}
+
+// Shared by the trusted ballpark feed and the filtered ego feed.
+message TickHeader {
+  MatchAuthority authority = 1;
+  uint64 tick = 2; // Completed simulation steps. Zero is valid.
+  uint32 tick_interval_ms = 3; // Positive duration of this simulation step.
+  FrameKind kind = 4;
+  uint32 chunk_index = 5; // Starts at zero for each snapshot or delta.
+  bool final_chunk = 6;
+}

@@ -1,5 +1,10 @@
 # Destiny
 > Core game world simulation engine for popular spaceship based MMO Eve Online.
+
+The distributed server uses Agones to place interacting groups on one authoritative
+Ballpark, Summer to serve the game APIs, and carbon-grpc to connect Blue clients.
+The migration pipeline replays monolithic Destiny ticks against the candidate.
+[Build and run the services](services/README.md) · [Protobuf API](proto/README.md) · [Shadow comparison](shadow/README.md) · [End-to-end acceptance suite](tests/e2e/README.md)
  
 # How to build
 

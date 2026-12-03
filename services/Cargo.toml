@@ -1,0 +1,33 @@
+[package]
+name = "destiny-server"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1"
+async-stream = "0.3"
+futures-util = "0.3"
+pbjson = "0.9"
+prost = "0.14"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+serde_yaml = "0.9"
+subtle = "2"
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio-rustls", "postgres", "json"] }
+summer = "0.7.2"
+summer-grpc = "0.7.1"
+summer-web = "0.7.3"
+tokio = { version = "1", features = ["full"] }
+tonic = "0.14"
+tonic-prost = "0.14"
+tracing = "0.1"
+uuid = { version = "1", features = ["v4"] }
+
+[build-dependencies]
+pbjson-build = "0.9"
+tonic-prost-build = "0.14"
+
+[profile.dev]
+debug = 0

@@ -14,6 +14,7 @@ constexpr double PI = 3.141592654;
 #include <ITaskletTimer.h>
 
 #include <array>
+#include <limits>
 
 static CcpLogChannel_t s_chPThunk = CCP_LOG_DEFINE_CHANNEL( "ParkThunkers" );
 static CcpLogChannel_t s_chPark = CCP_LOG_DEFINE_CHANNEL( "BallPark" );
@@ -1249,6 +1250,59 @@ PyObject* Ballpark::PyEvolve(
 	Evolve(0);
 	Py_INCREF(Py_None);
 	return Py_None;
+}
+
+PyObject* Ballpark::PyConfigureFixedTicks(PyObject* args)
+{
+	int interval;
+	if (!PyArg_ParseTuple(args, "i", &interval))
+		return nullptr;
+	if (interval <= 0 || interval > std::numeric_limits<int>::max() / 10000)
+	{
+		PyErr_SetString(PyExc_ValueError, "Tick interval outside the native range");
+		return nullptr;
+	}
+	if (mHaveTicks || inEvolve || mCurrentTime != 0 || mTime != 0 || mBalls.GetSize() != 0)
+	{
+		PyErr_SetString(PyExc_RuntimeError, "Fixed ticks must be configured on a new park");
+		return nullptr;
+	}
+	mTickInterval = interval;
+	dt = mTickInterval * 0.001;
+	Py_RETURN_NONE;
+}
+
+PyObject* Ballpark::PyStepFixedTick(PyObject* args)
+{
+	if (!PyArg_ParseTuple(args, ""))
+		return nullptr;
+	if (mHaveTicks || inEvolve)
+	{
+		PyErr_SetString(PyExc_RuntimeError, "An externally clocked tick requires a paused park");
+		return nullptr;
+	}
+	if (mTickInterval <= 0 || mTickInterval > std::numeric_limits<int>::max() / 10000)
+	{
+		PyErr_SetString(PyExc_ValueError, "Tick interval outside the native range");
+		return nullptr;
+	}
+	const Be::Time step = static_cast<Be::Time>(mTickInterval) * 10000;
+	if (mCurrentTime == std::numeric_limits<long>::max() ||
+		mTime > std::numeric_limits<Be::Time>::max() - step)
+	{
+		PyErr_SetString(PyExc_OverflowError, "Native tick clock exhausted");
+		return nullptr;
+	}
+	dt = mTickInterval * 0.001;
+	BringOutTheDeads();
+	if (PyErr_Occurred())
+		return nullptr;
+	const Be::Time timestamp = mTime + step;
+	Evolve(timestamp);
+	if (PyErr_Occurred())
+		return nullptr;
+	mTime = timestamp;
+	Py_RETURN_NONE;
 }
 
 //---------------------------------------------------------------------------------------
