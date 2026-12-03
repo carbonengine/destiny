@@ -344,10 +344,10 @@ impl DockerGuard {
 
 impl Drop for DockerGuard {
     fn drop(&mut self) {
-        if !self.cleanup_finished {
-            if let Err(e) = self.cleanup() {
-                eprintln!("shadow resource cleanup failed: {e}");
-            }
+        if !self.cleanup_finished
+            && let Err(e) = self.cleanup()
+        {
+            eprintln!("shadow resource cleanup failed: {e}");
         }
     }
 }

@@ -75,10 +75,10 @@ fn archive_pipeline(
             external::command_status(&mut producer, timeout)
         });
         // Closing the reader on a compression failure lets a blocked producer exit.
-        let compressed = (move || {
+        let compressed = {
             compressor.stdin(OwnedFd::from(reader)).stdout(output);
             external::command_status(&mut compressor, timeout)
-        })();
+        };
         (save.join(), compressed)
     });
     let saved = saved.map_err(|_| fail("image archive producer panicked"))??;

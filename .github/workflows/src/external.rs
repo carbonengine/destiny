@@ -84,7 +84,10 @@ fn log_path(label: &str) -> Result<PathBuf> {
 
 pub fn private_tempdir(prefix: &str) -> Result<tempfile::TempDir> {
     use std::os::unix::fs::PermissionsExt;
-    Ok(tempfile::Builder::new().prefix(prefix).permissions(fs::Permissions::from_mode(0o700)).tempdir()?)
+    Ok(tempfile::Builder::new()
+        .prefix(prefix)
+        .permissions(fs::Permissions::from_mode(0o700))
+        .tempdir()?)
 }
 
 fn copy_stream<R: Read>(
@@ -114,20 +117,33 @@ fn copy_stream<R: Read>(
 }
 
 fn spawn(command: &mut Command) -> Result<Child> {
-    validate_executable(command.get_program().to_str().ok_or_else(||fail("invalid executable name"))?)?;
+    validate_executable(
+        command
+            .get_program()
+            .to_str()
+            .ok_or_else(|| fail("invalid executable name"))?,
+    )?;
     Ok(command.process_group(0).spawn()?)
 }
 
-fn wait_with_deadline(child: &mut Child, deadline: Instant, streams_done: impl Fn() -> bool) -> Result<ExitStatus> {
+fn wait_with_deadline(
+    child: &mut Child,
+    deadline: Instant,
+    streams_done: impl Fn() -> bool,
+) -> Result<ExitStatus> {
     loop {
         // Keep the leader unreaped while a descendant holds a pipe. Its PID
         // then continues to identify this particular command's process group.
-        if streams_done() && let Some(status) = child.try_wait()? {
-            return Ok(status)
+        if streams_done()
+            && let Some(status) = child.try_wait()?
+        {
+            return Ok(status);
         }
         if Instant::now() >= deadline {
             // SAFETY: spawn created a process group with this live child's PID.
-            unsafe { libc::kill(-(child.id() as i32), libc::SIGKILL); }
+            unsafe {
+                libc::kill(-(child.id() as i32), libc::SIGKILL);
+            }
             let _ = child.kill();
             child.wait()?;
             return Err(fail("native command exceeded its deadline"));
@@ -137,40 +153,49 @@ fn wait_with_deadline(child: &mut Child, deadline: Instant, streams_done: impl F
 }
 
 pub fn command_status(command: &mut Command, timeout: Duration) -> Result<ExitStatus> {
-    let mut child=spawn(command)?;
-    wait_with_deadline(&mut child,Instant::now()+timeout,|| true)
+    let mut child = spawn(command)?;
+    wait_with_deadline(&mut child, Instant::now() + timeout, || true)
 }
 
 fn capture(mut pipe: impl Read) -> io::Result<Vec<u8>> {
-    const LIMIT: u64=16*1024*1024;
-    let mut bytes=Vec::new();
-    pipe.by_ref().take(LIMIT+1).read_to_end(&mut bytes)?;
-    if bytes.len() as u64>LIMIT {
-        io::copy(&mut pipe,&mut io::sink())?;
+    const LIMIT: u64 = 16 * 1024 * 1024;
+    let mut bytes = Vec::new();
+    pipe.by_ref().take(LIMIT + 1).read_to_end(&mut bytes)?;
+    if bytes.len() as u64 > LIMIT {
+        io::copy(&mut pipe, &mut io::sink())?;
         return Err(io::Error::other("command output exceeded 16 MiB"));
     }
     Ok(bytes)
 }
 
 /// Run a short command with bounded captured output and optional private stdin.
-pub fn command_output(command: &mut Command, input: Option<&[u8]>, timeout: Duration) -> Result<Output> {
-    use std::io::{Seek,SeekFrom};
+pub fn command_output(
+    command: &mut Command,
+    input: Option<&[u8]>,
+    timeout: Duration,
+) -> Result<Output> {
+    use std::io::{Seek, SeekFrom};
     // A private unlinked file avoids blocking a writer on a peer that exits
     // early or stops reading, including during registry authentication.
-    if let Some(bytes)=input {
-        let mut file=tempfile::tempfile()?;
+    if let Some(bytes) = input {
+        let mut file = tempfile::tempfile()?;
         file.write_all(bytes)?;
         file.seek(SeekFrom::Start(0))?;
         command.stdin(file);
     }
-    let mut child=spawn(command.stdout(Stdio::piped()).stderr(Stdio::piped()))?;
-    let stdout=child.stdout.take().ok_or_else(||fail("missing stdout"))?;
-    let stderr=child.stderr.take().ok_or_else(||fail("missing stderr"))?;
-    let out=thread::spawn(move|| capture(stdout));
-    let err=thread::spawn(move|| capture(stderr));
-    let status=wait_with_deadline(&mut child,Instant::now()+timeout,||out.is_finished()&&err.is_finished())?;
-    Ok(Output{status,stdout:out.join().map_err(|_|fail("stdout reader panicked"))??,
-              stderr:err.join().map_err(|_|fail("stderr reader panicked"))??})
+    let mut child = spawn(command.stdout(Stdio::piped()).stderr(Stdio::piped()))?;
+    let stdout = child.stdout.take().ok_or_else(|| fail("missing stdout"))?;
+    let stderr = child.stderr.take().ok_or_else(|| fail("missing stderr"))?;
+    let out = thread::spawn(move || capture(stdout));
+    let err = thread::spawn(move || capture(stderr));
+    let status = wait_with_deadline(&mut child, Instant::now() + timeout, || {
+        out.is_finished() && err.is_finished()
+    })?;
+    Ok(Output {
+        status,
+        stdout: out.join().map_err(|_| fail("stdout reader panicked"))??,
+        stderr: err.join().map_err(|_| fail("stderr reader panicked"))??,
+    })
 }
 
 /// Stream stdout/stderr to the GitHub log and save an artifact on disk.
@@ -203,10 +228,11 @@ pub fn run_timeout(label: &str, program: &str, args: &[&str], timeout: Duration)
         .map_err(|_| fail("log lock poisoned"))?
         .write_all(command.as_bytes())?;
 
-    let mut child = spawn(Command::new(program)
-        .args(args)
-        .stdout(Stdio::piped())
-        .stderr(Stdio::piped())
+    let mut child = spawn(
+        Command::new(program)
+            .args(args)
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped()),
     )?;
     let stdout = child
         .stdout
@@ -220,7 +246,9 @@ pub fn run_timeout(label: &str, program: &str, args: &[&str], timeout: Duration)
     let second = Arc::clone(&file);
     let a = thread::spawn(move || copy_stream(stdout, false, first));
     let b = thread::spawn(move || copy_stream(stderr, true, second));
-    let status = wait_with_deadline(&mut child, Instant::now() + timeout,||a.is_finished()&&b.is_finished())?;
+    let status = wait_with_deadline(&mut child, Instant::now() + timeout, || {
+        a.is_finished() && b.is_finished()
+    })?;
     let a_result = a.join().map_err(|_| fail("stdout forwarding panicked"))?;
     let b_result = b.join().map_err(|_| fail("stderr forwarding panicked"))?;
     a_result?;
@@ -242,7 +270,11 @@ pub fn run_owned(label: &str, program: &str, args: &[String]) -> Result<()> {
 
 /// Short output-oriented operations (e.g. Docker inspect, kubectl queries).
 pub fn output(program: &str, args: &[&str]) -> Result<String> {
-    let outcome = command_output(Command::new(program).args(args),None,Duration::from_secs(60))?;
+    let outcome = command_output(
+        Command::new(program).args(args),
+        None,
+        Duration::from_secs(60),
+    )?;
     if !outcome.status.success() {
         return Err(fail(format!(
             "{program} {args:?}: {}: {}",
@@ -255,7 +287,7 @@ pub fn output(program: &str, args: &[&str]) -> Result<String> {
 
 /// Return the exit status rather than rejecting it; used exclusively for negative controls.
 pub fn status(label: &str, program: &str, args: &[&str]) -> Result<i32> {
-    let code = command_status(Command::new(program).args(args),Duration::from_secs(90))?
+    let code = command_status(Command::new(program).args(args), Duration::from_secs(90))?
         .code()
         .unwrap_or(-1);
     let path = log_path(label)?;
@@ -275,9 +307,12 @@ pub fn status_redirect_stderr(
     if let Some(parent) = stderr.parent() {
         fs::create_dir_all(parent)?;
     }
-    let status = command_status(Command::new(program)
-        .args(args)
-        .stderr(Stdio::from(File::create(stderr)?)),timeout)?;
+    let status = command_status(
+        Command::new(program)
+            .args(args)
+            .stderr(Stdio::from(File::create(stderr)?)),
+        timeout,
+    )?;
     Ok(status.code().unwrap_or(-1))
 }
 

@@ -1,5 +1,8 @@
 use destiny_workflows::{external, github, stage};
-use std::{process::Command, time::{Duration, Instant}};
+use std::{
+    process::Command,
+    time::{Duration, Instant},
+};
 
 #[test]
 fn rejects_unexpected_stage_and_direct_shell() {
@@ -37,19 +40,22 @@ fn paths_must_not_escape_workspace() {
 fn captured_child_drains_both_streams_while_consuming_standard_input() {
     let payload = vec![b'x'; 200_000];
     let mut child = Command::new("python3");
-    child.args(["-c", "import sys; sys.stderr.write('y'*100000); data=sys.stdin.buffer.read(); print(len(data))"]);
-    let out = external::command_output(&mut child,Some(&payload),Duration::from_secs(5)).unwrap();
+    child.args([
+        "-c",
+        "import sys; sys.stderr.write('y'*100000); data=sys.stdin.buffer.read(); print(len(data))",
+    ]);
+    let out = external::command_output(&mut child, Some(&payload), Duration::from_secs(5)).unwrap();
     assert!(out.status.success());
-    assert_eq!(out.stdout,b"200000\n");
-    assert_eq!(out.stderr.len(),100_000);
+    assert_eq!(out.stdout, b"200000\n");
+    assert_eq!(out.stderr.len(), 100_000);
 }
 
 #[test]
 fn descendants_holding_the_output_pipe_cannot_outlive_the_deadline() {
     let mut child = Command::new("python3");
     child.args(["-c","import sys,subprocess; subprocess.Popen([sys.executable,'-c','import time; time.sleep(15)'])"]);
-    let start=Instant::now();
-    let err=external::command_output(&mut child,None,Duration::from_millis(250)).unwrap_err();
-    assert!(err.to_string().contains("deadline"),"{err}");
-    assert!(start.elapsed()<Duration::from_secs(5));
+    let start = Instant::now();
+    let err = external::command_output(&mut child, None, Duration::from_millis(250)).unwrap_err();
+    assert!(err.to_string().contains("deadline"), "{err}");
+    assert!(start.elapsed() < Duration::from_secs(5));
 }

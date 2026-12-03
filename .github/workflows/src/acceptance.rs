@@ -143,7 +143,7 @@ fn case_result(name: &str, document: Value, code: i32) -> Result<Value> {
         .ok_or_else(|| fail("missing probe results"))?;
     if document["version"] != 1
         || document["complete"] == false
-        || document.get("selected").is_some_and(|count| count != &1)
+        || document.get("selected").is_some_and(|count| count != 1)
         || entries.len() != 1
         || !entries.contains_key(name)
     {
