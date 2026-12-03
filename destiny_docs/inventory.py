@@ -1,12 +1,17 @@
 """Hash-bound discovery of original C/C++ inputs, independent of CMake lists."""
+import atexit
+from functools import cache
 import hashlib
+import io
 import json
 import os
+import subprocess
+import tarfile
+import tempfile
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent
 ROOT = DOCS.parent
-SOURCE = ROOT
 REVISION = "114e89fa584f0e1a81eb0a679aabf41af8870072"
 SOURCE_INVENTORY = DOCS / "source-inventory.json"
 SOURCE_DIRECTORIES = ("include", "src", "tests")
@@ -29,8 +34,30 @@ def expected_sources():
     return inventory["files"]
 
 
-def inventory_sources(root=SOURCE, expected=None):
-    root = Path(root)
+@cache
+def original_tree():
+    """Read the frozen monolith from Git while leaving the current checkout available for review."""
+    result = subprocess.run(
+        ["git", "-C", str(ROOT), "archive", "--format=tar", REVISION],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=False,
+    )
+    if result.returncode:
+        raise ValueError(f"original source revision {REVISION} is unavailable. Fetch its Git history before building the documentation")
+    scratch = tempfile.TemporaryDirectory(prefix="destiny-original-sources-")
+    try:
+        with tarfile.open(fileobj=io.BytesIO(result.stdout)) as archive:
+            archive.extractall(scratch.name, filter="data")
+        tree = Path(scratch.name)
+        inventory_sources(tree)
+    except BaseException:
+        scratch.cleanup()
+        raise
+    atexit.register(scratch.cleanup)
+    return tree
+
+
+def inventory_sources(root=None, expected=None):
+    root = original_tree() if root is None else Path(root)
     expected = expected_sources() if expected is None else expected
     files = []
     if not root.is_dir():

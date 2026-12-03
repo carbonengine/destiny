@@ -10,7 +10,7 @@ Source SHA-256: `9c2161372d4839767a5e17ae7fb239666d6989577bcb4b503897ee2327d6db7
 
 **include** · `s-a128411d2a66df53ef53719e`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `9c2161372d4839767a5e17ae7fb239666d6989577bcb4b503897ee2327d6db7
 
 **include** · `s-e6fe9ab69b1e680344e0526b`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "MiniCapsule.h"
@@ -38,7 +38,7 @@ Source SHA-256: `9c2161372d4839767a5e17ae7fb239666d6989577bcb4b503897ee2327d6db7
 
 **method** · `s-e3dd9dba73f4a21355cf4a95`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 const Be::ClassInfo* MiniCapsule::ExposeToBlue()
@@ -60,7 +60,7 @@ const Be::ClassInfo* MiniCapsule::ExposeToBlue()
 
 **macro\_use** · `s-17b29d75bbd5d84368abd431`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -84,7 +84,7 @@ EXPOSURE_BEGIN(MiniCapsule, "")
 
 **macro\_use** · `s-4aff6cc32816ce95295b5672`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L10">Original source, line 10</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -107,7 +107,7 @@ MAP_INTERFACE(IRoot)
 
 **macro\_use** · `s-5b8acf30727b49a09a88bc8c`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -130,7 +130,7 @@ MAP_INTERFACE(MiniCapsule)
 
 **macro\_use** · `s-7f05ee1d342cc6beb5cab3b4`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -162,7 +162,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-965da1f3790bb44eb56dea46`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L25">Original source, line 25</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -194,7 +194,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-d613870843e4e30eaa9a0331`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -226,7 +226,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-a4005e3d287e061e04e11043`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -258,7 +258,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e46b1a76edf1fd9c221b3372`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L55">Original source, line 55</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -290,7 +290,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-ac2300d690f8fac6a61091bb`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L65">Original source, line 65</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -322,7 +322,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-3e6df70e8b7239cbd18ba0b3`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L75">Original source, line 75</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L75">Original source, line 75</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -354,7 +354,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-6c9a98b90d97dbf80b2ecc8f`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L85">Original source, line 85</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L85">Original source, line 85</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -386,7 +386,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-1fedbd01a5473b826694a90b`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L95">Original source, line 95</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L95">Original source, line 95</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 
@@ -416,7 +416,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-4ba035a00ad9dbb75924ddcd`
 
-<a href="../../../../../src/MiniCapsule_Blue.cpp#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule_Blue.cpp#L101">Original source, line 101</a>
 
 Enclosing declaration: [MiniCapsule::ExposeToBlue](MiniCapsule_Blue.cpp.md#s-e3dd9dba73f4a21355cf4a95)
 

@@ -10,7 +10,7 @@ Source SHA-256: `5436575b6391c480894ace92aa4305a12d136d0ed91f569f96642ebd4bc4c33
 
 **include** · `s-439d2dc822853794be20f785`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `5436575b6391c480894ace92aa4305a12d136d0ed91f569f96642ebd4bc4c33
 
 **include** · `s-a3dda48ea0550d011b5adcdd`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -38,7 +38,7 @@ Source SHA-256: `5436575b6391c480894ace92aa4305a12d136d0ed91f569f96642ebd4bc4c33
 
 **method** · `s-e3bc6db6c1efecf669287eec`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 const Be::ClassInfo* Ballpark::ExposeToBlue()
@@ -60,7 +60,7 @@ const Be::ClassInfo* Ballpark::ExposeToBlue()
 
 **macro\_use** · `s-c1410c88535b1119b2ac8f6d`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -84,7 +84,7 @@ EXPOSURE_BEGIN(Ballpark, "")
 
 **macro\_use** · `s-f89d74477985f9e0b1eb6e46`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L10">Original source, line 10</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -107,7 +107,7 @@ MAP_INTERFACE(IEveBallpark)
 
 **macro\_use** · `s-bdfd5d2cfc27cf0ff6a315db`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -139,7 +139,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-01faf017d79f99a5a671a6d5`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L26">Original source, line 26</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -171,7 +171,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e83af95e21645752caf1778a`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L36">Original source, line 36</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -203,7 +203,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-2fd0eb2495df67048af9682e`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L47">Original source, line 47</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L47">Original source, line 47</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -235,7 +235,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bac3c776418083efc27af90a`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L56">Original source, line 56</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -267,7 +267,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-d0090d50c33222a915d6aad5`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L66">Original source, line 66</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -299,7 +299,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-c6a0b1bb4c46548cb2d481e3`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L76">Original source, line 76</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -331,7 +331,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-eaf86d9ab2a5d1ae77e8f503`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L86">Original source, line 86</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -363,7 +363,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-f6bdc0bf33ac3349d2cbe9c8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L96">Original source, line 96</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -395,7 +395,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-cf8fe06d4d64e76f27b3f8fe`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L106">Original source, line 106</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -427,7 +427,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-c8ec8f8de54c793a58563915`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L114">Original source, line 114</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L114">Original source, line 114</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -459,7 +459,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bced09fa3e56410a43d837ba`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L123">Original source, line 123</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -491,7 +491,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-617e764c72e7b6c05d227a80`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L133">Original source, line 133</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L133">Original source, line 133</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -523,7 +523,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-28d32c5e378c1fd1d6fcb7eb`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L142">Original source, line 142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L142">Original source, line 142</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -555,7 +555,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e295e4365f3cb7de5adf4c55`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L152">Original source, line 152</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -587,7 +587,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e96947836fbd2dc2e3519a2b`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L162">Original source, line 162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L162">Original source, line 162</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -619,7 +619,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-30ee1aa6ca88de597821b386`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L172">Original source, line 172</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L172">Original source, line 172</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -651,7 +651,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-370201fb1507f2d27acc2af8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L182">Original source, line 182</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L182">Original source, line 182</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -683,7 +683,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-dae113d9a0d27400125cc574`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L192">Original source, line 192</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L192">Original source, line 192</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -715,7 +715,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-84d9a5bcc87158de56fa5e53`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L202">Original source, line 202</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L202">Original source, line 202</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -747,7 +747,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-1c6cecf6461e83bd173a947c`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -779,7 +779,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-357a54298c831066735a57c4`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L222">Original source, line 222</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L222">Original source, line 222</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -811,7 +811,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-caebfc244032895d196ac387`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L232">Original source, line 232</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L232">Original source, line 232</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -843,7 +843,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-3d8080c73af9cf2a31c52bc3`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L242">Original source, line 242</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L242">Original source, line 242</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -875,7 +875,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-8c09858549525a5d863d97d2`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L252">Original source, line 252</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -907,7 +907,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-da54df604850f550b344c75a`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L262">Original source, line 262</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L262">Original source, line 262</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -939,7 +939,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-d649e0770eae9c68ed2b70bb`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L272">Original source, line 272</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L272">Original source, line 272</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -971,7 +971,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-2863ddb5c8293c89e128bbbd`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L282">Original source, line 282</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L282">Original source, line 282</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1003,7 +1003,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-8898c836d5d842c2ab22fc87`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L292">Original source, line 292</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L292">Original source, line 292</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1033,7 +1033,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-5d6c2205e0d5754632410bf9`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L298">Original source, line 298</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L298">Original source, line 298</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1063,7 +1063,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-cdcf3be26afd6e5bd0e523d5`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L304">Original source, line 304</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L304">Original source, line 304</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1093,7 +1093,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-875456a46d1ba43a34c02d7f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L310">Original source, line 310</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L310">Original source, line 310</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1123,7 +1123,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-60599f3d9a3600a120d90ef3`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L316">Original source, line 316</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L316">Original source, line 316</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1153,7 +1153,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-453354a44dcfd21c41814dc8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L322">Original source, line 322</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L322">Original source, line 322</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1183,7 +1183,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fd91e5132f2217315714878f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L328">Original source, line 328</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L328">Original source, line 328</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1213,7 +1213,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-83b380e4c71d193f3f9412d8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L334">Original source, line 334</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L334">Original source, line 334</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1243,7 +1243,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-b0716a4561c43f5246796087`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L340">Original source, line 340</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L340">Original source, line 340</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1273,7 +1273,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7e81e3afefbd07bcb564de22`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L346">Original source, line 346</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L346">Original source, line 346</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1305,7 +1305,7 @@ MAP_METHOD_AND_WRAP_OPTIONAL_ARGS
 
 **macro\_use** · `s-fd645f909cbf717ec2b0da0c`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L353">Original source, line 353</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L353">Original source, line 353</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1335,7 +1335,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-e287647b86c5be68062feeca`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L359">Original source, line 359</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L359">Original source, line 359</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1365,7 +1365,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-e01d9566a4957408f0683b76`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L365">Original source, line 365</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L365">Original source, line 365</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1395,7 +1395,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-3f2c2e8889972896d7529108`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L371">Original source, line 371</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L371">Original source, line 371</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1425,7 +1425,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-f85912982d31bf22f6ab2094`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L377">Original source, line 377</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L377">Original source, line 377</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1455,7 +1455,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-1b92c7a9d8c41d36a05434c3`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L383">Original source, line 383</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L383">Original source, line 383</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1485,7 +1485,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-53246b49b776da2f8adcb601`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L389">Original source, line 389</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L389">Original source, line 389</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1515,7 +1515,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-ec887951515488ac875e3b9f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1545,7 +1545,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-177785340a84d0f766d219df`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L401">Original source, line 401</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L401">Original source, line 401</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1575,7 +1575,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-50b6addaabe038fbcaf0c17d`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L407">Original source, line 407</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L407">Original source, line 407</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1605,7 +1605,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-4e3183eabaac1539e9486557`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L413">Original source, line 413</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L413">Original source, line 413</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1635,7 +1635,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-6dd23f3a306bc4a19b4bb7b8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L419">Original source, line 419</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L419">Original source, line 419</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1665,7 +1665,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-286fe14a1b37436d95ef6917`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L425">Original source, line 425</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L425">Original source, line 425</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1695,7 +1695,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fed733e93812a66261b789fc`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L431">Original source, line 431</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L431">Original source, line 431</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1725,7 +1725,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-8e9503de8ce5679ecdcb7fe6`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L437">Original source, line 437</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L437">Original source, line 437</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1755,7 +1755,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-07382cc8a5ab3756213fef3f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L443">Original source, line 443</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L443">Original source, line 443</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1785,7 +1785,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fd79a72be2a21c8ec0009fb8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L449">Original source, line 449</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L449">Original source, line 449</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1815,7 +1815,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-5daf2b2f7dc49f7b9b25531b`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L455">Original source, line 455</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L455">Original source, line 455</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1845,7 +1845,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-5e4a9a3dfe7b2491770b8fa9`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L461">Original source, line 461</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L461">Original source, line 461</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1875,7 +1875,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7af6512888430bff13bae3fc`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L467">Original source, line 467</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L467">Original source, line 467</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1905,7 +1905,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-04f26cd18190d23870a9769e`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L473">Original source, line 473</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L473">Original source, line 473</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1935,7 +1935,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-5e5f4cae79bbc8e3d91dbf14`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L479">Original source, line 479</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L479">Original source, line 479</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1965,7 +1965,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-53e68460fd90509ca6b858e5`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L486">Original source, line 486</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L486">Original source, line 486</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -1995,7 +1995,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-51f536b57e4fc96d100dbc78`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L493">Original source, line 493</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L493">Original source, line 493</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2025,7 +2025,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fa6fe466056222bd6a7d0037`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L500">Original source, line 500</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L500">Original source, line 500</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2055,7 +2055,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-6c4d7eeb674a82c560742d42`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L507">Original source, line 507</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L507">Original source, line 507</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2085,7 +2085,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-871dc5c80025baff09287bac`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L514">Original source, line 514</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L514">Original source, line 514</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2115,7 +2115,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-173ad703d4abc2204cef1c62`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L520">Original source, line 520</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L520">Original source, line 520</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2145,7 +2145,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-e5bd55ffafce50f9ab447b18`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L526">Original source, line 526</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L526">Original source, line 526</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2175,7 +2175,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-53963a9d2d27e20b08150dfe`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2205,7 +2205,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-2a21359d807f3c9d97350ad1`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L538">Original source, line 538</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L538">Original source, line 538</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2235,7 +2235,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-b8167a1775f95f5b7b6b7706`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L544">Original source, line 544</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L544">Original source, line 544</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2265,7 +2265,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-5b07e46190ecba86b818a0a9`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L550">Original source, line 550</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L550">Original source, line 550</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2295,7 +2295,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-e955277e1ec5f5c14f76f433`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L556">Original source, line 556</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L556">Original source, line 556</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2325,7 +2325,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-562e681c9c11c0fb25fc620f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L562">Original source, line 562</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L562">Original source, line 562</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2355,7 +2355,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-0166f0d91af2c700304d02e8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L568">Original source, line 568</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L568">Original source, line 568</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2385,7 +2385,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-d2eb37e48db769017e141e00`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L574">Original source, line 574</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L574">Original source, line 574</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2415,7 +2415,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-3569cbc17207b24bab815cf5`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L581">Original source, line 581</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L581">Original source, line 581</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2445,7 +2445,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-6f41bec393087ffb60d28aa8`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L587">Original source, line 587</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L587">Original source, line 587</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2475,7 +2475,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-0bdf1b935c92d2a4cb49e6d0`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L593">Original source, line 593</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L593">Original source, line 593</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2505,7 +2505,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-98e4aeb7c44c852a27ecba28`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L599">Original source, line 599</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L599">Original source, line 599</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2535,7 +2535,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fedd7d5a1cb0ee191d95b918`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L605">Original source, line 605</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L605">Original source, line 605</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2565,7 +2565,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7f7e880be0df8cb7cbaf182d`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L611">Original source, line 611</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L611">Original source, line 611</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2595,7 +2595,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-ce2bb64860a2fda487e38015`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L617">Original source, line 617</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L617">Original source, line 617</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2625,7 +2625,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-77eaceca383cc0e518da068d`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L623">Original source, line 623</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L623">Original source, line 623</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2655,7 +2655,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-a99b7d55d73fc2124d3eb210`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L629">Original source, line 629</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L629">Original source, line 629</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2685,7 +2685,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-1d2762834fbff83790992344`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L635">Original source, line 635</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L635">Original source, line 635</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2715,7 +2715,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-204131e236785c301b99460e`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L641">Original source, line 641</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L641">Original source, line 641</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2745,7 +2745,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-34975afa407a84d076b65d9c`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L647">Original source, line 647</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L647">Original source, line 647</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2775,7 +2775,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-91d19c05ad355bcaea222e18`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L653">Original source, line 653</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L653">Original source, line 653</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2805,7 +2805,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-03354368f22035562f09430f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L659">Original source, line 659</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L659">Original source, line 659</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2835,7 +2835,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-fa438ed3669de6c3458695df`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L665">Original source, line 665</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L665">Original source, line 665</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2865,7 +2865,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-d5bc680e2002b9030cb3f709`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L671">Original source, line 671</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L671">Original source, line 671</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2895,7 +2895,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-541f620ada2dbedbd896e8e9`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L677">Original source, line 677</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L677">Original source, line 677</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2925,7 +2925,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7ec258cf3af3f523b6d861fd`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L683">Original source, line 683</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L683">Original source, line 683</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2955,7 +2955,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-a6456cc74cdab718399e7931`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L689">Original source, line 689</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L689">Original source, line 689</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -2985,7 +2985,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-afb994c04e88306d1fdf4591`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L695">Original source, line 695</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L695">Original source, line 695</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3015,7 +3015,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7d6e30b1ef337ad3506bddb7`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L701">Original source, line 701</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L701">Original source, line 701</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3045,7 +3045,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-16e268c26d24fdbfd78c7883`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L707">Original source, line 707</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L707">Original source, line 707</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3075,7 +3075,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-17cc132142ecdb359d320708`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L713">Original source, line 713</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L713">Original source, line 713</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3105,7 +3105,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-0d385436a73be4f0e6f68efa`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L719">Original source, line 719</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L719">Original source, line 719</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3135,7 +3135,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-2ab4cc60630bd6d172e608a2`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L725">Original source, line 725</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L725">Original source, line 725</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3165,7 +3165,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-8b5f4f30b114b398b736f1c1`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L731">Original source, line 731</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L731">Original source, line 731</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3195,7 +3195,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-26d87a974780dbd8450e978e`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L737">Original source, line 737</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L737">Original source, line 737</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3225,7 +3225,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-522a1fff9472cd2f71de1f59`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L743">Original source, line 743</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L743">Original source, line 743</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3255,7 +3255,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-63e9a795e7a78602b4720723`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L749">Original source, line 749</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L749">Original source, line 749</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 
@@ -3285,7 +3285,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-786dee44c0cb9c00da96f71f`
 
-<a href="../../../../../src/Ballpark_Blue.cpp#L755">Original source, line 755</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark_Blue.cpp#L755">Original source, line 755</a>
 
 Enclosing declaration: [Ballpark::ExposeToBlue](Ballpark_Blue.cpp.md#s-e3bc6db6c1efecf669287eec)
 

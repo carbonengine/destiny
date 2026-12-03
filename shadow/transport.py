@@ -110,7 +110,20 @@ class Http:
                 require(reply.status == 200, self.label, f"HTTP status {reply.status}")
                 require(reply.headers.get_content_type() == "application/json",
                         self.label, "expected JSON response")
-                return reply.read(MAX_LINE + 1)
+                lengths = reply.headers.get_all("Content-Length", [])
+                if lengths:
+                    values = {part.strip() for header in lengths for part in header.split(",")}
+                    require(len(values) == 1 and not reply.chunked, self.label, "ambiguous HTTP response length")
+                    length = values.pop()
+                    require(length.isascii() and length.isdecimal() and len(length) <= 19,
+                            self.label, "invalid HTTP response length")
+                    expected = int(length)
+                    require(expected <= MAX_LINE, self.label, "response size limit exceeded")
+                raw = reply.read(MAX_LINE + 1)
+                require(len(raw) <= MAX_LINE, self.label, "response size limit exceeded")
+                if lengths:
+                    require(len(raw) == expected, self.label, "incomplete HTTP response body")
+                return raw
             finally:
                 connection.close()
 

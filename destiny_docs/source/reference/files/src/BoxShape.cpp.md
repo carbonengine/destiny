@@ -10,7 +10,7 @@ Source SHA-256: `56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c1953
 
 **include** · `s-db1277883a24e1b5a014c6b4`
 
-<a href="../../../../../src/BoxShape.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c1953
 
 **include** · `s-2c0ee360afa4be53fb220429`
 
-<a href="../../../../../src/BoxShape.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "BoxShape.h"
@@ -38,7 +38,7 @@ Source SHA-256: `56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c1953
 
 **include** · `s-ac914e7e31dd4e86917a13cf`
 
-<a href="../../../../../src/BoxShape.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L5">Original source, line 5</a>
 
 ```cpp
 #include "Collision.h"
@@ -50,7 +50,7 @@ Source SHA-256: `56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c1953
 
 **include** · `s-6f86fa038bd69f238a36d911`
 
-<a href="../../../../../src/BoxShape.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L6">Original source, line 6</a>
 
 ```cpp
 #include <array>
@@ -62,7 +62,7 @@ Source SHA-256: `56355ed5b93e83e7c02137f3b4eb6d3e305c24451c684a692297cd4a48c1953
 
 **constructor** · `s-7e4a2975e344fd760a605a9a`
 
-<a href="../../../../../src/BoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L8">Original source, line 8</a>
 
 ```cpp
 RectangleShape::RectangleShape(Vector3d a, Vector3d b, Vector3d c, Vector3d d)
@@ -106,7 +106,7 @@ RectangleShape::RectangleShape(Vector3d a, Vector3d b, Vector3d c, Vector3d d)
 
 **parameter** · `s-5ae1689380a0e9c0ff70faff`
 
-<a href="../../../../../src/BoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -126,7 +126,7 @@ Vector3d a
 
 **parameter** · `s-cfc2ba1e8b3f9f25cc86e490`
 
-<a href="../../../../../src/BoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -146,7 +146,7 @@ Vector3d b
 
 **parameter** · `s-967887974abe8e2f6e5ab883`
 
-<a href="../../../../../src/BoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -166,7 +166,7 @@ Vector3d c
 
 **parameter** · `s-9058c3e1a35b1bf13a3707cf`
 
-<a href="../../../../../src/BoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -186,7 +186,7 @@ Vector3d d
 
 **local** · `s-ee9b7a7e51ed36e42f9cff0c`
 
-<a href="../../../../../src/BoxShape.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -208,7 +208,7 @@ Vector3d ab = b - a;
 
 **local** · `s-59fe3abae4430db5b96c090b`
 
-<a href="../../../../../src/BoxShape.cpp#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L16">Original source, line 16</a>
 
 Enclosing declaration: [RectangleShape::RectangleShape](BoxShape.cpp.md#s-7e4a2975e344fd760a605a9a)
 
@@ -230,7 +230,7 @@ Vector3d ac = c - a;
 
 **method** · `s-6ac67b2b6c47f82772fc154c`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 ```cpp
 bool RectangleShape::CollideWithSphere(Vector3d spherePosition, double sphereRadius, Vector3d sphereVelocity, Vector3d & collisionPoint, double & collisionTime, Vector3d& normal)
@@ -287,7 +287,7 @@ bool RectangleShape::CollideWithSphere(Vector3d spherePosition, double sphereRad
 
 **parameter** · `s-74a8722d6b292dceee46a0cf`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -307,7 +307,7 @@ Vector3d spherePosition
 
 **parameter** · `s-96dd8a9f0813e4bc341fa239`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -327,7 +327,7 @@ double sphereRadius
 
 **parameter** · `s-b5c380be908d06daf22fe4d6`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -347,7 +347,7 @@ Vector3d sphereVelocity
 
 **parameter** · `s-f20a89df42eee1f85e62756e`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -367,7 +367,7 @@ Vector3d & collisionPoint
 
 **parameter** · `s-44ed2243ba02d8de2f09d0bb`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -387,7 +387,7 @@ double & collisionTime
 
 **parameter** · `s-6b1b55cfbddb4f3302d2b5c3`
 
-<a href="../../../../../src/BoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -407,7 +407,7 @@ Vector3d& normal
 
 **local** · `s-74b73419ccc8c259c0b900ef`
 
-<a href="../../../../../src/BoxShape.cpp#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L22">Original source, line 22</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -429,7 +429,7 @@ Vector3d pa = m_a - spherePosition;
 
 **local** · `s-7bb47fd446d2a4e6addaa302`
 
-<a href="../../../../../src/BoxShape.cpp#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L23">Original source, line 23</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -451,7 +451,7 @@ Vector3d pc = m_c - spherePosition;
 
 **local** · `s-4a441d97cb06b94fc2afcc32`
 
-<a href="../../../../../src/BoxShape.cpp#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L24">Original source, line 24</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -473,7 +473,7 @@ Vector3d m = pc.Cross(pa);
 
 **local** · `s-a832a31902a7905fec381df1`
 
-<a href="../../../../../src/BoxShape.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L25">Original source, line 25</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -495,7 +495,7 @@ double v = sphereVelocity * m;
 
 **ambiguous\_declaration** · `s-72d6fa0b663acd08da1a6694`
 
-<a href="../../../../../src/BoxShape.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L26">Original source, line 26</a>
 
 Enclosing declaration: [RectangleShape::CollideWithSphere](BoxShape.cpp.md#s-6ac67b2b6c47f82772fc154c)
 
@@ -518,7 +518,7 @@ Triangle triangle(m_a, m_c, m_d);
 
 **constructor** · `s-68406e547ade88e49bef79c9`
 
-<a href="../../../../../src/BoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L34">Original source, line 34</a>
 
 ```cpp
 BoxShape::BoxShape(Vector3d corner, Vector3d localX, Vector3d localY, Vector3d localZ)
@@ -562,7 +562,7 @@ BoxShape::BoxShape(Vector3d corner, Vector3d localX, Vector3d localY, Vector3d l
 
 **parameter** · `s-1e4f00710e5e075bdacf97ee`
 
-<a href="../../../../../src/BoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L34">Original source, line 34</a>
 
 Enclosing declaration: [BoxShape::BoxShape](BoxShape.cpp.md#s-68406e547ade88e49bef79c9)
 
@@ -582,7 +582,7 @@ Vector3d corner
 
 **parameter** · `s-210f536aa09d56e452a557e5`
 
-<a href="../../../../../src/BoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L34">Original source, line 34</a>
 
 Enclosing declaration: [BoxShape::BoxShape](BoxShape.cpp.md#s-68406e547ade88e49bef79c9)
 
@@ -602,7 +602,7 @@ Vector3d localX
 
 **parameter** · `s-9e7493afa9800bbde43ee0e5`
 
-<a href="../../../../../src/BoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L34">Original source, line 34</a>
 
 Enclosing declaration: [BoxShape::BoxShape](BoxShape.cpp.md#s-68406e547ade88e49bef79c9)
 
@@ -622,7 +622,7 @@ Vector3d localY
 
 **parameter** · `s-67f2d3e91606d99c2bf6754f`
 
-<a href="../../../../../src/BoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L34">Original source, line 34</a>
 
 Enclosing declaration: [BoxShape::BoxShape](BoxShape.cpp.md#s-68406e547ade88e49bef79c9)
 
@@ -642,7 +642,7 @@ Vector3d localZ
 
 **method** · `s-9c42d1abe5fb94762d8e0010`
 
-<a href="../../../../../src/BoxShape.cpp#L58">Original source, line 58</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L58">Original source, line 58</a>
 
 ```cpp
 BoxCorner BoxShape::GetClosestCornerToPoint(Vector3d p)
@@ -669,7 +669,7 @@ BoxCorner BoxShape::GetClosestCornerToPoint(Vector3d p)
 
 **parameter** · `s-e86e97a2117358e2c73ec128`
 
-<a href="../../../../../src/BoxShape.cpp#L58">Original source, line 58</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L58">Original source, line 58</a>
 
 Enclosing declaration: [BoxShape::GetClosestCornerToPoint](BoxShape.cpp.md#s-9c42d1abe5fb94762d8e0010)
 
@@ -689,7 +689,7 @@ Vector3d p
 
 **local** · `s-4bd51d12184e2d48b7ababeb`
 
-<a href="../../../../../src/BoxShape.cpp#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L60">Original source, line 60</a>
 
 Enclosing declaration: [BoxShape::GetClosestCornerToPoint](BoxShape.cpp.md#s-9c42d1abe5fb94762d8e0010)
 
@@ -711,7 +711,7 @@ BoxCorner closestCorner = CORNER_A;
 
 **local** · `s-dc9b8748881eb36ddd090aa6`
 
-<a href="../../../../../src/BoxShape.cpp#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L61">Original source, line 61</a>
 
 Enclosing declaration: [BoxShape::GetClosestCornerToPoint](BoxShape.cpp.md#s-9c42d1abe5fb94762d8e0010)
 
@@ -732,7 +732,7 @@ double distSq;
 
 **local** · `s-017149ec6355256e498bd886`
 
-<a href="../../../../../src/BoxShape.cpp#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L62">Original source, line 62</a>
 
 Enclosing declaration: [BoxShape::GetClosestCornerToPoint](BoxShape.cpp.md#s-9c42d1abe5fb94762d8e0010)
 
@@ -753,7 +753,7 @@ double minDistSq;
 
 **local** · `s-1d389977ae0956611630224b`
 
-<a href="../../../../../src/BoxShape.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [BoxShape::GetClosestCornerToPoint](BoxShape.cpp.md#s-9c42d1abe5fb94762d8e0010)
 
@@ -775,7 +775,7 @@ int i = CORNER_B;
 
 **method** · `s-6bb6449edafdc522fe64b216`
 
-<a href="../../../../../src/BoxShape.cpp#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L77">Original source, line 77</a>
 
 ```cpp
 Vector3d BoxShape::GetClosestPointOnBox(Vector3d p)
@@ -802,7 +802,7 @@ Vector3d BoxShape::GetClosestPointOnBox(Vector3d p)
 
 **parameter** · `s-04c459118ecbb39dfca97d6b`
 
-<a href="../../../../../src/BoxShape.cpp#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L77">Original source, line 77</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -822,7 +822,7 @@ Vector3d p
 
 **local** · `s-2b8c8d885f7652f04f5b6927`
 
-<a href="../../../../../src/BoxShape.cpp#L79">Original source, line 79</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L79">Original source, line 79</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -844,7 +844,7 @@ Vector3d q = GetCenter();
 
 **local** · `s-ca060856c5617cec9aee3a35`
 
-<a href="../../../../../src/BoxShape.cpp#L80">Original source, line 80</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L80">Original source, line 80</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -866,7 +866,7 @@ Vector3d d = p - q;
 
 **local** · `s-f280693c1731f42c84713a87`
 
-<a href="../../../../../src/BoxShape.cpp#L82">Original source, line 82</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L82">Original source, line 82</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -888,7 +888,7 @@ double xHalfLength = m_localX.Length() / 2.0;
 
 **local** · `s-486fe3f5b21d3b9f318d2900`
 
-<a href="../../../../../src/BoxShape.cpp#L83">Original source, line 83</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L83">Original source, line 83</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -910,7 +910,7 @@ double yHalfLength = m_localY.Length() / 2.0;
 
 **local** · `s-847b0ba8158079de378c8ba8`
 
-<a href="../../../../../src/BoxShape.cpp#L84">Original source, line 84</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L84">Original source, line 84</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -932,7 +932,7 @@ double zHalfLength = m_localZ.Length() / 2.0;
 
 **local** · `s-d746896581e19b6d6f0954ff`
 
-<a href="../../../../../src/BoxShape.cpp#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L86">Original source, line 86</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -954,7 +954,7 @@ Vector3d x = m_localX;
 
 **local** · `s-f5347665a32da8cb7650227c`
 
-<a href="../../../../../src/BoxShape.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -976,7 +976,7 @@ Vector3d y = m_localY;
 
 **local** · `s-775eacbc480832c1c52feb8c`
 
-<a href="../../../../../src/BoxShape.cpp#L88">Original source, line 88</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L88">Original source, line 88</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -998,7 +998,7 @@ Vector3d z = m_localZ;
 
 **local** · `s-1f54d15c93fe1359ed52beea`
 
-<a href="../../../../../src/BoxShape.cpp#L93">Original source, line 93</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L93">Original source, line 93</a>
 
 Enclosing declaration: [BoxShape::GetClosestPointOnBox](BoxShape.cpp.md#s-6bb6449edafdc522fe64b216)
 
@@ -1020,7 +1020,7 @@ double dist = d * x;
 
 **method** · `s-d829d132e09b5268bdc13c86`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 ```cpp
 bool BoxShape::RayIntersect(const Vector3d origin, const Vector3d ray, BoxSide& side1, double& d1, BoxSide& side2, double& d2)
@@ -1077,7 +1077,7 @@ bool BoxShape::RayIntersect(const Vector3d origin, const Vector3d ray, BoxSide& 
 
 **parameter** · `s-082a817a2781872301e682d4`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1097,7 +1097,7 @@ const Vector3d origin
 
 **parameter** · `s-057ff1a075086916badc83c8`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1117,7 +1117,7 @@ const Vector3d ray
 
 **parameter** · `s-134b1d7ad70735ff522435c9`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1137,7 +1137,7 @@ BoxSide& side1
 
 **parameter** · `s-47660dd3128cff54945667c3`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1157,7 +1157,7 @@ double& d1
 
 **parameter** · `s-e0afd906f39648bfc82f10f9`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1177,7 +1177,7 @@ BoxSide& side2
 
 **parameter** · `s-c5a52294fb5799e4b15c5026`
 
-<a href="../../../../../src/BoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1197,7 +1197,7 @@ double& d2
 
 **local** · `s-3fb3ac14c88d0c0d93a407d8`
 
-<a href="../../../../../src/BoxShape.cpp#L135">Original source, line 135</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L135">Original source, line 135</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1239,7 +1239,7 @@ const std::array<const Vector3d, 3> boxVectors = { m_localX, m_localY, m_localZ 
 
 **local** · `s-50d0e113f31b32e899366662`
 
-<a href="../../../../../src/BoxShape.cpp#L136">Original source, line 136</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L136">Original source, line 136</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1260,7 +1260,7 @@ std::array<double, 3> tmin;
 
 **local** · `s-8cccd8faa2130fdf3a3c9db7`
 
-<a href="../../../../../src/BoxShape.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1281,7 +1281,7 @@ std::array<double, 3> tmax;
 
 **local** · `s-0936d08f121198d0e4cfc301`
 
-<a href="../../../../../src/BoxShape.cpp#L138">Original source, line 138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L138">Original source, line 138</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1302,7 +1302,7 @@ std::array<char, 3> revert;
 
 **local** · `s-277acd22a53c6cb661cccc0d`
 
-<a href="../../../../../src/BoxShape.cpp#L139">Original source, line 139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L139">Original source, line 139</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1332,7 +1332,7 @@ static const std::array<std::array<BoxSide, 2>, 3> sideMapping = {
 
 **local** · `s-350e873905b5c4bda791060b`
 
-<a href="../../../../../src/BoxShape.cpp#L146">Original source, line 146</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L146">Original source, line 146</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1361,7 +1361,7 @@ const Vector3d originInBoxFrame = origin - GetCenter();
 
 **local** · `s-e40ec4c543d167c535c217aa`
 
-<a href="../../../../../src/BoxShape.cpp#L148">Original source, line 148</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L148">Original source, line 148</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1383,7 +1383,7 @@ size_t i = 0;
 
 **local** · `s-76048d8a9a004ff00065165c`
 
-<a href="../../../../../src/BoxShape.cpp#L151">Original source, line 151</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L151">Original source, line 151</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1408,7 +1408,7 @@ const auto armLengthSq = boxVectors[i].LengthSq();
 
 **local** · `s-c0b5b055e1cf0e20ab2f4461`
 
-<a href="../../../../../src/BoxShape.cpp#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L152">Original source, line 152</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1433,7 +1433,7 @@ const auto armOrigin = boxVectors[i] * originInBoxFrame;
 
 **local** · `s-e2210214fb47b83164218d9b`
 
-<a href="../../../../../src/BoxShape.cpp#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L153">Original source, line 153</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1458,7 +1458,7 @@ const auto armRay = boxVectors[i] * ray;
 
 **local** · `s-21243f4cc80c641ca1fa6dc1`
 
-<a href="../../../../../src/BoxShape.cpp#L173">Original source, line 173</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L173">Original source, line 173</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1480,7 +1480,7 @@ size_t indexMin = std::max_element(tmin.begin(), tmin.end()) - tmin.begin();
 
 **local** · `s-d3911dec27cb8c989ab66fe8`
 
-<a href="../../../../../src/BoxShape.cpp#L174">Original source, line 174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L174">Original source, line 174</a>
 
 Enclosing declaration: [BoxShape::RayIntersect](BoxShape.cpp.md#s-d829d132e09b5268bdc13c86)
 
@@ -1502,7 +1502,7 @@ size_t indexMax = std::min_element(tmax.begin(), tmax.end()) - tmax.begin();
 
 **variable** · `s-67c83c6ab0aef98730fe8e43`
 
-<a href="../../../../../src/BoxShape.cpp#L189">Original source, line 189</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L189">Original source, line 189</a>
 
 ```cpp
 static BoxSide CONNECTED_SIDES[8][3] = {
@@ -1534,7 +1534,7 @@ static BoxSide CONNECTED_SIDES[8][3] = {
 
 **method** · `s-93063b0ad78dc209e20acf56`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 ```cpp
 bool BoxShape::CollideWithSphere(Vector3d spherePosition, double sphereRadius, Vector3d sphereVelocity, Vector3d & collisionPoint, double & collisionTime, Vector3d& normal)
@@ -1591,7 +1591,7 @@ bool BoxShape::CollideWithSphere(Vector3d spherePosition, double sphereRadius, V
 
 **parameter** · `s-6cd58133423f2c07fdc730f7`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1611,7 +1611,7 @@ Vector3d spherePosition
 
 **parameter** · `s-136b798fdcc81a9a4356b094`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1631,7 +1631,7 @@ double sphereRadius
 
 **parameter** · `s-b22d05f159c6d2f17c107ab3`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1651,7 +1651,7 @@ Vector3d sphereVelocity
 
 **parameter** · `s-451dd1837490e96d3deb6848`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1671,7 +1671,7 @@ Vector3d & collisionPoint
 
 **parameter** · `s-e283c3804a338ba43baf7365`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1691,7 +1691,7 @@ double & collisionTime
 
 **parameter** · `s-a72df07d5a898884673a4e86`
 
-<a href="../../../../../src/BoxShape.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1711,7 +1711,7 @@ Vector3d& normal
 
 **local** · `s-03665adae6e590ccb56e264f`
 
-<a href="../../../../../src/BoxShape.cpp#L202">Original source, line 202</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L202">Original source, line 202</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1733,7 +1733,7 @@ BoxCorner closestCorner = GetClosestCornerToPoint( spherePosition );
 
 **local** · `s-05a462cedafe117102efae1c`
 
-<a href="../../../../../src/BoxShape.cpp#L203">Original source, line 203</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L203">Original source, line 203</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1754,7 +1754,7 @@ BoxSide collisionSide;
 
 **local** · `s-c8ffe148ae305979442eb1ef`
 
-<a href="../../../../../src/BoxShape.cpp#L204">Original source, line 204</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L204">Original source, line 204</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1776,7 +1776,7 @@ bool couldAlreadyBeInCollision = true;
 
 **local** · `s-90b338ad9d92f3510ef373bb`
 
-<a href="../../../../../src/BoxShape.cpp#L205">Original source, line 205</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L205">Original source, line 205</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1798,7 +1798,7 @@ double shortestDistance = -1.0;
 
 **local** · `s-15c7cce9277eab6384d55fb8`
 
-<a href="../../../../../src/BoxShape.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1819,7 +1819,7 @@ int closestHalfspace;
 
 **local** · `s-7ad99b0d03cac53211391f8e`
 
-<a href="../../../../../src/BoxShape.cpp#L208">Original source, line 208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L208">Original source, line 208</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1841,7 +1841,7 @@ int i = 0;
 
 **local** · `s-8f9ec6904bdb30fd4fd5b477`
 
-<a href="../../../../../src/BoxShape.cpp#L214">Original source, line 214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L214">Original source, line 214</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1871,7 +1871,7 @@ Vector3d collidingPointOnSphere = GetPointOnBallThatFirstIntersectsPlane( sphere
 
 **local** · `s-5484d39dc69d5ba22935b82c`
 
-<a href="../../../../../src/BoxShape.cpp#L215">Original source, line 215</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L215">Original source, line 215</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1893,7 +1893,7 @@ Vector3d fromSphere = m_sides[collisionSide].m_a - collidingPointOnSphere;
 
 **local** · `s-6ec02193aa759f42ea34795e`
 
-<a href="../../../../../src/BoxShape.cpp#L216">Original source, line 216</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L216">Original source, line 216</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1915,7 +1915,7 @@ double halfspaceDistance = (m_sides[collisionSide].m_normal * fromSphere);
 
 **local** · `s-48fc21460f05205427f37ca4`
 
-<a href="../../../../../src/BoxShape.cpp#L234">Original source, line 234</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L234">Original source, line 234</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1937,7 +1937,7 @@ Vector3d cp = GetClosestPointOnBox(spherePosition);
 
 **local** · `s-58257eda764f34fe83dcb770`
 
-<a href="../../../../../src/BoxShape.cpp#L236">Original source, line 236</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L236">Original source, line 236</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1959,7 +1959,7 @@ double normalLen = normal.Length();
 
 **local** · `s-5327dbce638b4e629314a729`
 
-<a href="../../../../../src/BoxShape.cpp#L243">Original source, line 243</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L243">Original source, line 243</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -1988,7 +1988,7 @@ const auto sphereSpeed = sphereVelocity.Length();
 
 **local** · `s-d2d50525fe67d2bc990508ff`
 
-<a href="../../../../../src/BoxShape.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L252">Original source, line 252</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2013,7 +2013,7 @@ double d1, d2;
 
 **local** · `s-149dfb3f0803eeebe4a7fb10`
 
-<a href="../../../../../src/BoxShape.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L252">Original source, line 252</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2038,7 +2038,7 @@ double d1, d2;
 
 **local** · `s-d9ccb410cd354d1e76344e5e`
 
-<a href="../../../../../src/BoxShape.cpp#L253">Original source, line 253</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L253">Original source, line 253</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2059,7 +2059,7 @@ BoxSide side1, side2;
 
 **local** · `s-daab3e9c14500a2e97c86a38`
 
-<a href="../../../../../src/BoxShape.cpp#L253">Original source, line 253</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L253">Original source, line 253</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2080,7 +2080,7 @@ BoxSide side1, side2;
 
 **local** · `s-ba846a39b85eb3baf26c9a5b`
 
-<a href="../../../../../src/BoxShape.cpp#L275">Original source, line 275</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L275">Original source, line 275</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2106,7 +2106,7 @@ double extricationDistance = std::abs(sphereRadius - normalLen);
 
 **local** · `s-beb9e1260ac038c7b23e41f7`
 
-<a href="../../../../../src/BoxShape.cpp#L285">Original source, line 285</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L285">Original source, line 285</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2128,7 +2128,7 @@ int i = 0;
 
 **local** · `s-c781409f054de61a037feda0`
 
-<a href="../../../../../src/BoxShape.cpp#L288">Original source, line 288</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L288">Original source, line 288</a>
 
 Enclosing declaration: [BoxShape::CollideWithSphere](BoxShape.cpp.md#s-93063b0ad78dc209e20acf56)
 
@@ -2150,7 +2150,7 @@ bool collisionExists = m_sides[collisionSide].CollideWithSphere(spherePosition, 
 
 **method** · `s-a6b5f1c1838fed275b039a12`
 
-<a href="../../../../../src/BoxShape.cpp#L297">Original source, line 297</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L297">Original source, line 297</a>
 
 ```cpp
 Vector3d BoxShape::GetCenter()
@@ -2169,7 +2169,7 @@ Vector3d BoxShape::GetCenter()
 
 **local** · `s-2571f93cf9a45ec18bff26cc`
 
-<a href="../../../../../src/BoxShape.cpp#L299">Original source, line 299</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L299">Original source, line 299</a>
 
 Enclosing declaration: [BoxShape::GetCenter](BoxShape.cpp.md#s-a6b5f1c1838fed275b039a12)
 
@@ -2191,7 +2191,7 @@ Vector3d x = m_corners[CORNER_H] - m_corners[CORNER_A];
 
 **method** · `s-3e90ace741e2a54b9bb4547a`
 
-<a href="../../../../../src/BoxShape.cpp#L303">Original source, line 303</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/BoxShape.cpp#L303">Original source, line 303</a>
 
 ```cpp
 double BoxShape::GetBoundingRadius()

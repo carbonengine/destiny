@@ -10,7 +10,7 @@ Source SHA-256: `88db66374e0623b10626fee2c2e5e1acfc97d3b990ae51bd3a17cd99ff5bc9c
 
 **include** · `s-f879e37f87f423937b1eb936`
 
-<a href="../../../../../src/Settings.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "Settings.h"
@@ -26,7 +26,7 @@ Source SHA-256: `88db66374e0623b10626fee2c2e5e1acfc97d3b990ae51bd3a17cd99ff5bc9c
 
 **variable** · `s-c574af9c8488f5a896c546bd`
 
-<a href="../../../../../src/Settings.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L6">Original source, line 6</a>
 
 ```cpp
 extern size_t g_collisionMaxIterations = g_collisionMaxIterationsDefault;
@@ -49,7 +49,7 @@ extern size_t g_collisionMaxIterations = g_collisionMaxIterationsDefault;
 
 **variable** · `s-9e146886ec13ab171d8853ad`
 
-<a href="../../../../../src/Settings.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L7">Original source, line 7</a>
 
 ```cpp
 extern bool g_useIterativeCollision = g_useIterativeCollisionDefault;
@@ -72,7 +72,7 @@ extern bool g_useIterativeCollision = g_useIterativeCollisionDefault;
 
 **variable** · `s-4e73abcc78ccef55434c24d8`
 
-<a href="../../../../../src/Settings.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L8">Original source, line 8</a>
 
 ```cpp
 extern bool g_useDynamicalOrientation = g_useDynamicalOrientationDefault;
@@ -95,7 +95,7 @@ extern bool g_useDynamicalOrientation = g_useDynamicalOrientationDefault;
 
 **variable** · `s-6f4a753d4d8d7cb42e1eafe0`
 
-<a href="../../../../../src/Settings.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L9">Original source, line 9</a>
 
 ```cpp
 extern bool g_disableDynamicalOrientationForMissiles = g_disableDynamicalOrientationForMissilesDefault;
@@ -118,7 +118,7 @@ extern bool g_disableDynamicalOrientationForMissiles = g_disableDynamicalOrienta
 
 **variable** · `s-d661da6bed13b4f3d584b7c5`
 
-<a href="../../../../../src/Settings.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L10">Original source, line 10</a>
 
 ```cpp
 extern bool g_useNewOrbit = g_useNewOrbitDefault;
@@ -141,7 +141,7 @@ extern bool g_useNewOrbit = g_useNewOrbitDefault;
 
 **variable** · `s-c2a5583273a57ee32bc3dcae`
 
-<a href="../../../../../src/Settings.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L11">Original source, line 11</a>
 
 ```cpp
 extern GlobalSettings* s_globalSettings = new OGlobalSettings();
@@ -164,7 +164,7 @@ extern GlobalSettings* s_globalSettings = new OGlobalSettings();
 
 **method** · `s-1146e700fb308d1b98b779c4`
 
-<a href="../../../../../src/Settings.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L13">Original source, line 13</a>
 
 ```cpp
 PyObject* GlobalSettings::ApplyConfiguration( PyObject* args )
@@ -191,7 +191,7 @@ PyObject* GlobalSettings::ApplyConfiguration( PyObject* args )
 
 **parameter** · `s-138b9bc8f3c95d7f6e109e65`
 
-<a href="../../../../../src/Settings.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [GlobalSettings::ApplyConfiguration](Settings.cpp.md#s-1146e700fb308d1b98b779c4)
 
@@ -211,7 +211,7 @@ PyObject* args
 
 **local** · `s-3ec58ac180e4341df6a04520`
 
-<a href="../../../../../src/Settings.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [GlobalSettings::ApplyConfiguration](Settings.cpp.md#s-1146e700fb308d1b98b779c4)
 
@@ -232,7 +232,7 @@ PyObject* pyConfig;
 
 **local** · `s-b96170434fc3f31420e5569d`
 
-<a href="../../../../../src/Settings.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [GlobalSettings::ApplyConfiguration](Settings.cpp.md#s-1146e700fb308d1b98b779c4)
 
@@ -259,7 +259,7 @@ SettingsConfigurationPtr config(pyConfig);
 
 **macro\_use** · `s-946826e37b1a114d695f523f`
 
-<a href="../../../../../src/Settings.cpp#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L32">Original source, line 32</a>
 
 Enclosing declaration: [GlobalSettings::ApplyConfiguration](Settings.cpp.md#s-1146e700fb308d1b98b779c4)
 
@@ -279,7 +279,7 @@ Py_RETURN_NONE
 
 **method** · `s-09c3aad2a15322615583409e`
 
-<a href="../../../../../src/Settings.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L35">Original source, line 35</a>
 
 ```cpp
 PyObject* GlobalSettings::GetConfiguration( PyObject* args )
@@ -306,7 +306,7 @@ PyObject* GlobalSettings::GetConfiguration( PyObject* args )
 
 **parameter** · `s-966184c6843734f0f7c804d5`
 
-<a href="../../../../../src/Settings.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [GlobalSettings::GetConfiguration](Settings.cpp.md#s-09c3aad2a15322615583409e)
 
@@ -326,7 +326,7 @@ PyObject* args
 
 **local** · `s-a29f37c75d9a1b0ec38a057d`
 
-<a href="../../../../../src/Settings.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [GlobalSettings::GetConfiguration](Settings.cpp.md#s-09c3aad2a15322615583409e)
 
@@ -348,7 +348,7 @@ SettingsConfigurationPtr config = new OSettingsConfiguration();
 
 **method** · `s-42275dd4a5eaeac2407fbdff`
 
-<a href="../../../../../src/Settings.cpp#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L46">Original source, line 46</a>
 
 ```cpp
 PyObject* GlobalSettings::GetDefaultConfiguration( PyObject* args )
@@ -375,7 +375,7 @@ PyObject* GlobalSettings::GetDefaultConfiguration( PyObject* args )
 
 **parameter** · `s-f089ff2c49b40e02abbcbab9`
 
-<a href="../../../../../src/Settings.cpp#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L46">Original source, line 46</a>
 
 Enclosing declaration: [GlobalSettings::GetDefaultConfiguration](Settings.cpp.md#s-42275dd4a5eaeac2407fbdff)
 
@@ -395,7 +395,7 @@ PyObject* args
 
 **local** · `s-0c8a762a317ad7c993f9606b`
 
-<a href="../../../../../src/Settings.cpp#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L48">Original source, line 48</a>
 
 Enclosing declaration: [GlobalSettings::GetDefaultConfiguration](Settings.cpp.md#s-42275dd4a5eaeac2407fbdff)
 
@@ -417,7 +417,7 @@ SettingsConfigurationPtr config = new OSettingsConfiguration();
 
 **method** · `s-69fc5205b8caeb353d4affb1`
 
-<a href="../../../../../src/Settings.cpp#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L57">Original source, line 57</a>
 
 ```cpp
 PyObject* GlobalSettings::ResetConfiguration( PyObject* args )
@@ -444,7 +444,7 @@ PyObject* GlobalSettings::ResetConfiguration( PyObject* args )
 
 **parameter** · `s-90f36637a14623581af9fa52`
 
-<a href="../../../../../src/Settings.cpp#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L57">Original source, line 57</a>
 
 Enclosing declaration: [GlobalSettings::ResetConfiguration](Settings.cpp.md#s-69fc5205b8caeb353d4affb1)
 
@@ -464,7 +464,7 @@ PyObject* args
 
 **macro\_use** · `s-113f1cbe62e2f302ea36e5f9`
 
-<a href="../../../../../src/Settings.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [GlobalSettings::ResetConfiguration](Settings.cpp.md#s-69fc5205b8caeb353d4affb1)
 

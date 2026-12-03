@@ -10,7 +10,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **include** · `s-09c6d519a010852f639e5e6c`
 
-<a href="../../../../../src/Partition.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **include** · `s-89999a67ed36b258b80a47de`
 
-<a href="../../../../../src/Partition.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Partition.h"
@@ -38,7 +38,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **include** · `s-c5ab98efdc324e6a82e2583d`
 
-<a href="../../../../../src/Partition.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L5">Original source, line 5</a>
 
 ```cpp
 #include "Box.h"
@@ -50,7 +50,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **include** · `s-07b54128f2f8126c69848cc5`
 
-<a href="../../../../../src/Partition.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -62,7 +62,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **include** · `s-4017ac33895d441f64dbef18`
 
-<a href="../../../../../src/Partition.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L7">Original source, line 7</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -74,7 +74,7 @@ Source SHA-256: `ed46c5caaf1e2fd926ddb63b3021a4c5034c6a2b67f67ab2ec2a391798a4467
 
 **variable** · `s-583110809d91e5197b10192c`
 
-<a href="../../../../../src/Partition.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L9">Original source, line 9</a>
 
 ```cpp
 static CcpLogChannel_t s_chPart = CCP_LOG_DEFINE_CHANNEL( "Partition" );
@@ -97,7 +97,7 @@ static CcpLogChannel_t s_chPart = CCP_LOG_DEFINE_CHANNEL( "Partition" );
 
 **macro\_use** · `s-4cb0fac89eff865a57641311`
 
-<a href="../../../../../src/Partition.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [s\_chPart](Partition.cpp.md#s-583110809d91e5197b10192c)
 
@@ -120,7 +120,7 @@ CCP_LOG_DEFINE_CHANNEL( "Partition" )
 
 **variable** · `s-33b78590e6cb51320fc4550e`
 
-<a href="../../../../../src/Partition.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L14">Original source, line 14</a>
 
 ```cpp
 Partition::NearbyCriteria collisionCase1(1), collisionCase3(3);
@@ -148,7 +148,7 @@ Partition::NearbyCriteria collisionCase1(1), collisionCase3(3);
 
 **variable** · `s-975270e00b396e48bcc52b03`
 
-<a href="../../../../../src/Partition.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L14">Original source, line 14</a>
 
 ```cpp
 Partition::NearbyCriteria collisionCase1(1), collisionCase3(3);
@@ -176,7 +176,7 @@ Partition::NearbyCriteria collisionCase1(1), collisionCase3(3);
 
 **constructor** · `s-52a394c6a1446e337729b17f`
 
-<a href="../../../../../src/Partition.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L19">Original source, line 19</a>
 
 ```cpp
 Partition::Partition():
@@ -208,7 +208,7 @@ Partition::Partition():
 
 **local** · `s-c6e8e832cff8dc91fe9aba54`
 
-<a href="../../../../../src/Partition.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L26">Original source, line 26</a>
 
 Enclosing declaration: [Partition::Partition](Partition.cpp.md#s-52a394c6a1446e337729b17f)
 
@@ -238,7 +238,7 @@ double bigbox = (1 << (2*mNumberOfLevels))*mGridUnit*0.25;
 
 **local** · `s-36c26eabc7a9ce484b3642a1`
 
-<a href="../../../../../src/Partition.cpp#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L27">Original source, line 27</a>
 
 Enclosing declaration: [Partition::Partition](Partition.cpp.md#s-52a394c6a1446e337729b17f)
 
@@ -259,7 +259,7 @@ double width;
 
 **local** · `s-42c64ffd88b37572bd38e7af`
 
-<a href="../../../../../src/Partition.cpp#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L28">Original source, line 28</a>
 
 Enclosing declaration: [Partition::Partition](Partition.cpp.md#s-52a394c6a1446e337729b17f)
 
@@ -280,7 +280,7 @@ int64_t grid;
 
 **local** · `s-d7248ca46bc25cd40c8029d6`
 
-<a href="../../../../../src/Partition.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [Partition::Partition](Partition.cpp.md#s-52a394c6a1446e337729b17f)
 
@@ -302,7 +302,7 @@ int i=0;
 
 **method** · `s-43e4e501239c96a30ca201aa`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 ```cpp
 void Partition::GetBoxKey(const Vector3d& pos, long level, int64_t& ix, int64_t& iy, int64_t& iz)
@@ -353,7 +353,7 @@ void Partition::GetBoxKey(const Vector3d& pos, long level, int64_t& ix, int64_t&
 
 **parameter** · `s-89c759069c19de820084927d`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -373,7 +373,7 @@ const Vector3d& pos
 
 **parameter** · `s-26b2ba694bd5616de12b3061`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -393,7 +393,7 @@ long level
 
 **parameter** · `s-c67486ca7fe50a5f29470b37`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -413,7 +413,7 @@ int64_t& ix
 
 **parameter** · `s-261eab9a7b38f2a94bdbe4c9`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -433,7 +433,7 @@ int64_t& iy
 
 **parameter** · `s-4e3a9ce13293618fe4b47071`
 
-<a href="../../../../../src/Partition.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -453,7 +453,7 @@ int64_t& iz
 
 **local** · `s-740c07df0c38b22699916dd6`
 
-<a href="../../../../../src/Partition.cpp#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L52">Original source, line 52</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -475,7 +475,7 @@ double boxWidth = mLevelWidth[level];
 
 **local** · `s-554524abdb9bad8398955b42`
 
-<a href="../../../../../src/Partition.cpp#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L53">Original source, line 53</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -497,7 +497,7 @@ double fac = 1.0 / boxWidth;
 
 **local** · `s-70d573b7e9d2bf45cacefc0b`
 
-<a href="../../../../../src/Partition.cpp#L54">Original source, line 54</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L54">Original source, line 54</a>
 
 Enclosing declaration: [Partition::GetBoxKey](Partition.cpp.md#s-43e4e501239c96a30ca201aa)
 
@@ -519,7 +519,7 @@ int64_t n = mLevelGrid[level];
 
 **method** · `s-e3385d113adc64cb817b8cf9`
 
-<a href="../../../../../src/Partition.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L64">Original source, line 64</a>
 
 ```cpp
 Box* Partition::GetBox(int64_t ix, int64_t iy, int64_t iz,  long level)
@@ -576,7 +576,7 @@ Box* Partition::GetBox(int64_t ix, int64_t iy, int64_t iz,  long level)
 
 **parameter** · `s-eba4fc2bf3bf878db74a3809`
 
-<a href="../../../../../src/Partition.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -596,7 +596,7 @@ int64_t ix
 
 **parameter** · `s-13d268b80313794cec66f613`
 
-<a href="../../../../../src/Partition.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -616,7 +616,7 @@ int64_t iy
 
 **parameter** · `s-5e4c825d989b03a66ddea1cc`
 
-<a href="../../../../../src/Partition.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -636,7 +636,7 @@ int64_t iz
 
 **parameter** · `s-1c2c9293eac65f850189de08`
 
-<a href="../../../../../src/Partition.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -656,7 +656,7 @@ long level
 
 **local** · `s-859edb32207faac2f39a7d98`
 
-<a href="../../../../../src/Partition.cpp#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L66">Original source, line 66</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -677,7 +677,7 @@ Box *box;
 
 **local** · `s-bc46b089153976f2cf10a9a8`
 
-<a href="../../../../../src/Partition.cpp#L73">Original source, line 73</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L73">Original source, line 73</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e3385d113adc64cb817b8cf9)
 
@@ -707,7 +707,7 @@ int64_t n = mLevelGrid[level];
 
 **method** · `s-11b7b24979e12b1d666b1925`
 
-<a href="../../../../../src/Partition.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L87">Original source, line 87</a>
 
 ```cpp
 Box* Partition::CheckBox(int64_t ix, int64_t iy, int64_t iz,  long level)
@@ -752,7 +752,7 @@ Box* Partition::CheckBox(int64_t ix, int64_t iy, int64_t iz,  long level)
 
 **parameter** · `s-0c2fa4673c40d3ca8d61f857`
 
-<a href="../../../../../src/Partition.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -772,7 +772,7 @@ int64_t ix
 
 **parameter** · `s-ab222235cda5213050332b8f`
 
-<a href="../../../../../src/Partition.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -792,7 +792,7 @@ int64_t iy
 
 **parameter** · `s-f3b4232fe2e9cbec5010e1e9`
 
-<a href="../../../../../src/Partition.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -812,7 +812,7 @@ int64_t iz
 
 **parameter** · `s-e119091ba87974832747fc54`
 
-<a href="../../../../../src/Partition.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -832,7 +832,7 @@ long level
 
 **local** · `s-2e15dabbda3e1d7cef899362`
 
-<a href="../../../../../src/Partition.cpp#L94">Original source, line 94</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L94">Original source, line 94</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -862,7 +862,7 @@ int64_t n = mLevelGrid[level];
 
 **local** · `s-0869864921055a888e3f08c0`
 
-<a href="../../../../../src/Partition.cpp#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L96">Original source, line 96</a>
 
 Enclosing declaration: [Partition::CheckBox](Partition.cpp.md#s-11b7b24979e12b1d666b1925)
 
@@ -884,7 +884,7 @@ MapOfBoxes::iterator srcIt = mLevels[level].find(Key(ix,iy,iz,n));
 
 **method** · `s-e4b326b6d66507e7c8cd6a64`
 
-<a href="../../../../../src/Partition.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L108">Original source, line 108</a>
 
 ```cpp
 Box* Partition::GetBox(double radius, const Vector3d& pos, bool create)
@@ -935,7 +935,7 @@ Box* Partition::GetBox(double radius, const Vector3d& pos, bool create)
 
 **parameter** · `s-d0f9af9d1f89a184690e908b`
 
-<a href="../../../../../src/Partition.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -955,7 +955,7 @@ double radius
 
 **parameter** · `s-41e398da01bac18975cf1062`
 
-<a href="../../../../../src/Partition.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -975,7 +975,7 @@ const Vector3d& pos
 
 **parameter** · `s-8a03176959acddaf81f81a06`
 
-<a href="../../../../../src/Partition.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -995,7 +995,7 @@ bool create
 
 **local** · `s-abb755420028ee16c1bcc884`
 
-<a href="../../../../../src/Partition.cpp#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L111">Original source, line 111</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1021,7 +1021,7 @@ int level = 0;
 
 **local** · `s-589d7b89083ab9929a0a9455`
 
-<a href="../../../../../src/Partition.cpp#L113">Original source, line 113</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L113">Original source, line 113</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1043,7 +1043,7 @@ int i=0;
 
 **local** · `s-41e87da8733292eb43f184e9`
 
-<a href="../../../../../src/Partition.cpp#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L121">Original source, line 121</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1065,7 +1065,7 @@ double boxWidth = mLevelWidth[level];
 
 **local** · `s-4d50a4ab8018fac3235aaeb3`
 
-<a href="../../../../../src/Partition.cpp#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L122">Original source, line 122</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1087,7 +1087,7 @@ double fac = 1.0/boxWidth;
 
 **local** · `s-6fd157ad29442c6abcb24d01`
 
-<a href="../../../../../src/Partition.cpp#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L123">Original source, line 123</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1109,7 +1109,7 @@ int64_t n = mLevelGrid[level];
 
 **local** · `s-1853cab80c2a754d548870b0`
 
-<a href="../../../../../src/Partition.cpp#L126">Original source, line 126</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L126">Original source, line 126</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1135,7 +1135,7 @@ int64_t ix = int64_t((pos.x+0.5*boxWidth*n)*fac);
 
 **local** · `s-6441f1e65be323aba7d12061`
 
-<a href="../../../../../src/Partition.cpp#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L127">Original source, line 127</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1157,7 +1157,7 @@ int64_t iy = int64_t((pos.y+0.5*boxWidth*n)*fac);
 
 **local** · `s-2fbb2ada11a66f104ae2262a`
 
-<a href="../../../../../src/Partition.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [Partition::GetBox](Partition.cpp.md#s-e4b326b6d66507e7c8cd6a64)
 
@@ -1179,7 +1179,7 @@ int64_t iz = int64_t((pos.z+0.5*boxWidth*n)*fac);
 
 **method** · `s-bade3979d678f54d7e84b5be`
 
-<a href="../../../../../src/Partition.cpp#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L143">Original source, line 143</a>
 
 ```cpp
 Box* Partition::GetExistingTopBox(const Vector3d& pos)
@@ -1218,7 +1218,7 @@ Box* Partition::GetExistingTopBox(const Vector3d& pos)
 
 **parameter** · `s-35e1be5e83282e650ccf4593`
 
-<a href="../../../../../src/Partition.cpp#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L143">Original source, line 143</a>
 
 Enclosing declaration: [Partition::GetExistingTopBox](Partition.cpp.md#s-bade3979d678f54d7e84b5be)
 
@@ -1238,7 +1238,7 @@ const Vector3d& pos
 
 **method** · `s-c67b870aaaa6ccdc8b9a718e`
 
-<a href="../../../../../src/Partition.cpp#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L152">Original source, line 152</a>
 
 ```cpp
 void Partition::GetBoxCenter(int level,  Vector3d& pos)
@@ -1283,7 +1283,7 @@ void Partition::GetBoxCenter(int level,  Vector3d& pos)
 
 **parameter** · `s-709e8012cabcd74c7d53b6a8`
 
-<a href="../../../../../src/Partition.cpp#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L152">Original source, line 152</a>
 
 Enclosing declaration: [Partition::GetBoxCenter](Partition.cpp.md#s-c67b870aaaa6ccdc8b9a718e)
 
@@ -1303,7 +1303,7 @@ int level
 
 **parameter** · `s-4c200f58731b7a61b548937b`
 
-<a href="../../../../../src/Partition.cpp#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L152">Original source, line 152</a>
 
 Enclosing declaration: [Partition::GetBoxCenter](Partition.cpp.md#s-c67b870aaaa6ccdc8b9a718e)
 
@@ -1323,7 +1323,7 @@ Vector3d& pos
 
 **local** · `s-c8f60c7832edc8f1089e08e4`
 
-<a href="../../../../../src/Partition.cpp#L154">Original source, line 154</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L154">Original source, line 154</a>
 
 Enclosing declaration: [Partition::GetBoxCenter](Partition.cpp.md#s-c67b870aaaa6ccdc8b9a718e)
 
@@ -1345,7 +1345,7 @@ double boxWidth = mLevelWidth[level];
 
 **local** · `s-18c0ff4dc776aced30f5ce12`
 
-<a href="../../../../../src/Partition.cpp#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L155">Original source, line 155</a>
 
 Enclosing declaration: [Partition::GetBoxCenter](Partition.cpp.md#s-c67b870aaaa6ccdc8b9a718e)
 
@@ -1367,7 +1367,7 @@ double fac = 1.0/boxWidth;
 
 **local** · `s-454938ec2f025edf97b1308c`
 
-<a href="../../../../../src/Partition.cpp#L156">Original source, line 156</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L156">Original source, line 156</a>
 
 Enclosing declaration: [Partition::GetBoxCenter](Partition.cpp.md#s-c67b870aaaa6ccdc8b9a718e)
 
@@ -1389,7 +1389,7 @@ int64_t n = mLevelGrid[level];
 
 **method** · `s-b449e031ec9b5e82be3cbd1f`
 
-<a href="../../../../../src/Partition.cpp#L168">Original source, line 168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L168">Original source, line 168</a>
 
 ```cpp
 int Partition::GetSize()
@@ -1420,7 +1420,7 @@ int Partition::GetSize()
 
 **local** · `s-ad2e8292e800bf743df01e25`
 
-<a href="../../../../../src/Partition.cpp#L170">Original source, line 170</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L170">Original source, line 170</a>
 
 Enclosing declaration: [Partition::GetSize](Partition.cpp.md#s-b449e031ec9b5e82be3cbd1f)
 
@@ -1442,7 +1442,7 @@ size_t sum = 0;
 
 **local** · `s-7d4d9eed62f7c0ae00762983`
 
-<a href="../../../../../src/Partition.cpp#L171">Original source, line 171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L171">Original source, line 171</a>
 
 Enclosing declaration: [Partition::GetSize](Partition.cpp.md#s-b449e031ec9b5e82be3cbd1f)
 
@@ -1464,7 +1464,7 @@ unsigned i = 0;
 
 **method** · `s-bc45d63151e0924f2f4adf1e`
 
-<a href="../../../../../src/Partition.cpp#L183">Original source, line 183</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L183">Original source, line 183</a>
 
 ```cpp
 Box* Partition::GetTopmost(Box *box)
@@ -1503,7 +1503,7 @@ Box* Partition::GetTopmost(Box *box)
 
 **parameter** · `s-2bf4b9186240d26afd18f1c1`
 
-<a href="../../../../../src/Partition.cpp#L183">Original source, line 183</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L183">Original source, line 183</a>
 
 Enclosing declaration: [Partition::GetTopmost](Partition.cpp.md#s-bc45d63151e0924f2f4adf1e)
 
@@ -1523,7 +1523,7 @@ Box *box
 
 **method** · `s-32e9bb281053aca95d01b0a4`
 
-<a href="../../../../../src/Partition.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L200">Original source, line 200</a>
 
 ```cpp
 Box* Partition::GetOffsetBox(Box *box,int64_t i,int64_t j,int64_t k)
@@ -1580,7 +1580,7 @@ Box* Partition::GetOffsetBox(Box *box,int64_t i,int64_t j,int64_t k)
 
 **parameter** · `s-4fadc2a8441c0451d2dc8b93`
 
-<a href="../../../../../src/Partition.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [Partition::GetOffsetBox](Partition.cpp.md#s-32e9bb281053aca95d01b0a4)
 
@@ -1600,7 +1600,7 @@ Box *box
 
 **parameter** · `s-c4cf957ff0852da097046e74`
 
-<a href="../../../../../src/Partition.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [Partition::GetOffsetBox](Partition.cpp.md#s-32e9bb281053aca95d01b0a4)
 
@@ -1620,7 +1620,7 @@ int64_t i
 
 **parameter** · `s-89c6d4063465dc401113e95b`
 
-<a href="../../../../../src/Partition.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [Partition::GetOffsetBox](Partition.cpp.md#s-32e9bb281053aca95d01b0a4)
 
@@ -1640,7 +1640,7 @@ int64_t j
 
 **parameter** · `s-6237d3a94d66a4a346638ac5`
 
-<a href="../../../../../src/Partition.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [Partition::GetOffsetBox](Partition.cpp.md#s-32e9bb281053aca95d01b0a4)
 
@@ -1660,7 +1660,7 @@ int64_t k
 
 **method** · `s-2765687395e5a3c0a5cbc193`
 
-<a href="../../../../../src/Partition.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L212">Original source, line 212</a>
 
 ```cpp
 Box* Partition::CheckOffsetBox(Box *box,int64_t i,int64_t j,int64_t k)
@@ -1717,7 +1717,7 @@ Box* Partition::CheckOffsetBox(Box *box,int64_t i,int64_t j,int64_t k)
 
 **parameter** · `s-acadca05700da2af96408912`
 
-<a href="../../../../../src/Partition.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Partition::CheckOffsetBox](Partition.cpp.md#s-2765687395e5a3c0a5cbc193)
 
@@ -1737,7 +1737,7 @@ Box *box
 
 **parameter** · `s-3895ff164304957d764eaaf2`
 
-<a href="../../../../../src/Partition.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Partition::CheckOffsetBox](Partition.cpp.md#s-2765687395e5a3c0a5cbc193)
 
@@ -1757,7 +1757,7 @@ int64_t i
 
 **parameter** · `s-0df814382e58bffa30be2db2`
 
-<a href="../../../../../src/Partition.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Partition::CheckOffsetBox](Partition.cpp.md#s-2765687395e5a3c0a5cbc193)
 
@@ -1777,7 +1777,7 @@ int64_t j
 
 **parameter** · `s-44edf50525ca8c2836efd0b8`
 
-<a href="../../../../../src/Partition.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Partition::CheckOffsetBox](Partition.cpp.md#s-2765687395e5a3c0a5cbc193)
 
@@ -1797,7 +1797,7 @@ int64_t k
 
 **method** · `s-56a9e76771d62c4d0508ded2`
 
-<a href="../../../../../src/Partition.cpp#L224">Original source, line 224</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L224">Original source, line 224</a>
 
 ```cpp
 void Partition::ClearTraversalFlag()
@@ -1828,7 +1828,7 @@ void Partition::ClearTraversalFlag()
 
 **local** · `s-99bf2eef4d1b2798075c996f`
 
-<a href="../../../../../src/Partition.cpp#L226">Original source, line 226</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L226">Original source, line 226</a>
 
 Enclosing declaration: [Partition::ClearTraversalFlag](Partition.cpp.md#s-56a9e76771d62c4d0508ded2)
 
@@ -1849,7 +1849,7 @@ MapOfBoxes::iterator boxIt;
 
 **method** · `s-5d2cbe57afe3cb16cbf3786e`
 
-<a href="../../../../../src/Partition.cpp#L239">Original source, line 239</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L239">Original source, line 239</a>
 
 ```cpp
 void Partition::DumpPartition()
@@ -1880,7 +1880,7 @@ void Partition::DumpPartition()
 
 **local** · `s-567469f8224d0183b1bb198f`
 
-<a href="../../../../../src/Partition.cpp#L241">Original source, line 241</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L241">Original source, line 241</a>
 
 Enclosing declaration: [Partition::DumpPartition](Partition.cpp.md#s-5d2cbe57afe3cb16cbf3786e)
 
@@ -1902,7 +1902,7 @@ int i=0;
 
 **local** · `s-3eee34b0232d8b577b8cab9c`
 
-<a href="../../../../../src/Partition.cpp#L243">Original source, line 243</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L243">Original source, line 243</a>
 
 Enclosing declaration: [Partition::DumpPartition](Partition.cpp.md#s-5d2cbe57afe3cb16cbf3786e)
 
@@ -1923,7 +1923,7 @@ MapOfBoxes::iterator it;
 
 **local** · `s-35d1e56265eb155a4c8f5725`
 
-<a href="../../../../../src/Partition.cpp#L246">Original source, line 246</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L246">Original source, line 246</a>
 
 Enclosing declaration: [Partition::DumpPartition](Partition.cpp.md#s-5d2cbe57afe3cb16cbf3786e)
 
@@ -1945,7 +1945,7 @@ Box *box = it->second;
 
 **macro\_use** · `s-013cc1403ad6941c21a4be46`
 
-<a href="../../../../../src/Partition.cpp#L247">Original source, line 247</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L247">Original source, line 247</a>
 
 Enclosing declaration: [Partition::DumpPartition](Partition.cpp.md#s-5d2cbe57afe3cb16cbf3786e)
 
@@ -1975,7 +1975,7 @@ CCP_LOG_CH( s_chPart,"Level %d: %d balls and %d children in Box [%I64d,%I64d,%I6
 
 **function** · `s-418c8b178a0f2adff33f6de2`
 
-<a href="../../../../../src/Partition.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L252">Original source, line 252</a>
 
 ```cpp
 bool isNotMissile(Ball* ball)
@@ -2002,7 +2002,7 @@ bool isNotMissile(Ball* ball)
 
 **parameter** · `s-2f69000533063478df83c05b`
 
-<a href="../../../../../src/Partition.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L252">Original source, line 252</a>
 
 Enclosing declaration: [isNotMissile](Partition.cpp.md#s-418c8b178a0f2adff33f6de2)
 
@@ -2022,7 +2022,7 @@ Ball* ball
 
 **method** · `s-38fa24f13aa43ad71cc0d7f5`
 
-<a href="../../../../../src/Partition.cpp#L262">Original source, line 262</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L262">Original source, line 262</a>
 
 ```cpp
 void Partition::ExplodeChildren(SortedSetOfBoxes &children, BoxVectorInsertor &ins)
@@ -2067,7 +2067,7 @@ void Partition::ExplodeChildren(SortedSetOfBoxes &children, BoxVectorInsertor &i
 
 **parameter** · `s-87dae88deed669dfc0a8c2a2`
 
-<a href="../../../../../src/Partition.cpp#L262">Original source, line 262</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L262">Original source, line 262</a>
 
 Enclosing declaration: [Partition::ExplodeChildren](Partition.cpp.md#s-38fa24f13aa43ad71cc0d7f5)
 
@@ -2087,7 +2087,7 @@ SortedSetOfBoxes &children
 
 **parameter** · `s-2a70fbf543c739c365584e79`
 
-<a href="../../../../../src/Partition.cpp#L262">Original source, line 262</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L262">Original source, line 262</a>
 
 Enclosing declaration: [Partition::ExplodeChildren](Partition.cpp.md#s-38fa24f13aa43ad71cc0d7f5)
 
@@ -2107,7 +2107,7 @@ BoxVectorInsertor &ins
 
 **local** · `s-f859517eef0d67fca2a70894`
 
-<a href="../../../../../src/Partition.cpp#L264">Original source, line 264</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L264">Original source, line 264</a>
 
 Enclosing declaration: [Partition::ExplodeChildren](Partition.cpp.md#s-38fa24f13aa43ad71cc0d7f5)
 
@@ -2128,7 +2128,7 @@ SortedSetOfBoxes::iterator it;
 
 **local** · `s-f0d7e3878820937019a3f97d`
 
-<a href="../../../../../src/Partition.cpp#L265">Original source, line 265</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L265">Original source, line 265</a>
 
 Enclosing declaration: [Partition::ExplodeChildren](Partition.cpp.md#s-38fa24f13aa43ad71cc0d7f5)
 
@@ -2149,7 +2149,7 @@ Box *box;
 
 **method** · `s-1323c75581f85860a2462e5d`
 
-<a href="../../../../../src/Partition.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L283">Original source, line 283</a>
 
 ```cpp
 void Partition::GetProximityCandidates(Ball* ball, VectorOfBalls& uni, VectorOfStaticCollidables& uniStat, bool isMaster)
@@ -2200,7 +2200,7 @@ void Partition::GetProximityCandidates(Ball* ball, VectorOfBalls& uni, VectorOfS
 
 **parameter** · `s-33feada1188fe5d3cca53268`
 
-<a href="../../../../../src/Partition.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L283">Original source, line 283</a>
 
 Enclosing declaration: [Partition::GetProximityCandidates](Partition.cpp.md#s-1323c75581f85860a2462e5d)
 
@@ -2220,7 +2220,7 @@ Ball* ball
 
 **parameter** · `s-e99dce0c052199b9fed5d541`
 
-<a href="../../../../../src/Partition.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L283">Original source, line 283</a>
 
 Enclosing declaration: [Partition::GetProximityCandidates](Partition.cpp.md#s-1323c75581f85860a2462e5d)
 
@@ -2240,7 +2240,7 @@ VectorOfBalls& uni
 
 **parameter** · `s-b148a33304cb9c51e5854b4b`
 
-<a href="../../../../../src/Partition.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L283">Original source, line 283</a>
 
 Enclosing declaration: [Partition::GetProximityCandidates](Partition.cpp.md#s-1323c75581f85860a2462e5d)
 
@@ -2260,7 +2260,7 @@ VectorOfStaticCollidables& uniStat
 
 **parameter** · `s-c505c472dac88cbb31d5d886`
 
-<a href="../../../../../src/Partition.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L283">Original source, line 283</a>
 
 Enclosing declaration: [Partition::GetProximityCandidates](Partition.cpp.md#s-1323c75581f85860a2462e5d)
 
@@ -2280,7 +2280,7 @@ bool isMaster
 
 **local** · `s-95984b161973d8cc93688a54`
 
-<a href="../../../../../src/Partition.cpp#L288">Original source, line 288</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L288">Original source, line 288</a>
 
 Enclosing declaration: [Partition::GetProximityCandidates](Partition.cpp.md#s-1323c75581f85860a2462e5d)
 
@@ -2313,7 +2313,7 @@ NearbyCriteria filter;
 
 **method** · `s-0e9c4efe14593e14cd034a4e`
 
-<a href="../../../../../src/Partition.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L302">Original source, line 302</a>
 
 ```cpp
 void Partition::GetCollisionCandidates(Ball* ball, VectorOfBalls& uni, VectorOfStaticCollidables& uniStat, bool isMaster)
@@ -2364,7 +2364,7 @@ void Partition::GetCollisionCandidates(Ball* ball, VectorOfBalls& uni, VectorOfS
 
 **parameter** · `s-4b5ce337b87e964af9b44ded`
 
-<a href="../../../../../src/Partition.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [Partition::GetCollisionCandidates](Partition.cpp.md#s-0e9c4efe14593e14cd034a4e)
 
@@ -2384,7 +2384,7 @@ Ball* ball
 
 **parameter** · `s-5d5a45e36bf66057d6eac72b`
 
-<a href="../../../../../src/Partition.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [Partition::GetCollisionCandidates](Partition.cpp.md#s-0e9c4efe14593e14cd034a4e)
 
@@ -2404,7 +2404,7 @@ VectorOfBalls& uni
 
 **parameter** · `s-ea220844888759a02f78f9b0`
 
-<a href="../../../../../src/Partition.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [Partition::GetCollisionCandidates](Partition.cpp.md#s-0e9c4efe14593e14cd034a4e)
 
@@ -2424,7 +2424,7 @@ VectorOfStaticCollidables& uniStat
 
 **parameter** · `s-0bf2d874beab8eaeb1ffa5eb`
 
-<a href="../../../../../src/Partition.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [Partition::GetCollisionCandidates](Partition.cpp.md#s-0e9c4efe14593e14cd034a4e)
 
@@ -2444,7 +2444,7 @@ bool isMaster
 
 **method** · `s-6b2594360bc6e4d306a4c8bf`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 ```cpp
 void Partition::GetNearbyBalls(Ball* ball, VectorOfBalls& uni, VectorOfStaticCollidables& uniStat, bool isMaster, NearbyCriteria filter)
@@ -2515,7 +2515,7 @@ void Partition::GetNearbyBalls(Ball* ball, VectorOfBalls& uni, VectorOfStaticCol
 
 **parameter** · `s-483611ccc96ffb295333e2bd`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2535,7 +2535,7 @@ Ball* ball
 
 **parameter** · `s-5cba6a11f3ca7ca2d804b61e`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2555,7 +2555,7 @@ VectorOfBalls& uni
 
 **parameter** · `s-29607e1cd9bebbe206f53412`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2575,7 +2575,7 @@ VectorOfStaticCollidables& uniStat
 
 **parameter** · `s-2099fe9c12b06f32aa7dbebd`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2595,7 +2595,7 @@ bool isMaster
 
 **parameter** · `s-6cbb1adbe217d0a460a7e1f7`
 
-<a href="../../../../../src/Partition.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2615,7 +2615,7 @@ NearbyCriteria filter
 
 **local** · `s-d0ee773d31d3eec55eeb9a01`
 
-<a href="../../../../../src/Partition.cpp#L346">Original source, line 346</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L346">Original source, line 346</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2636,7 +2636,7 @@ SortedSetOfBoxes::iterator it;
 
 **local** · `s-fe26ef355a0ec9be6d6b5920`
 
-<a href="../../../../../src/Partition.cpp#L347">Original source, line 347</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L347">Original source, line 347</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2657,7 +2657,7 @@ VectorOfBoxes::iterator lt;
 
 **local** · `s-9efefa918ceba00ee37abbca`
 
-<a href="../../../../../src/Partition.cpp#L348">Original source, line 348</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L348">Original source, line 348</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2678,7 +2678,7 @@ SortedSetOfBalls::iterator jt;
 
 **local** · `s-8d12ac1bf088971c94b651c4`
 
-<a href="../../../../../src/Partition.cpp#L349">Original source, line 349</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L349">Original source, line 349</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2699,7 +2699,7 @@ Box *box,*save;
 
 **local** · `s-fcf57e4ee3d9fcc4a36b09c1`
 
-<a href="../../../../../src/Partition.cpp#L349">Original source, line 349</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L349">Original source, line 349</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2720,7 +2720,7 @@ Box *box,*save;
 
 **local** · `s-77a37c9c1ff0c442c8950dd2`
 
-<a href="../../../../../src/Partition.cpp#L368">Original source, line 368</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L368">Original source, line 368</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2760,7 +2760,7 @@ static VectorOfBoxes s_boxes;
 
 **macro\_use** · `s-2035b713820fcb59ea2da7b2`
 
-<a href="../../../../../src/Partition.cpp#L369">Original source, line 369</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L369">Original source, line 369</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2783,7 +2783,7 @@ ON_BLOCK_EXIT( [=] { s_boxes.clear(); } )
 
 **lambda** · `s-739b86d7cf0d46bd333f6552`
 
-<a href="../../../../../src/Partition.cpp#L369">Original source, line 369</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L369">Original source, line 369</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2797,7 +2797,7 @@ Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360b
 
 **local** · `s-a02ea8c0041a9d01f97b4611`
 
-<a href="../../../../../src/Partition.cpp#L371">Original source, line 371</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L371">Original source, line 371</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2824,7 +2824,7 @@ BoxVectorInsertor ins(s_boxes);
 
 **local** · `s-ee9a5631e5bfbfb48d11df78`
 
-<a href="../../../../../src/Partition.cpp#L410">Original source, line 410</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L410">Original source, line 410</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2849,7 +2849,7 @@ Ball *otherBall;
 
 **local** · `s-c7fbe3f77369b84b5c0d914e`
 
-<a href="../../../../../src/Partition.cpp#L461">Original source, line 461</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L461">Original source, line 461</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2870,7 +2870,7 @@ SortedSetOfStaticCollidables::iterator sit;
 
 **local** · `s-b84f7cd4800efc5446b39b7b`
 
-<a href="../../../../../src/Partition.cpp#L465">Original source, line 465</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L465">Original source, line 465</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2891,7 +2891,7 @@ StaticCollidable *collidable;
 
 **local** · `s-e1183e9a64904a80a9c650fb`
 
-<a href="../../../../../src/Partition.cpp#L482">Original source, line 482</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L482">Original source, line 482</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2913,7 +2913,7 @@ ssize_t i = uni.size()-1;
 
 **local** · `s-d08e344f568ba854f8cbd9b6`
 
-<a href="../../../../../src/Partition.cpp#L485">Original source, line 485</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L485">Original source, line 485</a>
 
 Enclosing declaration: [Partition::GetNearbyBalls](Partition.cpp.md#s-6b2594360bc6e4d306a4c8bf)
 
@@ -2935,7 +2935,7 @@ ssize_t i = uniStat.size() - 1;
 
 **method** · `s-5ae8b464e29493e466eef7e1`
 
-<a href="../../../../../src/Partition.cpp#L490">Original source, line 490</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L490">Original source, line 490</a>
 
 ```cpp
 PyObject * Partition::GetActiveBoxes(int level)
@@ -2962,7 +2962,7 @@ PyObject * Partition::GetActiveBoxes(int level)
 
 **parameter** · `s-b6f96773cd17d9214eff181b`
 
-<a href="../../../../../src/Partition.cpp#L490">Original source, line 490</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L490">Original source, line 490</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -2982,7 +2982,7 @@ int level
 
 **local** · `s-8c9d9f6502eaee6b025841c9`
 
-<a href="../../../../../src/Partition.cpp#L495">Original source, line 495</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L495">Original source, line 495</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3004,7 +3004,7 @@ unsigned numberOfBoxes = (unsigned)mLevels[level].size();
 
 **local** · `s-66682edc55da58bc3d54f2b5`
 
-<a href="../../../../../src/Partition.cpp#L499">Original source, line 499</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L499">Original source, line 499</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3025,7 +3025,7 @@ MapOfBoxes::iterator boxIt;
 
 **local** · `s-41c635247bd7ec60cfed5411`
 
-<a href="../../../../../src/Partition.cpp#L501">Original source, line 501</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L501">Original source, line 501</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3047,7 +3047,7 @@ PyObject* boxes = PyList_New(numberOfBoxes);
 
 **local** · `s-1b5f7003a103d6a18c2c0e88`
 
-<a href="../../../../../src/Partition.cpp#L503">Original source, line 503</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L503">Original source, line 503</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3069,7 +3069,7 @@ unsigned i = 0;
 
 **local** · `s-8a594d394566d4f1eee6c5ab`
 
-<a href="../../../../../src/Partition.cpp#L507">Original source, line 507</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L507">Original source, line 507</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3091,7 +3091,7 @@ Box *box = boxIt->second;
 
 **local** · `s-5a15df6225281bd53ea4251e`
 
-<a href="../../../../../src/Partition.cpp#L508">Original source, line 508</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L508">Original source, line 508</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3113,7 +3113,7 @@ PyObject *ret =  Py_BuildValue("fff", box->lo[0], box->lo[1], box->lo[2]);
 
 **macro\_use** · `s-d56212e8568e76e604439b1f`
 
-<a href="../../../../../src/Partition.cpp#L509">Original source, line 509</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L509">Original source, line 509</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3138,7 +3138,7 @@ PyList_SET_ITEM(boxes, i, ret)
 
 **local** · `s-be585ff56fd29f56805d2573`
 
-<a href="../../../../../src/Partition.cpp#L513">Original source, line 513</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L513">Original source, line 513</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3160,7 +3160,7 @@ PyObject *ret = Py_BuildValue("fO",mLevelWidth[level],boxes);
 
 **macro\_use** · `s-f8799739ee10fd8a778dc84e`
 
-<a href="../../../../../src/Partition.cpp#L514">Original source, line 514</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L514">Original source, line 514</a>
 
 Enclosing declaration: [Partition::GetActiveBoxes](Partition.cpp.md#s-5ae8b464e29493e466eef7e1)
 
@@ -3183,7 +3183,7 @@ Py_DECREF(boxes)
 
 **constructor** · `s-2c88fd4d398ce361dc635006`
 
-<a href="../../../../../src/Partition.cpp#L520">Original source, line 520</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L520">Original source, line 520</a>
 
 ```cpp
 BoxAllocator::BoxAllocator(): chunkSize(256)
@@ -3201,7 +3201,7 @@ BoxAllocator::BoxAllocator(): chunkSize(256)
 
 **destructor** · `s-3d9f9f4c4fa8de798bec2587`
 
-<a href="../../../../../src/Partition.cpp#L523">Original source, line 523</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L523">Original source, line 523</a>
 
 ```cpp
 BoxAllocator::~BoxAllocator()
@@ -3219,7 +3219,7 @@ BoxAllocator::~BoxAllocator()
 
 **method** · `s-32dbfe6e4ec22d0a4cbdfb3f`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 ```cpp
 Box * BoxAllocator::GetNewBox(int64_t i,  int64_t j,  int64_t k, long level,Partition *p)
@@ -3270,7 +3270,7 @@ Box * BoxAllocator::GetNewBox(int64_t i,  int64_t j,  int64_t k, long level,Part
 
 **parameter** · `s-f1eb6098c483e5f7f3b25171`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3290,7 +3290,7 @@ int64_t i
 
 **parameter** · `s-2363bcd8049cfeae4a174873`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3310,7 +3310,7 @@ int64_t j
 
 **parameter** · `s-b17438c2668fdb396d37033c`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3330,7 +3330,7 @@ int64_t k
 
 **parameter** · `s-480b07b6d38b75cf2cf0e0a8`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3350,7 +3350,7 @@ long level
 
 **parameter** · `s-17dd89a809bcf8b6e9510dcc`
 
-<a href="../../../../../src/Partition.cpp#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L532">Original source, line 532</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3370,7 +3370,7 @@ Partition *p
 
 **local** · `s-1045e0dc5f737bd4b7e27141`
 
-<a href="../../../../../src/Partition.cpp#L535">Original source, line 535</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L535">Original source, line 535</a>
 
 Enclosing declaration: [BoxAllocator::GetNewBox](Partition.cpp.md#s-32dbfe6e4ec22d0a4cbdfb3f)
 
@@ -3395,7 +3395,7 @@ void *mem;
 
 **method** · `s-149c7f93addab13698e066ec`
 
-<a href="../../../../../src/Partition.cpp#L546">Original source, line 546</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L546">Original source, line 546</a>
 
 ```cpp
 void BoxAllocator::ReleaseBox(Box *box)
@@ -3422,7 +3422,7 @@ void BoxAllocator::ReleaseBox(Box *box)
 
 **parameter** · `s-2c5a5e9e0bfc978bb474bee1`
 
-<a href="../../../../../src/Partition.cpp#L546">Original source, line 546</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partition.cpp#L546">Original source, line 546</a>
 
 Enclosing declaration: [BoxAllocator::ReleaseBox](Partition.cpp.md#s-149c7f93addab13698e066ec)
 

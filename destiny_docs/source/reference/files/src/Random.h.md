@@ -10,7 +10,7 @@ Source SHA-256: `d01fa71d948e5d7c0fe6003ac3ebb1e0b6d71d4afb5fc0605646fd89a3e055b
 
 **macro\_definition** · `s-aa2d17724d452090de07fe3c`
 
-<a href="../../../../../src/Random.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L4">Original source, line 4</a>
 
 ```cpp
 #define RANDOM_H_
@@ -34,7 +34,7 @@ Source SHA-256: `d01fa71d948e5d7c0fe6003ac3ebb1e0b6d71d4afb5fc0605646fd89a3e055b
 
 **class** · `s-f47c3b46aff25c861810ea78`
 
-<a href="../../../../../src/Random.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L19">Original source, line 19</a>
 
 ```cpp
 class Random
@@ -108,7 +108,7 @@ class Random
 
 **constructor** · `s-de18d26457c1f32e2330a137`
 
-<a href="../../../../../src/Random.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 
@@ -147,7 +147,7 @@ explicit Random( int initialValue = 1 );
 
 **parameter** · `s-5be82b7abcc5696019f8b347`
 
-<a href="../../../../../src/Random.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [Random::Random](Random.h.md#s-de18d26457c1f32e2330a137)
 
@@ -176,7 +176,7 @@ int initialValue = 1
 
 **method** · `s-b75d4ffc5cd56895ab5ffdac`
 
-<a href="../../../../../src/Random.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L24">Original source, line 24</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 
@@ -205,7 +205,7 @@ int randomInt( );
 
 **method** · `s-19c51d92e382360184114711`
 
-<a href="../../../../../src/Random.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 
@@ -234,7 +234,7 @@ int randomIntWRONG( );
 
 **method** · `s-c2e41df498112c347645edb5`
 
-<a href="../../../../../src/Random.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 
@@ -263,7 +263,7 @@ double random0_1( );
 
 **method** · `s-a801e34d16f06d96ecb3bb5e`
 
-<a href="../../../../../src/Random.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 
@@ -306,7 +306,7 @@ int randomInt( int low, int high );
 
 **parameter** · `s-8d63b59dae0025067c5fd36f`
 
-<a href="../../../../../src/Random.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [Random::randomInt](Random.h.md#s-a801e34d16f06d96ecb3bb5e)
 
@@ -334,7 +334,7 @@ int low
 
 **parameter** · `s-e6c1e0deb259797c830a41b8`
 
-<a href="../../../../../src/Random.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [Random::randomInt](Random.h.md#s-a801e34d16f06d96ecb3bb5e)
 
@@ -362,7 +362,7 @@ int high
 
 **field** · `s-052fa9d4f733fbd82f804bb8`
 
-<a href="../../../../../src/Random.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [Random](Random.h.md#s-f47c3b46aff25c861810ea78)
 

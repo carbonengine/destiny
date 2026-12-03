@@ -10,7 +10,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-50af6444726e14a59ee388bd`
 
-<a href="../../../../../src/destiny.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-3f078e6b9ba46fc65267b476`
 
-<a href="../../../../../src/destiny.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -38,7 +38,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-05c0ae6f50a18c0c352ad4a7`
 
-<a href="../../../../../src/destiny.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L7">Original source, line 7</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -50,7 +50,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-7dfc17da8f0ce947c0baf123`
 
-<a href="../../../../../src/destiny.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L8">Original source, line 8</a>
 
 ```cpp
 #include "Partition.h"
@@ -62,7 +62,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-ce035adc7b374d5e6b3be3a1`
 
-<a href="../../../../../src/destiny.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L9">Original source, line 9</a>
 
 ```cpp
 #include "DstConstants.h"
@@ -74,7 +74,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **include** · `s-5b38e2bc934637ea5a41bf4a`
 
-<a href="../../../../../src/destiny.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L10">Original source, line 10</a>
 
 ```cpp
 #include "Settings.h"
@@ -86,7 +86,7 @@ Source SHA-256: `c3db64329a81819793e16603da54920b6e6ebabab1865623ae3793c116ecf7b
 
 **macro\_use** · `s-e1f76c1d9252e510cdf5f4e0`
 
-<a href="../../../../../src/destiny.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L13">Original source, line 13</a>
 
 ```cpp
 BLUE_DEFINE_INTERFACE( ITriVectorFunction )
@@ -107,7 +107,7 @@ BLUE_DEFINE_INTERFACE( ITriVectorFunction )
 
 **macro\_use** · `s-508b1d8f3def49412b096af0`
 
-<a href="../../../../../src/destiny.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L14">Original source, line 14</a>
 
 ```cpp
 BLUE_DEFINE_INTERFACE( ITriQuaternionFunction )
@@ -128,7 +128,7 @@ BLUE_DEFINE_INTERFACE( ITriQuaternionFunction )
 
 **macro\_use** · `s-2f077d1a2453a5caed45b82f`
 
-<a href="../../../../../src/destiny.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L17">Original source, line 17</a>
 
 ```cpp
 BLUE_DEFINE_INTERFACE(IBall)
@@ -149,7 +149,7 @@ BLUE_DEFINE_INTERFACE(IBall)
 
 **macro\_use** · `s-59057395c46f1aa50c681987`
 
-<a href="../../../../../src/destiny.cpp#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L18">Original source, line 18</a>
 
 ```cpp
 BLUE_DEFINE_INTERFACE(IBallpark)
@@ -170,7 +170,7 @@ BLUE_DEFINE_INTERFACE(IBallpark)
 
 **macro\_use** · `s-06553ec118a14e8945c47566`
 
-<a href="../../../../../src/destiny.cpp#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L21">Original source, line 21</a>
 
 ```cpp
 BLUE_DEFINE(Ballpark)
@@ -191,7 +191,7 @@ BLUE_DEFINE(Ballpark)
 
 **macro\_use** · `s-9e230148140e069d7d2ef41c`
 
-<a href="../../../../../src/destiny.cpp#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L22">Original source, line 22</a>
 
 ```cpp
 BLUE_DEFINE(Ball)
@@ -212,7 +212,7 @@ BLUE_DEFINE(Ball)
 
 **macro\_use** · `s-dc5728f01d272c9400ede7ad`
 
-<a href="../../../../../src/destiny.cpp#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L23">Original source, line 23</a>
 
 ```cpp
 BLUE_DEFINE(ClientBall)
@@ -233,7 +233,7 @@ BLUE_DEFINE(ClientBall)
 
 **macro\_use** · `s-79a866466b99b27471d2e4c0`
 
-<a href="../../../../../src/destiny.cpp#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L24">Original source, line 24</a>
 
 ```cpp
 BLUE_DEFINE(MiniBall)
@@ -254,7 +254,7 @@ BLUE_DEFINE(MiniBall)
 
 **macro\_use** · `s-a81037bdeedd86e67ce60652`
 
-<a href="../../../../../src/destiny.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L25">Original source, line 25</a>
 
 ```cpp
 BLUE_DEFINE(MiniBox)
@@ -275,7 +275,7 @@ BLUE_DEFINE(MiniBox)
 
 **macro\_use** · `s-ecf7a3c2ee17987dd0535d30`
 
-<a href="../../../../../src/destiny.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L26">Original source, line 26</a>
 
 ```cpp
 BLUE_DEFINE(MiniCapsule)
@@ -296,7 +296,7 @@ BLUE_DEFINE(MiniCapsule)
 
 **include** · `s-324ee5dc872df74760754a16`
 
-<a href="../../../../../src/destiny.cpp#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L28">Original source, line 28</a>
 
 ```cpp
 #include "Quaternion.h"
@@ -308,7 +308,7 @@ BLUE_DEFINE(MiniCapsule)
 
 **include** · `s-3363b2a700489fb506f11279`
 
-<a href="../../../../../src/destiny.cpp#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L30">Original source, line 30</a>
 
 ```cpp
 #include <limits>
@@ -320,7 +320,7 @@ BLUE_DEFINE(MiniCapsule)
 
 **macro\_undef** · `s-2609a3f5049c3626d98525db`
 
-<a href="../../../../../src/destiny.cpp#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L32">Original source, line 32</a>
 
 ```cpp
 #undef max
@@ -344,7 +344,7 @@ BLUE_DEFINE(MiniCapsule)
 
 **variable** · `s-bd456f6de21586535def6ba4`
 
-<a href="../../../../../src/destiny.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L35">Original source, line 35</a>
 
 ```cpp
 char _bcfix[8];
@@ -363,7 +363,7 @@ char _bcfix[8];
 
 **macro\_use** · `s-2c0d12dc8e0209bb3135454e`
 
-<a href="../../../../../src/destiny.cpp#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L36">Original source, line 36</a>
 
 ```cpp
 BLUE_STANDARD_MODULE_INIT( _destiny )
@@ -384,7 +384,7 @@ BLUE_STANDARD_MODULE_INIT( _destiny )
 
 **variable** · `s-d80a82ccdd3942588dd3e88b`
 
-<a href="../../../../../src/destiny.cpp#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L38">Original source, line 38</a>
 
 ```cpp
 static CcpLogChannel_t s_chPark = CCP_LOG_DEFINE_CHANNEL( "BallPark" );
@@ -407,7 +407,7 @@ static CcpLogChannel_t s_chPark = CCP_LOG_DEFINE_CHANNEL( "BallPark" );
 
 **macro\_use** · `s-e5c3106b907f1926af7f33e9`
 
-<a href="../../../../../src/destiny.cpp#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L38">Original source, line 38</a>
 
 Enclosing declaration: [s\_chPark](destiny.cpp.md#s-d80a82ccdd3942588dd3e88b)
 
@@ -430,7 +430,7 @@ CCP_LOG_DEFINE_CHANNEL( "BallPark" )
 
 **struct** · `s-aebe77b868fb02dc19155e43`
 
-<a href="../../../../../src/destiny.cpp#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L40">Original source, line 40</a>
 
 ```cpp
 struct HeapEntry
@@ -449,7 +449,7 @@ struct HeapEntry
 
 **constructor** · `s-4213647309d999a75a8a5a3e`
 
-<a href="../../../../../src/destiny.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [HeapEntry](destiny.cpp.md#s-aebe77b868fb02dc19155e43)
 
@@ -478,7 +478,7 @@ HeapEntry(PyObject *o) : mObject(o, true)
 
 **parameter** · `s-2a0fd8f24faa96ac793ae850`
 
-<a href="../../../../../src/destiny.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [HeapEntry::HeapEntry](destiny.cpp.md#s-4213647309d999a75a8a5a3e)
 
@@ -499,7 +499,7 @@ PyObject *o
 
 **operator** · `s-762a81e47ba732a48a0e0c46`
 
-<a href="../../../../../src/destiny.cpp#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L43">Original source, line 43</a>
 
 Enclosing declaration: [HeapEntry](destiny.cpp.md#s-aebe77b868fb02dc19155e43)
 
@@ -533,7 +533,7 @@ bool operator < (const HeapEntry &rhs) const
 
 **parameter** · `s-8cd9224e92651dffd6a38b67`
 
-<a href="../../../../../src/destiny.cpp#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L43">Original source, line 43</a>
 
 Enclosing declaration: [HeapEntry::operator \<](destiny.cpp.md#s-762a81e47ba732a48a0e0c46)
 
@@ -554,7 +554,7 @@ const HeapEntry &rhs
 
 **local** · `s-21d9a44c58f93c7adea5232d`
 
-<a href="../../../../../src/destiny.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [HeapEntry::operator \<](destiny.cpp.md#s-762a81e47ba732a48a0e0c46)
 
@@ -576,7 +576,7 @@ double a1 = PyFloat_AS_DOUBLE(PyList_GET_ITEM(mObject.o, 7));
 
 **macro\_use** · `s-06664fa971c3427e6a2af7a1`
 
-<a href="../../../../../src/destiny.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [HeapEntry::operator \<::a1](destiny.cpp.md#s-21d9a44c58f93c7adea5232d)
 
@@ -599,7 +599,7 @@ PyFloat_AS_DOUBLE(PyList_GET_ITEM(mObject.o, 7))
 
 **macro\_use** · `s-d5c761b2f5362dfc2e44c0c8`
 
-<a href="../../../../../src/destiny.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [PyFloat\_AS\_DOUBLE](destiny.cpp.md#s-06664fa971c3427e6a2af7a1)
 
@@ -623,7 +623,7 @@ PyList_GET_ITEM(mObject.o, 7)
 
 **local** · `s-4681bd94e85787a53f3f5968`
 
-<a href="../../../../../src/destiny.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [HeapEntry::operator \<](destiny.cpp.md#s-762a81e47ba732a48a0e0c46)
 
@@ -645,7 +645,7 @@ double a2 = PyFloat_AS_DOUBLE(PyList_GET_ITEM(rhs.mObject.o, 7));
 
 **macro\_use** · `s-69852d587eedd33410b478e9`
 
-<a href="../../../../../src/destiny.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [HeapEntry::operator \<::a2](destiny.cpp.md#s-4681bd94e85787a53f3f5968)
 
@@ -668,7 +668,7 @@ PyFloat_AS_DOUBLE(PyList_GET_ITEM(rhs.mObject.o, 7))
 
 **macro\_use** · `s-708ce8c67a1d81bc2a4b3f56`
 
-<a href="../../../../../src/destiny.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [PyFloat\_AS\_DOUBLE](destiny.cpp.md#s-69852d587eedd33410b478e9)
 
@@ -692,7 +692,7 @@ PyList_GET_ITEM(rhs.mObject.o, 7)
 
 **operator** · `s-c4aaf8ade8e307ea7c4dcf47`
 
-<a href="../../../../../src/destiny.cpp#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L48">Original source, line 48</a>
 
 Enclosing declaration: [HeapEntry](destiny.cpp.md#s-aebe77b868fb02dc19155e43)
 
@@ -717,7 +717,7 @@ operator PyObject * () const
 
 **operator** · `s-8416dacbcb5fdec7aca8da9f`
 
-<a href="../../../../../src/destiny.cpp#L49">Original source, line 49</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L49">Original source, line 49</a>
 
 Enclosing declaration: [HeapEntry](destiny.cpp.md#s-aebe77b868fb02dc19155e43)
 
@@ -742,7 +742,7 @@ operator PyListObject * () const
 
 **field** · `s-b786495ce2b33acaa5d4e142`
 
-<a href="../../../../../src/destiny.cpp#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L50">Original source, line 50</a>
 
 Enclosing declaration: [HeapEntry](destiny.cpp.md#s-aebe77b868fb02dc19155e43)
 
@@ -764,7 +764,7 @@ BluePy mObject;
 
 **linkage** · `s-f7ce72e669b2dcab1af1c98a`
 
-<a href="../../../../../src/destiny.cpp#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L60">Original source, line 60</a>
 
 ```cpp
 extern "C"
@@ -800,7 +800,7 @@ extern "C"
 
 **function** · `s-da53db0ca40348b5100a75ac`
 
-<a href="../../../../../src/destiny.cpp#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L60">Original source, line 60</a>
 
 Enclosing declaration: [extern "C"](destiny.cpp.md#s-f7ce72e669b2dcab1af1c98a)
 
@@ -821,7 +821,7 @@ void _setargv()
 
 **linkage** · `s-f8eba54bffd0b7af726dc6c4`
 
-<a href="../../../../../src/destiny.cpp#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L61">Original source, line 61</a>
 
 ```cpp
 extern "C"
@@ -833,7 +833,7 @@ extern "C"
 
 **function** · `s-ffe2461d8b08cbbcf1a12df2`
 
-<a href="../../../../../src/destiny.cpp#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L61">Original source, line 61</a>
 
 Enclosing declaration: [extern "C"](destiny.cpp.md#s-f8eba54bffd0b7af726dc6c4)
 
@@ -854,7 +854,7 @@ void _setenvp()
 
 **variable** · `s-cf4c37e2a55b26199a3f3446`
 
-<a href="../../../../../src/destiny.cpp#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L63">Original source, line 63</a>
 
 ```cpp
 PyObject* gThisModule = NULL;
@@ -874,7 +874,7 @@ PyObject* gThisModule = NULL;
 
 **function** · `s-884f5a22f1c5644ee92d9c90`
 
-<a href="../../../../../src/destiny.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L67">Original source, line 67</a>
 
 ```cpp
 BOOL APIENTRY DllMain(HINSTANCE instance, DWORD  reason, LPVOID)
@@ -924,7 +924,7 @@ BOOL APIENTRY DllMain(HINSTANCE instance, DWORD  reason, LPVOID)
 
 **macro\_use** · `s-2b76abf3dfd01e98c2ca058e`
 
-<a href="../../../../../src/destiny.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [DllMain](destiny.cpp.md#s-884f5a22f1c5644ee92d9c90)
 
@@ -951,7 +951,7 @@ APIENTRY
 
 **parameter** · `s-0f950b606214d2351e6fece2`
 
-<a href="../../../../../src/destiny.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [DllMain](destiny.cpp.md#s-884f5a22f1c5644ee92d9c90)
 
@@ -978,7 +978,7 @@ HINSTANCE instance
 
 **parameter** · `s-9282858051e37b5e16471c63`
 
-<a href="../../../../../src/destiny.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [DllMain](destiny.cpp.md#s-884f5a22f1c5644ee92d9c90)
 
@@ -1005,7 +1005,7 @@ DWORD  reason
 
 **parameter** · `s-68eeeeddba08bc4fdf9acd88`
 
-<a href="../../../../../src/destiny.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/destiny.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [DllMain](destiny.cpp.md#s-884f5a22f1c5644ee92d9c90)
 

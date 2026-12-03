@@ -10,7 +10,7 @@ Source SHA-256: `8d6fc829a2620c5f7e3efc073485645a48bd9ca9bc183210eca60b2ea5ecfdf
 
 **directive** · `s-3e714dada8466c9b5087b2c1`
 
-<a href="../../../../../src/Settings.h#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L3">Original source, line 3</a>
 
 ```cpp
 #pragma once
@@ -26,7 +26,7 @@ Source SHA-256: `8d6fc829a2620c5f7e3efc073485645a48bd9ca9bc183210eca60b2ea5ecfdf
 
 **macro\_definition** · `s-4d8b3bb7a67e66371558775c`
 
-<a href="../../../../../src/Settings.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L5">Original source, line 5</a>
 
 ```cpp
 #define DESTINY_SETTINGS_H
@@ -50,7 +50,7 @@ Source SHA-256: `8d6fc829a2620c5f7e3efc073485645a48bd9ca9bc183210eca60b2ea5ecfdf
 
 **include** · `s-38ddd019b7da9ee75f7ab4ef`
 
-<a href="../../../../../src/Settings.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -74,7 +74,7 @@ Source SHA-256: `8d6fc829a2620c5f7e3efc073485645a48bd9ca9bc183210eca60b2ea5ecfdf
 
 **variable** · `s-7bc35d7c1ba7bf7cff6d7261`
 
-<a href="../../../../../src/Settings.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L9">Original source, line 9</a>
 
 ```cpp
 constexpr size_t g_collisionMaxIterationsDefault = 20;
@@ -104,7 +104,7 @@ constexpr size_t g_collisionMaxIterationsDefault = 20;
 
 **variable** · `s-96155a53104c7f20517a65bb`
 
-<a href="../../../../../src/Settings.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L10">Original source, line 10</a>
 
 ```cpp
 constexpr bool g_useIterativeCollisionDefault = false;
@@ -134,7 +134,7 @@ constexpr bool g_useIterativeCollisionDefault = false;
 
 **variable** · `s-e99c5ca915914e268373bd34`
 
-<a href="../../../../../src/Settings.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L11">Original source, line 11</a>
 
 ```cpp
 constexpr bool g_useDynamicalOrientationDefault = false;
@@ -164,7 +164,7 @@ constexpr bool g_useDynamicalOrientationDefault = false;
 
 **variable** · `s-0086a63b55219e02c61d6c94`
 
-<a href="../../../../../src/Settings.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L12">Original source, line 12</a>
 
 ```cpp
 constexpr bool g_disableDynamicalOrientationForMissilesDefault = false;
@@ -194,7 +194,7 @@ constexpr bool g_disableDynamicalOrientationForMissilesDefault = false;
 
 **variable** · `s-8bb201d0656c31781c5de242`
 
-<a href="../../../../../src/Settings.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L13">Original source, line 13</a>
 
 ```cpp
 constexpr bool g_useNewOrbitDefault = false;
@@ -224,7 +224,7 @@ constexpr bool g_useNewOrbitDefault = false;
 
 **variable** · `s-39b28c25fb5885ea82b4440c`
 
-<a href="../../../../../src/Settings.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L16">Original source, line 16</a>
 
 ```cpp
 extern size_t g_collisionMaxIterations;
@@ -257,7 +257,7 @@ extern size_t g_collisionMaxIterations;
 
 **variable** · `s-0770911f70cfa9942c043cef`
 
-<a href="../../../../../src/Settings.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L17">Original source, line 17</a>
 
 ```cpp
 extern bool g_useIterativeCollision;
@@ -286,7 +286,7 @@ extern bool g_useIterativeCollision;
 
 **variable** · `s-81965ccd97b496414074996e`
 
-<a href="../../../../../src/Settings.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L18">Original source, line 18</a>
 
 ```cpp
 extern bool g_useDynamicalOrientation;
@@ -315,7 +315,7 @@ extern bool g_useDynamicalOrientation;
 
 **variable** · `s-bbbf701bb34c9f0630d8947c`
 
-<a href="../../../../../src/Settings.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L19">Original source, line 19</a>
 
 ```cpp
 extern bool g_disableDynamicalOrientationForMissiles;
@@ -344,7 +344,7 @@ extern bool g_disableDynamicalOrientationForMissiles;
 
 **variable** · `s-1cb1ab3de4302aececccda00`
 
-<a href="../../../../../src/Settings.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L20">Original source, line 20</a>
 
 ```cpp
 extern bool g_useNewOrbit;
@@ -373,7 +373,7 @@ extern bool g_useNewOrbit;
 
 **class** · `s-164d30399b3ca22a93b7691b`
 
-<a href="../../../../../src/Settings.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L23">Original source, line 23</a>
 
 ```cpp
 BLUE_CLASS( SettingsConfiguration ) : public IRoot
@@ -402,7 +402,7 @@ BLUE_CLASS( SettingsConfiguration ) : public IRoot
 
 **macro\_use** · `s-8b0538a923ba578c680d0f4d`
 
-<a href="../../../../../src/Settings.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L23">Original source, line 23</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -432,7 +432,7 @@ BLUE_CLASS( SettingsConfiguration )
 
 **macro\_use** · `s-973813de2677bb1f56a50ec1`
 
-<a href="../../../../../src/Settings.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -462,7 +462,7 @@ EXPOSE_TO_BLUE()
 
 **field** · `s-12ba46cc6e6c790e7befd1b0`
 
-<a href="../../../../../src/Settings.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -492,7 +492,7 @@ size_t m_collisionMaxIterations = g_collisionMaxIterationsDefault;
 
 **field** · `s-e975c0f41f3ae178167d710a`
 
-<a href="../../../../../src/Settings.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -522,7 +522,7 @@ bool m_useIterativeCollision = g_useIterativeCollisionDefault;
 
 **field** · `s-693b41159987bfa4c851f581`
 
-<a href="../../../../../src/Settings.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -552,7 +552,7 @@ bool m_useDynamicalOrientation = g_useDynamicalOrientationDefault;
 
 **field** · `s-6151e761512e9fc64ab0dea9`
 
-<a href="../../../../../src/Settings.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -582,7 +582,7 @@ bool m_disableDynamicalOrientationForMissiles = g_disableDynamicalOrientationFor
 
 **field** · `s-4083f67bfcc1c2877d66ee44`
 
-<a href="../../../../../src/Settings.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [SettingsConfiguration](Settings.h.md#s-164d30399b3ca22a93b7691b)
 
@@ -612,7 +612,7 @@ bool m_useNewOrbit = g_useNewOrbitDefault;
 
 **macro\_use** · `s-7542314232e2c42e85aa0fff`
 
-<a href="../../../../../src/Settings.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L33">Original source, line 33</a>
 
 ```cpp
 TYPEDEF_BLUECLASS( SettingsConfiguration )
@@ -640,7 +640,7 @@ TYPEDEF_BLUECLASS( SettingsConfiguration )
 
 **class** · `s-2fdb04a79395c0085eac72d8`
 
-<a href="../../../../../src/Settings.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L35">Original source, line 35</a>
 
 ```cpp
 BLUE_CLASS( GlobalSettings ) : public IRoot
@@ -669,7 +669,7 @@ BLUE_CLASS( GlobalSettings ) : public IRoot
 
 **macro\_use** · `s-472bafb529479f63a66b6336`
 
-<a href="../../../../../src/Settings.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -699,7 +699,7 @@ BLUE_CLASS( GlobalSettings )
 
 **macro\_use** · `s-b35c38d5e5b7410f8de0e2e8`
 
-<a href="../../../../../src/Settings.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -729,7 +729,7 @@ EXPOSE_TO_BLUE()
 
 **method** · `s-b96a786e24b6af109d014735`
 
-<a href="../../../../../src/Settings.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -766,7 +766,7 @@ PyObject* ApplyConfiguration( PyObject * args );
 
 **parameter** · `s-7b523136b00bb05b79a5021e`
 
-<a href="../../../../../src/Settings.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [GlobalSettings::ApplyConfiguration](Settings.h.md#s-b96a786e24b6af109d014735)
 
@@ -794,7 +794,7 @@ PyObject * args
 
 **method** · `s-bcd46caee7b2a9217bbf360d`
 
-<a href="../../../../../src/Settings.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L40">Original source, line 40</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -831,7 +831,7 @@ PyObject* GetConfiguration( PyObject * args );
 
 **parameter** · `s-3f5c80acb338887e38a56694`
 
-<a href="../../../../../src/Settings.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L40">Original source, line 40</a>
 
 Enclosing declaration: [GlobalSettings::GetConfiguration](Settings.h.md#s-bcd46caee7b2a9217bbf360d)
 
@@ -859,7 +859,7 @@ PyObject * args
 
 **method** · `s-b54e5819ee6cb430f401cea5`
 
-<a href="../../../../../src/Settings.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -896,7 +896,7 @@ PyObject* GetDefaultConfiguration( PyObject* args );
 
 **parameter** · `s-90e0150a2fbcefb7fbd8e6a9`
 
-<a href="../../../../../src/Settings.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [GlobalSettings::GetDefaultConfiguration](Settings.h.md#s-b54e5819ee6cb430f401cea5)
 
@@ -924,7 +924,7 @@ PyObject* args
 
 **method** · `s-90c3bea59620d132f47d431e`
 
-<a href="../../../../../src/Settings.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [GlobalSettings](Settings.h.md#s-2fdb04a79395c0085eac72d8)
 
@@ -961,7 +961,7 @@ PyObject* ResetConfiguration( PyObject * args );
 
 **parameter** · `s-2d72d309cfb3f46e0b9ece5a`
 
-<a href="../../../../../src/Settings.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [GlobalSettings::ResetConfiguration](Settings.h.md#s-90c3bea59620d132f47d431e)
 
@@ -989,7 +989,7 @@ PyObject * args
 
 **macro\_use** · `s-7336d3bfc7a497a880dfa409`
 
-<a href="../../../../../src/Settings.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L45">Original source, line 45</a>
 
 ```cpp
 TYPEDEF_BLUECLASS( GlobalSettings )
@@ -1017,7 +1017,7 @@ TYPEDEF_BLUECLASS( GlobalSettings )
 
 **variable** · `s-483053ad2bf8ded1120d3b97`
 
-<a href="../../../../../src/Settings.h#L47">Original source, line 47</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings.h#L47">Original source, line 47</a>
 
 ```cpp
 extern GlobalSettings* s_globalSettings;

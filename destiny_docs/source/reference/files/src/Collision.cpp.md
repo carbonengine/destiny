@@ -10,7 +10,7 @@ Source SHA-256: `0c10833be7e92783d04ba7e74873dcca06637c178a7139c80c6695c76dc774f
 
 **include** · `s-1790239233fdd626003f2119`
 
-<a href="../../../../../src/Collision.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `0c10833be7e92783d04ba7e74873dcca06637c178a7139c80c6695c76dc774f
 
 **include** · `s-b5e320e99cdaa9a67b419334`
 
-<a href="../../../../../src/Collision.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Collision.h"
@@ -38,7 +38,7 @@ Source SHA-256: `0c10833be7e92783d04ba7e74873dcca06637c178a7139c80c6695c76dc774f
 
 **function** · `s-6479e05faefea64cf98c587f`
 
-<a href="../../../../../src/Collision.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L6">Original source, line 6</a>
 
 ```cpp
 Vector3d GetPointOnBallThatFirstIntersectsPlane(Vector3d ballPos, double ballRadius, Vector3d planeNormal)
@@ -77,7 +77,7 @@ Vector3d GetPointOnBallThatFirstIntersectsPlane(Vector3d ballPos, double ballRad
 
 **parameter** · `s-77b8cb1accf0f78e916ce55a`
 
-<a href="../../../../../src/Collision.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L6">Original source, line 6</a>
 
 Enclosing declaration: [GetPointOnBallThatFirstIntersectsPlane](Collision.cpp.md#s-6479e05faefea64cf98c587f)
 
@@ -97,7 +97,7 @@ Vector3d ballPos
 
 **parameter** · `s-a568434ad0ed94c700daaf9f`
 
-<a href="../../../../../src/Collision.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L6">Original source, line 6</a>
 
 Enclosing declaration: [GetPointOnBallThatFirstIntersectsPlane](Collision.cpp.md#s-6479e05faefea64cf98c587f)
 
@@ -117,7 +117,7 @@ double ballRadius
 
 **parameter** · `s-ef4498f1efb1f9f8099def76`
 
-<a href="../../../../../src/Collision.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L6">Original source, line 6</a>
 
 Enclosing declaration: [GetPointOnBallThatFirstIntersectsPlane](Collision.cpp.md#s-6479e05faefea64cf98c587f)
 
@@ -137,7 +137,7 @@ Vector3d planeNormal
 
 **function** · `s-ccbbdb8d8225f99f02678e36`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 ```cpp
 bool IntersectSegmentPlane(Vector3d p0, Vector3d p1, Planed plane, Vector3d & collisionPoint, double & collisionTime)
@@ -188,7 +188,7 @@ bool IntersectSegmentPlane(Vector3d p0, Vector3d p1, Planed plane, Vector3d & co
 
 **parameter** · `s-ebc4250e2e98600b38373857`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -208,7 +208,7 @@ Vector3d p0
 
 **parameter** · `s-6071380546bfbaab6304e8a2`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -228,7 +228,7 @@ Vector3d p1
 
 **parameter** · `s-75d3f26c7c267fd487109a88`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -248,7 +248,7 @@ Planed plane
 
 **parameter** · `s-a236eeacdd7a2d13cbced2d5`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -268,7 +268,7 @@ Vector3d & collisionPoint
 
 **parameter** · `s-481ecc1829b9cd6e958ac42d`
 
-<a href="../../../../../src/Collision.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -288,7 +288,7 @@ double & collisionTime
 
 **local** · `s-bc23cf5e2509ff8ac169fc48`
 
-<a href="../../../../../src/Collision.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -310,7 +310,7 @@ Vector3d p0p1 = p1 - p0;
 
 **local** · `s-ebb2245fc572c67f86dabff0`
 
-<a href="../../../../../src/Collision.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L14">Original source, line 14</a>
 
 Enclosing declaration: [IntersectSegmentPlane](Collision.cpp.md#s-ccbbdb8d8225f99f02678e36)
 
@@ -332,7 +332,7 @@ double planeNormalDotAB = plane.normal * p0p1;
 
 **function** · `s-7ebf02ed61d58bf53fe592d8`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 ```cpp
 bool IntersectSegmentSphere(Vector3d p0, Vector3d p1, Vector3d spherePos, double sphereRad, Vector3d & collisionPoint, double & collisionTime)
@@ -389,7 +389,7 @@ bool IntersectSegmentSphere(Vector3d p0, Vector3d p1, Vector3d spherePos, double
 
 **parameter** · `s-6f2ace10747838c8e268fcd5`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -409,7 +409,7 @@ Vector3d p0
 
 **parameter** · `s-431a754c59ad5c56e872affa`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -429,7 +429,7 @@ Vector3d p1
 
 **parameter** · `s-b215820351b3d0e57151e1f4`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -449,7 +449,7 @@ Vector3d spherePos
 
 **parameter** · `s-d8727f837f5485ff9f342047`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -469,7 +469,7 @@ double sphereRad
 
 **parameter** · `s-d52abcc1c145a166f60eff74`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -489,7 +489,7 @@ Vector3d & collisionPoint
 
 **parameter** · `s-78017cd5466de71d9035399d`
 
-<a href="../../../../../src/Collision.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -509,7 +509,7 @@ double & collisionTime
 
 **local** · `s-cddf7db0157b73474195df8c`
 
-<a href="../../../../../src/Collision.cpp#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L31">Original source, line 31</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -531,7 +531,7 @@ Vector3d direction = p1 - p0;
 
 **local** · `s-413b015bd6d5e549d3c98f9e`
 
-<a href="../../../../../src/Collision.cpp#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L32">Original source, line 32</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -553,7 +553,7 @@ Vector3d normalizedDirection = direction;
 
 **local** · `s-f8f0f2a4eab71349ef399b1c`
 
-<a href="../../../../../src/Collision.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -575,7 +575,7 @@ Vector3d m = p0 - spherePos;
 
 **local** · `s-7c718a9bbb5ab38f7a3c2b39`
 
-<a href="../../../../../src/Collision.cpp#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L36">Original source, line 36</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -597,7 +597,7 @@ double b = m * normalizedDirection;
 
 **local** · `s-7a0b09a2e26e2309a6eb7bad`
 
-<a href="../../../../../src/Collision.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -619,7 +619,7 @@ double c = m * m - sphereRad * sphereRad;
 
 **local** · `s-78fa9238fce84bc737c5fa0a`
 
-<a href="../../../../../src/Collision.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [IntersectSegmentSphere](Collision.cpp.md#s-7ebf02ed61d58bf53fe592d8)
 
@@ -641,7 +641,7 @@ double discriminant = b*b - c;
 
 **function** · `s-de59655c3393c9c30963ccc9`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 ```cpp
 bool IntersectSphereTriangle(Vector3d spherePosition, double sphereRadius, Vector3d sphereVelocity, Triangle triangle, Vector3d & collisionPoint, double & collisionTime, Vector3d&normal)
@@ -704,7 +704,7 @@ bool IntersectSphereTriangle(Vector3d spherePosition, double sphereRadius, Vecto
 
 **parameter** · `s-317eff4cc5db8e19616f7ce7`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -724,7 +724,7 @@ Vector3d spherePosition
 
 **parameter** · `s-87facc04753da5ec5df48905`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -744,7 +744,7 @@ double sphereRadius
 
 **parameter** · `s-fbff4ccab35a73d3648fb1dc`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -764,7 +764,7 @@ Vector3d sphereVelocity
 
 **parameter** · `s-bcbe58a38b3a2e01ee9b01eb`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -784,7 +784,7 @@ Triangle triangle
 
 **parameter** · `s-cccef43a54ce99151025f2fa`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -804,7 +804,7 @@ Vector3d & collisionPoint
 
 **parameter** · `s-b388ba321e064eadd8f90ef2`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -824,7 +824,7 @@ double & collisionTime
 
 **parameter** · `s-397d1f0e5bfeba15d850c6ad`
 
-<a href="../../../../../src/Collision.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -844,7 +844,7 @@ Vector3d&normal
 
 **local** · `s-d741e4b2277f1975adf4c1c1`
 
-<a href="../../../../../src/Collision.cpp#L69">Original source, line 69</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L69">Original source, line 69</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -866,7 +866,7 @@ Vector3d triangleNormal = triangle.GetNormal();
 
 **local** · `s-2b3ff7576865a9edb82e3b77`
 
-<a href="../../../../../src/Collision.cpp#L70">Original source, line 70</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L70">Original source, line 70</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -888,7 +888,7 @@ Vector3d p0 = GetPointOnBallThatFirstIntersectsPlane(spherePosition, sphereRadiu
 
 **local** · `s-6f0dffa09b3e6a6181fe66c2`
 
-<a href="../../../../../src/Collision.cpp#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L71">Original source, line 71</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -910,7 +910,7 @@ Vector3d p1 = p0 + sphereVelocity;
 
 **local** · `s-5d36ee4037ee56436d66c20c`
 
-<a href="../../../../../src/Collision.cpp#L72">Original source, line 72</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L72">Original source, line 72</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -932,7 +932,7 @@ Planed plane(triangle.a, triangleNormal);
 
 **local** · `s-8008c180fcc1f1332f987a95`
 
-<a href="../../../../../src/Collision.cpp#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L74">Original source, line 74</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -954,7 +954,7 @@ bool collisionExists = IntersectSegmentPlane(p0, p1, plane, collisionPoint, coll
 
 **local** · `s-1469a7b2aed5e5630186b1cb`
 
-<a href="../../../../../src/Collision.cpp#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L96">Original source, line 96</a>
 
 Enclosing declaration: [IntersectSphereTriangle](Collision.cpp.md#s-de59655c3393c9c30963ccc9)
 
@@ -975,7 +975,7 @@ Vector3d impactPointOnSphere;
 
 **function** · `s-84152888e202ab0276220294`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 ```cpp
 double CollideTwoSpheres(const Vector3d& p0, const Vector3d& p1, const Vector3d& q0, const Vector3d& q1, const double collRadius)
@@ -1026,7 +1026,7 @@ double CollideTwoSpheres(const Vector3d& p0, const Vector3d& p1, const Vector3d&
 
 **parameter** · `s-2545c8efe13d47ba6b337c4b`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1046,7 +1046,7 @@ const Vector3d& p0
 
 **parameter** · `s-bf8e05d3b9994a5eaa491e60`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1066,7 +1066,7 @@ const Vector3d& p1
 
 **parameter** · `s-f039d75167ecea3172566184`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1086,7 +1086,7 @@ const Vector3d& q0
 
 **parameter** · `s-462b0655b4222769a84fbfa9`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1106,7 +1106,7 @@ const Vector3d& q1
 
 **parameter** · `s-c218bfb43c4da0e20c128a1c`
 
-<a href="../../../../../src/Collision.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1126,7 +1126,7 @@ const double collRadius
 
 **local** · `s-c33c5b72aee363e7ef8985a7`
 
-<a href="../../../../../src/Collision.cpp#L110">Original source, line 110</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L110">Original source, line 110</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1148,7 +1148,7 @@ Vector3d p0q0 = p0 - q0;
 
 **local** · `s-ad8e009bc928040930057deb`
 
-<a href="../../../../../src/Collision.cpp#L112">Original source, line 112</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L112">Original source, line 112</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1170,7 +1170,7 @@ double p0q0_2 = p0q0 * p0q0;
 
 **local** · `s-5b86925d1c316a250e3662ae`
 
-<a href="../../../../../src/Collision.cpp#L118">Original source, line 118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L118">Original source, line 118</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1192,7 +1192,7 @@ Vector3d dpq = (p1 - p0) - (q1 - q0);
 
 **local** · `s-dce15bc4141b3d88cc2955cc`
 
-<a href="../../../../../src/Collision.cpp#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L119">Original source, line 119</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1214,7 +1214,7 @@ double dpq_2 = dpq * dpq;
 
 **local** · `s-867e5d7fc12fdeaa55a4db4c`
 
-<a href="../../../../../src/Collision.cpp#L120">Original source, line 120</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L120">Original source, line 120</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1236,7 +1236,7 @@ double p0q0dpq = p0q0 * dpq;
 
 **local** · `s-dd229e0c645f42c9ac83613e`
 
-<a href="../../../../../src/Collision.cpp#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L121">Original source, line 121</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1257,7 +1257,7 @@ double s1, s2 = -1.0;
 
 **local** · `s-b07965e1b4fbc62307a73ccf`
 
-<a href="../../../../../src/Collision.cpp#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L121">Original source, line 121</a>
 
 Enclosing declaration: [CollideTwoSpheres](Collision.cpp.md#s-84152888e202ab0276220294)
 
@@ -1279,7 +1279,7 @@ double s1, s2 = -1.0;
 
 **function** · `s-5a3141038a47c500646309da`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 ```cpp
 bool Quadratic(double& v1, double& v2, double a, double b, double c)
@@ -1330,7 +1330,7 @@ bool Quadratic(double& v1, double& v2, double a, double b, double c)
 
 **parameter** · `s-ea7a6a5401e7979097b78ca6`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 
@@ -1350,7 +1350,7 @@ double& v1
 
 **parameter** · `s-7753d88b812661f3812dd1cb`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 
@@ -1370,7 +1370,7 @@ double& v2
 
 **parameter** · `s-1084be94ab02f261408baeec`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 
@@ -1390,7 +1390,7 @@ double a
 
 **parameter** · `s-ce0d52797e7c0183f71eb3c7`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 
@@ -1410,7 +1410,7 @@ double b
 
 **parameter** · `s-416a03a5188c8a77294201f0`
 
-<a href="../../../../../src/Collision.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 
@@ -1430,7 +1430,7 @@ double c
 
 **local** · `s-b404fd328404a3d2e6c2b52c`
 
-<a href="../../../../../src/Collision.cpp#L150">Original source, line 150</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Collision.cpp#L150">Original source, line 150</a>
 
 Enclosing declaration: [Quadratic](Collision.cpp.md#s-5a3141038a47c500646309da)
 

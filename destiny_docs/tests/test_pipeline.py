@@ -44,7 +44,8 @@ class PipelineTests(unittest.TestCase):
                         validate_saved(root / "artifacts")
                     p.write_bytes(saved)
 
-    def test_bundle_checks_actual_downloads_and_source_bytes(self):
+    @patch("destiny_docs.pipeline.validate_review")
+    def test_bundle_checks_actual_downloads_and_source_bytes(self, _review):
         from destiny_docs.inventory import DOCS
         from destiny_docs.pipeline import ARTIFACTS, seal_bundle, validate_bundle
         from destiny_docs.render import write_source_views

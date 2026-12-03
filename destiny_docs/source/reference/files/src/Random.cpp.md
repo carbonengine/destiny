@@ -10,7 +10,7 @@ Source SHA-256: `06e6c6140cdf91964bd2cf034c7ba4545a83b3e4f37599bcd47f8e4067e96f6
 
 **include** · `s-bd24adcc37239c56b0124686`
 
-<a href="../../../../../src/Random.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `06e6c6140cdf91964bd2cf034c7ba4545a83b3e4f37599bcd47f8e4067e96f6
 
 **include** · `s-9c01b3dec8b60149767247e9`
 
-<a href="../../../../../src/Random.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Random.h"
@@ -38,7 +38,7 @@ Source SHA-256: `06e6c6140cdf91964bd2cf034c7ba4545a83b3e4f37599bcd47f8e4067e96f6
 
 **variable** · `s-19c9ae325ba3c314ef879958`
 
-<a href="../../../../../src/Random.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L7">Original source, line 7</a>
 
 ```cpp
 static const int A = 48271;
@@ -62,7 +62,7 @@ static const int A = 48271;
 
 **variable** · `s-a3547a0e5d35cc9c4cc8682d`
 
-<a href="../../../../../src/Random.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L8">Original source, line 8</a>
 
 ```cpp
 static const int M = 2147483647;
@@ -86,7 +86,7 @@ static const int M = 2147483647;
 
 **variable** · `s-9479d24c708b7203e2ff81e7`
 
-<a href="../../../../../src/Random.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L9">Original source, line 9</a>
 
 ```cpp
 static const int Q = M / A;
@@ -110,7 +110,7 @@ static const int Q = M / A;
 
 **variable** · `s-8cdf056424779a6bed9bf28e`
 
-<a href="../../../../../src/Random.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L10">Original source, line 10</a>
 
 ```cpp
 static const int R = M % A;
@@ -134,7 +134,7 @@ static const int R = M % A;
 
 **constructor** · `s-db57e86af4cc7c2fe13f43e2`
 
-<a href="../../../../../src/Random.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L15">Original source, line 15</a>
 
 ```cpp
 Random::Random( int initialValue )
@@ -166,7 +166,7 @@ Random::Random( int initialValue )
 
 **parameter** · `s-44907d6ee22a8ca9d92083b0`
 
-<a href="../../../../../src/Random.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [Random::Random](Random.cpp.md#s-db57e86af4cc7c2fe13f43e2)
 
@@ -186,7 +186,7 @@ int initialValue
 
 **method** · `s-ea00c1682a273feb34573bec`
 
-<a href="../../../../../src/Random.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L29">Original source, line 29</a>
 
 ```cpp
 int Random::randomInt( )
@@ -212,7 +212,7 @@ int Random::randomInt( )
 
 **local** · `s-4b6cf8a7e72a268965734428`
 
-<a href="../../../../../src/Random.cpp#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L31">Original source, line 31</a>
 
 Enclosing declaration: [Random::randomInt](Random.cpp.md#s-ea00c1682a273feb34573bec)
 
@@ -234,7 +234,7 @@ int tmpState = A * ( state % Q ) - R * ( state / Q );
 
 **method** · `s-a10d553dd5bceecfbf8d9b91`
 
-<a href="../../../../../src/Random.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L44">Original source, line 44</a>
 
 ```cpp
 int Random::randomIntWRONG( )
@@ -260,7 +260,7 @@ int Random::randomIntWRONG( )
 
 **method** · `s-c844d5e36e058897a9b517b7`
 
-<a href="../../../../../src/Random.cpp#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L53">Original source, line 53</a>
 
 ```cpp
 double Random::random0_1( )
@@ -286,7 +286,7 @@ double Random::random0_1( )
 
 **method** · `s-f9535714ecafd2f05e1d2bb7`
 
-<a href="../../../../../src/Random.cpp#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L62">Original source, line 62</a>
 
 ```cpp
 int Random::randomInt( int low, int high )
@@ -326,7 +326,7 @@ int Random::randomInt( int low, int high )
 
 **parameter** · `s-00bc163d2a7793786e759dc9`
 
-<a href="../../../../../src/Random.cpp#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L62">Original source, line 62</a>
 
 Enclosing declaration: [Random::randomInt](Random.cpp.md#s-f9535714ecafd2f05e1d2bb7)
 
@@ -346,7 +346,7 @@ int low
 
 **parameter** · `s-2c5b89a6d87aa90ac7332bcf`
 
-<a href="../../../../../src/Random.cpp#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L62">Original source, line 62</a>
 
 Enclosing declaration: [Random::randomInt](Random.cpp.md#s-f9535714ecafd2f05e1d2bb7)
 
@@ -366,7 +366,7 @@ int high
 
 **local** · `s-c5309c272208cb9e23f5eeba`
 
-<a href="../../../../../src/Random.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Random.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Random::randomInt](Random.cpp.md#s-f9535714ecafd2f05e1d2bb7)
 

@@ -1,0 +1,1 @@
+{"rustc":7458672600737419911,"features":"[]","declared_features":"[\"malloc_size_of\"]","target":8685724387380193655,"profile":2241668132362809309,"path":15622437077510971454,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/smallbitvec-0562f2d95fddf7db/dep-lib-smallbitvec","checksum":false}}],"rustflags":[],"config":8247474407144887393,"compile_kind":0}

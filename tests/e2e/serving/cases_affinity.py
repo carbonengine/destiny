@@ -235,9 +235,9 @@ def test_a_fleet_and_its_reinforcements_remain_on_one_authority_after_crossing_v
     s,
 ):
     p = s.place("public", "fleet")
-    ball = s.spawn(p, 12, "fleet", isGlobal=True)["ball"]
+    ball = s.spawn(p, 12, "fleet", isGlobal=True, massKg=1000, maxSpeedMps=8e8, speedFraction=1)["ball"]
     before = s.snapshot(p).records[refkey(ball)]
-    s.control(p, ball, warpTo={"destinationM": {"x": 9e11}, "warpFactor": 100000})
+    s.control(p, ball, gotoDirection={"x": 1})
     with s.watch(p) as feed:
         for _ in range(int(s.profile.get("movement_ticks", 120))):
             records = feed.frame().records

@@ -14,10 +14,11 @@ import jsonschema
 from .catalog import assemble
 from .doxygen import reconcile_xml, run_doxygen, validate_xml
 from .extract import extract_source
-from .inventory import DOCS, ROOT, SOURCE, REVISION, SOURCE_INVENTORY, digest, inventory_sources, json_bytes
+from .inventory import DOCS, ROOT, REVISION, SOURCE_INVENTORY, digest, inventory_sources, json_bytes, original_tree
 from .render import render_markdown, stage_markdown, validate_html, validate_markdown, write_source_views
 from .syntax import directive_ranges, tokens
 from .validation import validate_extraction, validate_structure
+from .review import stage_review, validate_review
 
 ARTIFACTS = ("catalog.json", "coverage.json", "manifest.json", "doxygen-evidence.json")
 PACKAGES = ("sphinx", "breathe", "myst-parser", "sphinx-rtd-theme", "tree-sitter", "tree-sitter-cpp", "jsonschema", "lxml")
@@ -45,7 +46,7 @@ def seal_bundle(output):
     (Path(output) / "bundle-manifest.json").write_bytes(json_bytes(bundle_hashes(output)))
 
 
-def validate_bundle(output, artifacts, sources, catalog=None):
+def validate_bundle(output, artifacts, sources, catalog=None, *, report=None):
     output, artifacts = Path(output), Path(artifacts)
     if json.loads((output / "bundle-manifest.json").read_text()) != bundle_hashes(output):
         raise ValueError("portable HTML bundle content drift")
@@ -59,12 +60,15 @@ def validate_bundle(output, artifacts, sources, catalog=None):
         expected_hashes = bundle_hashes(expected / "_source")
         if bundle_hashes(output / "_source") != expected_hashes:
             raise ValueError("bundled original source or listing differs from pinned bytes")
+    current = validate_review(output)
+    if report is not None:
+        report["migration_review"] = current
     return validate_html(output, catalog)
 
 
 def inputs():
     files = inventory_sources()
-    sources = {f["path"]: (SOURCE / f["path"]).read_bytes() for f in files}
+    sources = {f["path"]: (original_tree() / f["path"]).read_bytes() for f in files}
     known_macros = set()
     for data in sources.values():
         lexical = list(tokens(data))
@@ -76,7 +80,10 @@ def inputs():
 
 
 def generator_manifest(files):
-    paths = sorted(DOCS.glob("*.py")) + [SOURCE_INVENTORY] + [DOCS / name for name in ("requirements.lock", "catalog.schema.json", "Doxyfile.in", "source/conf.py", "source/index.rst", "source/about.md", "reuse.json")]
+    paths = list(DOCS.glob("*.py")) + [SOURCE_INVENTORY]
+    paths.extend(DOCS / name for name in ("requirements.lock", "catalog.schema.json", "Doxyfile.in",
+                                          "source/conf.py", "source/index.rst", "source/about.md", "reuse.json"))
+    paths.extend(path for path in (DOCS / "migration").rglob("*") if path.suffix in {".py", ".md"})
     return {"schema_version": "1.0.0", "source_revision": REVISION,
             "source_manifest_sha256": digest(json_bytes(files)), "files": files,
             "generator_files": {p.relative_to(DOCS).as_posix(): digest(p.read_bytes()) for p in sorted(paths)},
@@ -156,6 +163,10 @@ def generate(work, artifacts, doxygen=None, html=True):
         for name in ("conf.py", "index.rst", "about.md"):
             shutil.copyfile(DOCS / "source" / name, stage / name)
         stage_markdown(catalog, reference, stage / "reference")
+        review_assets = work / "review-downloads"
+        if review_assets.exists():
+            shutil.rmtree(review_assets)
+        stage_review(stage / "migration", review_assets)
         output = work / "html"
         if output.exists():
             shutil.rmtree(output)
@@ -170,8 +181,9 @@ def generate(work, artifacts, doxygen=None, html=True):
         for name in ARTIFACTS:
             shutil.copyfile(artifacts / name, downloads / name)
         shutil.copyfile(DOCS / "catalog.schema.json", downloads / "catalog.schema.json")
+        shutil.copytree(review_assets, downloads / "migration")
         seal_bundle(output)
-        report["html_local_links_validated"] = validate_bundle(output, artifacts, sources, catalog)
+        report["html_local_links_validated"] = validate_bundle(output, artifacts, sources, catalog, report=report)
         report["bundle_contents_verified"] = True
     (work / "validation.json").write_bytes(json_bytes(report))
     return report
@@ -188,8 +200,8 @@ def validate_saved(artifacts=DOCS, output=None, doxygen=None):
         compare_artifacts(artifacts, root / "artifacts")
     catalog = json.loads((artifacts / "catalog.json").read_text())
     if output:
-        sources = {f["path"]: (SOURCE / f["path"]).read_bytes() for f in catalog["files"]}
-        report["html_local_links_validated"] = validate_bundle(output, artifacts, sources, catalog)
+        sources = {f["path"]: (original_tree() / f["path"]).read_bytes() for f in catalog["files"]}
+        report["html_local_links_validated"] = validate_bundle(output, artifacts, sources, catalog, report=report)
         report["bundle_contents_verified"] = True
     return report
 
@@ -205,8 +217,8 @@ def check(work, doxygen=None):
         # location before link validation: no working-tree source links survive.
         shutil.move(str(root / "build/html"), root / "detached-html")
         catalog = json.loads((root / "artifacts/catalog.json").read_text())
-        sources = {f["path"]: (SOURCE / f["path"]).read_bytes() for f in catalog["files"]}
-        report["detached_html_links_validated"] = validate_bundle(root / "detached-html", root / "artifacts", sources, catalog)
+        sources = {f["path"]: (original_tree() / f["path"]).read_bytes() for f in catalog["files"]}
+        report["detached_html_links_validated"] = validate_bundle(root / "detached-html", root / "artifacts", sources, catalog, report=report)
         report["deterministic_artifacts"] = True
     (work / "check.json").write_bytes(json_bytes(report))
     return report

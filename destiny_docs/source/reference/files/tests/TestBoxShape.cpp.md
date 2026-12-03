@@ -10,7 +10,7 @@ Source SHA-256: `1dbc77986657b9aea70714f3c402ccb1106c2b76e7cc720ee50b47264224109
 
 **include** · `s-d26545a2f1adfcc6223004ff`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `1dbc77986657b9aea70714f3c402ccb1106c2b76e7cc720ee50b47264224109
 
 **class** · `s-ee750703125b22477c7dea3b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L5">Original source, line 5</a>
 
 ```cpp
 class UnitCubeTest : public ::testing::Test
@@ -48,7 +48,7 @@ class UnitCubeTest : public ::testing::Test
 
 **field** · `s-c6f58ebafcc2829db58e95a0`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [UnitCubeTest](TestBoxShape.cpp.md#s-ee750703125b22477c7dea3b)
 
@@ -70,7 +70,7 @@ BoxShape box;
 
 **method** · `s-80b2d5c04118ca8f519727aa`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [UnitCubeTest](TestBoxShape.cpp.md#s-ee750703125b22477c7dea3b)
 
@@ -95,7 +95,7 @@ virtual void SetUp()
 
 **local** · `s-b35ffddd8a839b0d07d8f918`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [UnitCubeTest::SetUp](TestBoxShape.cpp.md#s-80b2d5c04118ca8f519727aa)
 
@@ -117,7 +117,7 @@ Vector3d corner(0.0, 0.0, 0.0);
 
 **local** · `s-d34e0564c24cb13ae5e68760`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L12">Original source, line 12</a>
 
 Enclosing declaration: [UnitCubeTest::SetUp](TestBoxShape.cpp.md#s-80b2d5c04118ca8f519727aa)
 
@@ -139,7 +139,7 @@ Vector3d local_x(1.0, 0.0, 0.0);
 
 **local** · `s-8eaf753dad0826707ea065bb`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [UnitCubeTest::SetUp](TestBoxShape.cpp.md#s-80b2d5c04118ca8f519727aa)
 
@@ -161,7 +161,7 @@ Vector3d local_y(0.0, 1.0, 0.0);
 
 **local** · `s-ffb456b0da16d104abbd30a3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L14">Original source, line 14</a>
 
 Enclosing declaration: [UnitCubeTest::SetUp](TestBoxShape.cpp.md#s-80b2d5c04118ca8f519727aa)
 
@@ -183,7 +183,7 @@ Vector3d local_z(0.0, 0.0, 1.0);
 
 **macro\_use** · `s-34af9a704a869b72b284dd3b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L20">Original source, line 20</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -207,7 +207,7 @@ TEST_F(UnitCubeTest, CanCreate)
 
 **test** · `s-b1ace8eedf57ad30a6bd1149`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L20">Original source, line 20</a>
 
 ```cpp
 TEST_F(UnitCubeTest, CanCreate)
@@ -226,7 +226,7 @@ TEST_F(UnitCubeTest, CanCreate)
 
 **macro\_use** · `s-ba8baf0a754b35ec3dc6993c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L22">Original source, line 22</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -250,7 +250,7 @@ ASSERT_EQ(Vector3d(1.0, 0.0, 0.0), box.m_localX)
 
 **macro\_use** · `s-565d1b7930aab3270081dbbc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L23">Original source, line 23</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -274,7 +274,7 @@ ASSERT_EQ(Vector3d(0.0, 1.0, 0.0), box.m_localY)
 
 **macro\_use** · `s-7fa4c4632197d142d0dbdf11`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L24">Original source, line 24</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -298,7 +298,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 1.0), box.m_localZ)
 
 **macro\_use** · `s-b4079a4ff7d5b4e4cb24d157`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L26">Original source, line 26</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -322,7 +322,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 0.0), box.m_corners[CORNER_A])
 
 **macro\_use** · `s-8cf1cf1eb7e1e31f66d96423`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L27">Original source, line 27</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -346,7 +346,7 @@ ASSERT_EQ(Vector3d(1.0, 0.0, 0.0), box.m_corners[CORNER_B])
 
 **macro\_use** · `s-992ed818aec7a18acdb8a34c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L28">Original source, line 28</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -370,7 +370,7 @@ ASSERT_EQ(Vector3d(0.0, 1.0, 0.0), box.m_corners[CORNER_C])
 
 **macro\_use** · `s-9217fac83bbe109272257edc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -394,7 +394,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 1.0), box.m_corners[CORNER_D])
 
 **macro\_use** · `s-eeb0a153d5cb406775d8550d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L31">Original source, line 31</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -418,7 +418,7 @@ ASSERT_EQ(Vector3d(1.0, 1.0, 0.0), box.m_corners[CORNER_E])
 
 **macro\_use** · `s-3cdddd126e8172c7795e46c5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L32">Original source, line 32</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -442,7 +442,7 @@ ASSERT_EQ(Vector3d(0.0, 1.0, 1.0), box.m_corners[CORNER_F])
 
 **macro\_use** · `s-a89130f11f7bb63392d457a5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L33">Original source, line 33</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -466,7 +466,7 @@ ASSERT_EQ(Vector3d(1.0, 0.0, 1.0), box.m_corners[CORNER_G])
 
 **macro\_use** · `s-8541efee18d72a0064a00931`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L34">Original source, line 34</a>
 
 Enclosing declaration: [UnitCubeTest.CanCreate](TestBoxShape.cpp.md#s-b1ace8eedf57ad30a6bd1149)
 
@@ -490,7 +490,7 @@ ASSERT_EQ(Vector3d(1.0, 1.0, 1.0), box.m_corners[CORNER_H])
 
 **macro\_use** · `s-58dec7ee999b0d133e7697b5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightBack](TestBoxShape.cpp.md#s-3b6ea419c4df841df7998fa2)
 
@@ -514,7 +514,7 @@ TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightBack)
 
 **test** · `s-3b6ea419c4df841df7998fa2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L37">Original source, line 37</a>
 
 ```cpp
 TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightBack)
@@ -533,7 +533,7 @@ TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightBack)
 
 **local** · `s-bd9688b4d8cdebd065160d1d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L39">Original source, line 39</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightBack](TestBoxShape.cpp.md#s-3b6ea419c4df841df7998fa2)
 
@@ -555,7 +555,7 @@ Vector3d p(2.0, 2.0, 0.0);
 
 **local** · `s-ad167445e1f167ea8d9e3b15`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L40">Original source, line 40</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightBack](TestBoxShape.cpp.md#s-3b6ea419c4df841df7998fa2)
 
@@ -577,7 +577,7 @@ BoxCorner closest = box.GetClosestCornerToPoint(p);
 
 **macro\_use** · `s-6634421b86465f7966d669ef`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L41">Original source, line 41</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightBack](TestBoxShape.cpp.md#s-3b6ea419c4df841df7998fa2)
 
@@ -601,7 +601,7 @@ ASSERT_EQ(CORNER_E, closest)
 
 **macro\_use** · `s-bf26ba1f5d62b3fb394b9749`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightFront](TestBoxShape.cpp.md#s-7c384ae3595e962f736f3958)
 
@@ -625,7 +625,7 @@ TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightFront)
 
 **test** · `s-7c384ae3595e962f736f3958`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L44">Original source, line 44</a>
 
 ```cpp
 TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightFront)
@@ -644,7 +644,7 @@ TEST_F(UnitCubeTest, GetClosestCornerToPointTopRightFront)
 
 **local** · `s-75d9dd9207ddaf28b5705afa`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L46">Original source, line 46</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightFront](TestBoxShape.cpp.md#s-7c384ae3595e962f736f3958)
 
@@ -666,7 +666,7 @@ Vector3d p(2.0, 2.0, 2.0);
 
 **local** · `s-c57dc20ef730df468c84b94d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L47">Original source, line 47</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L47">Original source, line 47</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightFront](TestBoxShape.cpp.md#s-7c384ae3595e962f736f3958)
 
@@ -688,7 +688,7 @@ BoxCorner closest = box.GetClosestCornerToPoint(p);
 
 **macro\_use** · `s-b4e3431aa3a4fd2c7f32ce8b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L48">Original source, line 48</a>
 
 Enclosing declaration: [UnitCubeTest.GetClosestCornerToPointTopRightFront](TestBoxShape.cpp.md#s-7c384ae3595e962f736f3958)
 
@@ -712,7 +712,7 @@ ASSERT_EQ(CORNER_H, closest)
 
 **macro\_use** · `s-146ace4363ca32365e7fcdf4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L51">Original source, line 51</a>
 
 Enclosing declaration: [UnitCubeTest.GetCenter](TestBoxShape.cpp.md#s-a4b724268a9f68b72f1aecb7)
 
@@ -736,7 +736,7 @@ TEST_F(UnitCubeTest, GetCenter)
 
 **test** · `s-a4b724268a9f68b72f1aecb7`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L51">Original source, line 51</a>
 
 ```cpp
 TEST_F(UnitCubeTest, GetCenter)
@@ -755,7 +755,7 @@ TEST_F(UnitCubeTest, GetCenter)
 
 **macro\_use** · `s-cd0ddf238f7552240cdb9dc8`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L53">Original source, line 53</a>
 
 Enclosing declaration: [UnitCubeTest.GetCenter](TestBoxShape.cpp.md#s-a4b724268a9f68b72f1aecb7)
 
@@ -779,7 +779,7 @@ ASSERT_EQ(Vector3d(0.5, 0.5, 0.5), box.GetCenter())
 
 **macro\_use** · `s-a7591f1994693fc87cc3a9c3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L56">Original source, line 56</a>
 
 Enclosing declaration: [UnitCubeTest.GetBoundingRadius](TestBoxShape.cpp.md#s-5065b98dab67e63f60c9a575)
 
@@ -803,7 +803,7 @@ TEST_F(UnitCubeTest, GetBoundingRadius)
 
 **test** · `s-5065b98dab67e63f60c9a575`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L56">Original source, line 56</a>
 
 ```cpp
 TEST_F(UnitCubeTest, GetBoundingRadius)
@@ -822,7 +822,7 @@ TEST_F(UnitCubeTest, GetBoundingRadius)
 
 **macro\_use** · `s-8191e6bd457987133df1e1b4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L58">Original source, line 58</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L58">Original source, line 58</a>
 
 Enclosing declaration: [UnitCubeTest.GetBoundingRadius](TestBoxShape.cpp.md#s-5065b98dab67e63f60c9a575)
 
@@ -846,7 +846,7 @@ ASSERT_EQ(sqrt(3.0)/2.0, box.GetBoundingRadius())
 
 **class** · `s-8af85c52dd4e489fbf4a4354`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L61">Original source, line 61</a>
 
 ```cpp
 class RectangleSphereCollisionTest : public ::testing::Test
@@ -868,7 +868,7 @@ class RectangleSphereCollisionTest : public ::testing::Test
 
 **field** · `s-b0a97f3d459470b898cce051`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest](TestBoxShape.cpp.md#s-8af85c52dd4e489fbf4a4354)
 
@@ -890,7 +890,7 @@ RectangleShape side;
 
 **method** · `s-f104eb0cb3a3e01a4d9a2638`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L65">Original source, line 65</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest](TestBoxShape.cpp.md#s-8af85c52dd4e489fbf4a4354)
 
@@ -915,7 +915,7 @@ virtual void SetUp()
 
 **local** · `s-a16f14c13c8cf0b22cd60b9d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest::SetUp](TestBoxShape.cpp.md#s-f104eb0cb3a3e01a4d9a2638)
 
@@ -937,7 +937,7 @@ Vector3d a(0.0, 0.0, 0.0);
 
 **local** · `s-2f6a8a792d4ccd4be5e35346`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L68">Original source, line 68</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L68">Original source, line 68</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest::SetUp](TestBoxShape.cpp.md#s-f104eb0cb3a3e01a4d9a2638)
 
@@ -959,7 +959,7 @@ Vector3d b(10.0, 0.0, 0.0);
 
 **local** · `s-331d2ba5a4817baf27ddf632`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L69">Original source, line 69</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L69">Original source, line 69</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest::SetUp](TestBoxShape.cpp.md#s-f104eb0cb3a3e01a4d9a2638)
 
@@ -981,7 +981,7 @@ Vector3d c(10.0, 10.0, 0.0);
 
 **local** · `s-26843ec8028914c456057ccf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L70">Original source, line 70</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L70">Original source, line 70</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest::SetUp](TestBoxShape.cpp.md#s-f104eb0cb3a3e01a4d9a2638)
 
@@ -1003,7 +1003,7 @@ Vector3d d(0.0, 10.0, 0.0);
 
 **macro\_use** · `s-9193bad487c0a80a202365c1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L75">Original source, line 75</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L75">Original source, line 75</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1027,7 +1027,7 @@ TEST_F(RectangleSphereCollisionTest, CanCreate)
 
 **test** · `s-98fd6167df6c401bd92b6824`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L75">Original source, line 75</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L75">Original source, line 75</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, CanCreate)
@@ -1046,7 +1046,7 @@ TEST_F(RectangleSphereCollisionTest, CanCreate)
 
 **macro\_use** · `s-2d434ad9ad9bfc52710529bf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L77">Original source, line 77</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1070,7 +1070,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 0.0), side.m_a)
 
 **macro\_use** · `s-5de7d6df17569b7c3b2e680e`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L78">Original source, line 78</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L78">Original source, line 78</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1094,7 +1094,7 @@ ASSERT_EQ(Vector3d(10.0, 0.0, 0.0), side.m_b)
 
 **macro\_use** · `s-8240a74e9f2024880a7ee210`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L79">Original source, line 79</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L79">Original source, line 79</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1118,7 +1118,7 @@ ASSERT_EQ(Vector3d(10.0, 10.0, 0.0), side.m_c)
 
 **macro\_use** · `s-54815b8198e15e40b8de2d01`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L80">Original source, line 80</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L80">Original source, line 80</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1142,7 +1142,7 @@ ASSERT_EQ(Vector3d(0.0, 10.0, 0.0), side.m_d)
 
 **macro\_use** · `s-35f6f63a6d682e3371acad56`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L81">Original source, line 81</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L81">Original source, line 81</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CanCreate](TestBoxShape.cpp.md#s-98fd6167df6c401bd92b6824)
 
@@ -1166,7 +1166,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 1.0), side.m_normal)
 
 **macro\_use** · `s-77d62147268b1fe341e7b32c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L84">Original source, line 84</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L84">Original source, line 84</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1190,7 +1190,7 @@ TEST_F(RectangleSphereCollisionTest, CenterOfRectangle)
 
 **test** · `s-5e9f5f3af345a466527f97d0`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L84">Original source, line 84</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L84">Original source, line 84</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, CenterOfRectangle)
@@ -1209,7 +1209,7 @@ TEST_F(RectangleSphereCollisionTest, CenterOfRectangle)
 
 **local** · `s-afc165fa8c58dcd84d4ef5ad`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L86">Original source, line 86</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1231,7 +1231,7 @@ Vector3d sphere_position(5.0, 5.0, 6.0);
 
 **local** · `s-a55e4813dab4f587b3db0818`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1253,7 +1253,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-6d11937d2a2053db1a5e48f1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L88">Original source, line 88</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L88">Original source, line 88</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1275,7 +1275,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-90bc3278343b2cc68605c159`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L90">Original source, line 90</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L90">Original source, line 90</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1296,7 +1296,7 @@ Vector3d collision_point;
 
 **local** · `s-1da4fbf60e3352f666fa8502`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L91">Original source, line 91</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L91">Original source, line 91</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1317,7 +1317,7 @@ double collision_time;
 
 **local** · `s-6c1f03e93bc95e1ffd35144a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L92">Original source, line 92</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L92">Original source, line 92</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1338,7 +1338,7 @@ Vector3d normal;
 
 **local** · `s-a24d83eb1b1307893b75b7c2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L93">Original source, line 93</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L93">Original source, line 93</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1360,7 +1360,7 @@ bool collision_exists = side.CollideWithSphere(sphere_position, sphere_radius, s
 
 **macro\_use** · `s-99271dcfe9b59ce40b8fcc48`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L95">Original source, line 95</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L95">Original source, line 95</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1383,7 +1383,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-e717ff37ce5124723b623faa`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L96">Original source, line 96</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1407,7 +1407,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-7ae015bce75e98417b642fa2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L97">Original source, line 97</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L97">Original source, line 97</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1431,7 +1431,7 @@ ASSERT_EQ(Vector3d(5.0, 5.0, 0.0), collision_point)
 
 **macro\_use** · `s-734cae2f0541a29fded73460`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L98">Original source, line 98</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L98">Original source, line 98</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.CenterOfRectangle](TestBoxShape.cpp.md#s-5e9f5f3af345a466527f97d0)
 
@@ -1455,7 +1455,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 1.0), normal)
 
 **macro\_use** · `s-cfd461d7cb9b81dacda919f4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L102">Original source, line 102</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L102">Original source, line 102</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1479,7 +1479,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeLeftSide)
 
 **test** · `s-555d6b5ea9ff270d84ce346a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L102">Original source, line 102</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L102">Original source, line 102</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, GrazeLeftSide)
@@ -1498,7 +1498,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeLeftSide)
 
 **local** · `s-07d4ba360e5ed6897388adc6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L104">Original source, line 104</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L104">Original source, line 104</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1520,7 +1520,7 @@ Vector3d sphere_position(-1.0, 5.0, 5.0);
 
 **local** · `s-46f6af3fa1d7844506c1a141`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L105">Original source, line 105</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L105">Original source, line 105</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1542,7 +1542,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-7f484a0ec5937dbce36b0dbf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L106">Original source, line 106</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1564,7 +1564,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-2ff6234a922147c44df9b40b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L108">Original source, line 108</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1585,7 +1585,7 @@ Vector3d collision_point;
 
 **local** · `s-28697527b68e4675ed4fee36`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L109">Original source, line 109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L109">Original source, line 109</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1606,7 +1606,7 @@ double collision_time;
 
 **local** · `s-5bd79e6760e42e4e0d2db6da`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L110">Original source, line 110</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L110">Original source, line 110</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1627,7 +1627,7 @@ Vector3d normal;
 
 **local** · `s-26673639039096e57e3e0d42`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L111">Original source, line 111</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1649,7 +1649,7 @@ bool collision_exists = side.CollideWithSphere(sphere_position, sphere_radius, s
 
 **macro\_use** · `s-35f21b56080e7d02d0dacb87`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L113">Original source, line 113</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L113">Original source, line 113</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1672,7 +1672,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-8d5d04ebe67c69ac102e33c3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L114">Original source, line 114</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L114">Original source, line 114</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1696,7 +1696,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-3f5799fb386d3f002a590fc2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L115">Original source, line 115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L115">Original source, line 115</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1720,7 +1720,7 @@ ASSERT_EQ(Vector3d(0.0, 5.0, 0.0), collision_point)
 
 **macro\_use** · `s-5d9d75d890ddcf7158001ce4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L116">Original source, line 116</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L116">Original source, line 116</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeLeftSide](TestBoxShape.cpp.md#s-555d6b5ea9ff270d84ce346a)
 
@@ -1744,7 +1744,7 @@ ASSERT_EQ(Vector3d(-1.0, 0.0, 0.0), normal)
 
 **macro\_use** · `s-e08e3b8459fe9e9d011cb5a2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L119">Original source, line 119</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1768,7 +1768,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeRightSide)
 
 **test** · `s-915436a23a762c66d6bf9ed6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L119">Original source, line 119</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, GrazeRightSide)
@@ -1787,7 +1787,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeRightSide)
 
 **local** · `s-a8c90ac03c54c5e8976b451c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L121">Original source, line 121</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1809,7 +1809,7 @@ Vector3d sphere_position(11.0, 5.0, 5.0);
 
 **local** · `s-4a5ef2bb1f30b82f5ea90f86`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L122">Original source, line 122</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1831,7 +1831,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-ba4ddf555a1f43eeb22b34e2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L123">Original source, line 123</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1853,7 +1853,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-dc83ccdd6297e700dace48bd`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L125">Original source, line 125</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L125">Original source, line 125</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1874,7 +1874,7 @@ Vector3d collision_point;
 
 **local** · `s-266b8234a1b3cee683fe64bf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L126">Original source, line 126</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L126">Original source, line 126</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1895,7 +1895,7 @@ double collision_time;
 
 **local** · `s-295798f369437d591e798a13`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L127">Original source, line 127</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1916,7 +1916,7 @@ Vector3d normal;
 
 **local** · `s-d088000c6d53b1156c32ec93`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L128">Original source, line 128</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1938,7 +1938,7 @@ bool collision_exists = side.CollideWithSphere(sphere_position, sphere_radius, s
 
 **macro\_use** · `s-d6aaf70d3da97c521f7a51f2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L130">Original source, line 130</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L130">Original source, line 130</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1961,7 +1961,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-a3e0605bd274e075cadc208f`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L131">Original source, line 131</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L131">Original source, line 131</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -1985,7 +1985,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-b2bc63eb49561424583338ab`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L132">Original source, line 132</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L132">Original source, line 132</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -2009,7 +2009,7 @@ ASSERT_EQ(Vector3d(10.0, 5.0, 0.0), collision_point)
 
 **macro\_use** · `s-072594c7a89d6fefd98f6f21`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L133">Original source, line 133</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L133">Original source, line 133</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeRightSide](TestBoxShape.cpp.md#s-915436a23a762c66d6bf9ed6)
 
@@ -2033,7 +2033,7 @@ ASSERT_EQ(Vector3d(1.0, 0.0, 0.0), normal)
 
 **macro\_use** · `s-487c464cf43346e5bbac4834`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L136">Original source, line 136</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L136">Original source, line 136</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2057,7 +2057,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeTopSide)
 
 **test** · `s-f1ae74440c22dd5a546f18fd`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L136">Original source, line 136</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L136">Original source, line 136</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, GrazeTopSide)
@@ -2076,7 +2076,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeTopSide)
 
 **local** · `s-280fbf10c566d848f7c1f7ed`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L138">Original source, line 138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L138">Original source, line 138</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2098,7 +2098,7 @@ Vector3d sphere_position(5.0, 11.0, 5.0);
 
 **local** · `s-d3b8d0a0a48a4da28cbf23ed`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L139">Original source, line 139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L139">Original source, line 139</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2120,7 +2120,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-7487bdf29ecdad0e870099bf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L140">Original source, line 140</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L140">Original source, line 140</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2142,7 +2142,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-95507758a9e8414d61237f2a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L142">Original source, line 142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L142">Original source, line 142</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2163,7 +2163,7 @@ Vector3d collision_point;
 
 **local** · `s-85a1ca5b0a4fce5337778ce5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L143">Original source, line 143</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2184,7 +2184,7 @@ double collision_time;
 
 **local** · `s-3404e4105c2f8d91df3a97c1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L144">Original source, line 144</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L144">Original source, line 144</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2205,7 +2205,7 @@ Vector3d normal;
 
 **local** · `s-e9d03d1e2e4e4dd6e2389ce2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L145">Original source, line 145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L145">Original source, line 145</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2227,7 +2227,7 @@ bool collision_exists = side.CollideWithSphere(sphere_position, sphere_radius, s
 
 **macro\_use** · `s-f22ca2d3fc81a6247627c7cf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L147">Original source, line 147</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L147">Original source, line 147</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2250,7 +2250,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-6ac8a4aa859aba324ac0a780`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L148">Original source, line 148</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L148">Original source, line 148</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2274,7 +2274,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-786be6afef5154dfe7fc51b5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L149">Original source, line 149</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L149">Original source, line 149</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2298,7 +2298,7 @@ ASSERT_EQ(Vector3d(5.0, 10.0, 0.0), collision_point)
 
 **macro\_use** · `s-6d54a5894f55e9f16b43a727`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L150">Original source, line 150</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L150">Original source, line 150</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeTopSide](TestBoxShape.cpp.md#s-f1ae74440c22dd5a546f18fd)
 
@@ -2322,7 +2322,7 @@ ASSERT_EQ(Vector3d(0.0, 1.0, 0.0), normal)
 
 **macro\_use** · `s-194649c34312e4c7257af2db`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L153">Original source, line 153</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2346,7 +2346,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeBottomSide)
 
 **test** · `s-9b2da32a498d685609ddcdf4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L153">Original source, line 153</a>
 
 ```cpp
 TEST_F(RectangleSphereCollisionTest, GrazeBottomSide)
@@ -2365,7 +2365,7 @@ TEST_F(RectangleSphereCollisionTest, GrazeBottomSide)
 
 **local** · `s-4e4c11ce6d48ccfe8eb8710d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L155">Original source, line 155</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2387,7 +2387,7 @@ Vector3d sphere_position(5.0, -1.0, 5.0);
 
 **local** · `s-66ee891917ab144885620bdf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L156">Original source, line 156</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L156">Original source, line 156</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2409,7 +2409,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-8300dcbc79c32370ef211eee`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L157">Original source, line 157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L157">Original source, line 157</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2431,7 +2431,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-3de3fabe69b9c892cfb1c1e1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L159">Original source, line 159</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L159">Original source, line 159</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2452,7 +2452,7 @@ Vector3d collision_point;
 
 **local** · `s-94845d9156d75928040e94c9`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L160">Original source, line 160</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L160">Original source, line 160</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2473,7 +2473,7 @@ double collision_time;
 
 **local** · `s-8d205c31d010a10b9e1df05b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L161">Original source, line 161</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L161">Original source, line 161</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2494,7 +2494,7 @@ Vector3d normal;
 
 **local** · `s-d0b7d3f74325a09ead6b95ea`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L162">Original source, line 162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L162">Original source, line 162</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2516,7 +2516,7 @@ bool collision_exists = side.CollideWithSphere(sphere_position, sphere_radius, s
 
 **macro\_use** · `s-f0e4bcb05ff9bc2da02350ec`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L164">Original source, line 164</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L164">Original source, line 164</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2539,7 +2539,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-53e08c2232356e79a1f5107d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L165">Original source, line 165</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L165">Original source, line 165</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2563,7 +2563,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-c018d618f2236692c453f4bc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L166">Original source, line 166</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L166">Original source, line 166</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2587,7 +2587,7 @@ ASSERT_EQ(Vector3d(5.0, 0.0, 0.0), collision_point)
 
 **macro\_use** · `s-a1912e5944e9acd0f867390a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L167">Original source, line 167</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L167">Original source, line 167</a>
 
 Enclosing declaration: [RectangleSphereCollisionTest.GrazeBottomSide](TestBoxShape.cpp.md#s-9b2da32a498d685609ddcdf4)
 
@@ -2611,7 +2611,7 @@ ASSERT_EQ(Vector3d(0.0, -1.0, 0.0), normal)
 
 **class** · `s-0ac08a6b12ecd3ae10cb4219`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L170">Original source, line 170</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L170">Original source, line 170</a>
 
 ```cpp
 class CubeCollisionTest : public ::testing::Test
@@ -2633,7 +2633,7 @@ class CubeCollisionTest : public ::testing::Test
 
 **field** · `s-66db75142ccc8bad53915a78`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L173">Original source, line 173</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L173">Original source, line 173</a>
 
 Enclosing declaration: [CubeCollisionTest](TestBoxShape.cpp.md#s-0ac08a6b12ecd3ae10cb4219)
 
@@ -2655,7 +2655,7 @@ BoxShape box;
 
 **method** · `s-8cbc3cb6956ff8903f4852d7`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L174">Original source, line 174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L174">Original source, line 174</a>
 
 Enclosing declaration: [CubeCollisionTest](TestBoxShape.cpp.md#s-0ac08a6b12ecd3ae10cb4219)
 
@@ -2680,7 +2680,7 @@ virtual void SetUp()
 
 **local** · `s-7b79e08f5b72de28c7c2cb7a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L176">Original source, line 176</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L176">Original source, line 176</a>
 
 Enclosing declaration: [CubeCollisionTest::SetUp](TestBoxShape.cpp.md#s-8cbc3cb6956ff8903f4852d7)
 
@@ -2702,7 +2702,7 @@ Vector3d corner(0.0, 0.0, 0.0);
 
 **local** · `s-d793c155234d379149564df6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L177">Original source, line 177</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L177">Original source, line 177</a>
 
 Enclosing declaration: [CubeCollisionTest::SetUp](TestBoxShape.cpp.md#s-8cbc3cb6956ff8903f4852d7)
 
@@ -2724,7 +2724,7 @@ Vector3d local_x(10.0, 0.0, 0.0);
 
 **local** · `s-071365f4f9c295b481b35a86`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L178">Original source, line 178</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L178">Original source, line 178</a>
 
 Enclosing declaration: [CubeCollisionTest::SetUp](TestBoxShape.cpp.md#s-8cbc3cb6956ff8903f4852d7)
 
@@ -2746,7 +2746,7 @@ Vector3d local_y(0.0, 10.0, 0.0);
 
 **local** · `s-622d0f8e5cfd41a8d267b767`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L179">Original source, line 179</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L179">Original source, line 179</a>
 
 Enclosing declaration: [CubeCollisionTest::SetUp](TestBoxShape.cpp.md#s-8cbc3cb6956ff8903f4852d7)
 
@@ -2768,7 +2768,7 @@ Vector3d local_z(0.0, 0.0, 10.0);
 
 **macro\_use** · `s-4334ee396c6ec84191a0c5bc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L184">Original source, line 184</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L184">Original source, line 184</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2792,7 +2792,7 @@ TEST_F(CubeCollisionTest, FrontCenter)
 
 **test** · `s-31ea3e5e309e4336f5d1fc70`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L184">Original source, line 184</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L184">Original source, line 184</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, FrontCenter)
@@ -2811,7 +2811,7 @@ TEST_F(CubeCollisionTest, FrontCenter)
 
 **local** · `s-c5841ee858ddda4828805078`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L186">Original source, line 186</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L186">Original source, line 186</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2833,7 +2833,7 @@ Vector3d sphere_position(5.0, 5.0, 16.0);
 
 **local** · `s-8be5878f924cbfcf3efe81e3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L187">Original source, line 187</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L187">Original source, line 187</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2855,7 +2855,7 @@ Vector3d sphere_velocity(0.0, 0.0, -10.0);
 
 **local** · `s-a04c63ee66d02a102442f1b2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L188">Original source, line 188</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L188">Original source, line 188</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2877,7 +2877,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-12434fdf1c3073db677a75f4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L190">Original source, line 190</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L190">Original source, line 190</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2898,7 +2898,7 @@ Vector3d collision_point;
 
 **local** · `s-36e231dc691bc8e34cb72c7a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L191">Original source, line 191</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L191">Original source, line 191</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2919,7 +2919,7 @@ double collision_time;
 
 **local** · `s-b4a844a27d38e5b2ad971647`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L192">Original source, line 192</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L192">Original source, line 192</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2940,7 +2940,7 @@ Vector3d normal;
 
 **local** · `s-1d37a546de53c72dd8c0b5fc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L193">Original source, line 193</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L193">Original source, line 193</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2962,7 +2962,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-e43f1a5fe2d0b5ec2091e5f4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L195">Original source, line 195</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L195">Original source, line 195</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -2985,7 +2985,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-64cfcc8cdb30997ab39fcc4e`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L196">Original source, line 196</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L196">Original source, line 196</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -3009,7 +3009,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-ebb7fc7070d155cf3fbf759f`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L197">Original source, line 197</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L197">Original source, line 197</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -3033,7 +3033,7 @@ ASSERT_EQ(Vector3d(5.0, 5.0, 10.0), collision_point)
 
 **macro\_use** · `s-8ee37de5984ff991f28d9fa1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L198">Original source, line 198</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L198">Original source, line 198</a>
 
 Enclosing declaration: [CubeCollisionTest.FrontCenter](TestBoxShape.cpp.md#s-31ea3e5e309e4336f5d1fc70)
 
@@ -3057,7 +3057,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, 1.0), normal)
 
 **macro\_use** · `s-085fc44b23328d51a6aa8f49`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L201">Original source, line 201</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L201">Original source, line 201</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3081,7 +3081,7 @@ TEST_F(CubeCollisionTest, BackCenter)
 
 **test** · `s-8c24049aa68a003a2343a582`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L201">Original source, line 201</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L201">Original source, line 201</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, BackCenter)
@@ -3100,7 +3100,7 @@ TEST_F(CubeCollisionTest, BackCenter)
 
 **local** · `s-87e26ded3e43a524dec4d9c8`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L203">Original source, line 203</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L203">Original source, line 203</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3122,7 +3122,7 @@ Vector3d sphere_position(5.0, 5.0, -6.0);
 
 **local** · `s-66f5133b8ab65979074d8da4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L204">Original source, line 204</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L204">Original source, line 204</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3144,7 +3144,7 @@ Vector3d sphere_velocity(0.0, 0.0, 10.0);
 
 **local** · `s-d4c8626d86fe0841ddc757b0`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L205">Original source, line 205</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L205">Original source, line 205</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3166,7 +3166,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-7fcf108b6addfa7a0157b7a7`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L207">Original source, line 207</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L207">Original source, line 207</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3187,7 +3187,7 @@ Vector3d collision_point;
 
 **local** · `s-f7ff3b504f2060906b90bd49`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L208">Original source, line 208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L208">Original source, line 208</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3208,7 +3208,7 @@ double collision_time;
 
 **local** · `s-f6f10127dac7c164d8b779e1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L209">Original source, line 209</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L209">Original source, line 209</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3229,7 +3229,7 @@ Vector3d normal;
 
 **local** · `s-2818772559274ed3165015af`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L210">Original source, line 210</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L210">Original source, line 210</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3251,7 +3251,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-9492cfa57929cc63b0088800`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3274,7 +3274,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-480cb58bebe1fe22e49f0be2`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L213">Original source, line 213</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L213">Original source, line 213</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3298,7 +3298,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-3fbd8a9a7ce4101b28714690`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L214">Original source, line 214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L214">Original source, line 214</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3322,7 +3322,7 @@ ASSERT_EQ(Vector3d(5.0, 5.0, 0.0), collision_point)
 
 **macro\_use** · `s-dd93a1328c01111fff6dbe3a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L215">Original source, line 215</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L215">Original source, line 215</a>
 
 Enclosing declaration: [CubeCollisionTest.BackCenter](TestBoxShape.cpp.md#s-8c24049aa68a003a2343a582)
 
@@ -3346,7 +3346,7 @@ ASSERT_EQ(Vector3d(0.0, 0.0, -1.0), normal)
 
 **macro\_use** · `s-6c4d30f895d1efdfd758a66a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L218">Original source, line 218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L218">Original source, line 218</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3370,7 +3370,7 @@ TEST_F(CubeCollisionTest, LeftCenter)
 
 **test** · `s-f33c918e1aed3b4417bfeb01`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L218">Original source, line 218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L218">Original source, line 218</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, LeftCenter)
@@ -3389,7 +3389,7 @@ TEST_F(CubeCollisionTest, LeftCenter)
 
 **local** · `s-481107bea2107f45b006df57`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L220">Original source, line 220</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L220">Original source, line 220</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3411,7 +3411,7 @@ Vector3d sphere_position(-6.0, 5.0, 5.0);
 
 **local** · `s-f236021b945d3e45af0c09ef`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L221">Original source, line 221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L221">Original source, line 221</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3433,7 +3433,7 @@ Vector3d sphere_velocity(10.0, 0.0, 0.0);
 
 **local** · `s-f99e120a7ec539064ce7d6fb`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L222">Original source, line 222</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L222">Original source, line 222</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3455,7 +3455,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-908b5a84870a8f5b728f918f`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L224">Original source, line 224</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L224">Original source, line 224</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3476,7 +3476,7 @@ Vector3d collision_point;
 
 **local** · `s-4f0f75c042983227b513f336`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L225">Original source, line 225</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L225">Original source, line 225</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3497,7 +3497,7 @@ double collision_time;
 
 **local** · `s-4df278bcc5b2d8859e1b2b00`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L226">Original source, line 226</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L226">Original source, line 226</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3518,7 +3518,7 @@ Vector3d normal;
 
 **local** · `s-41f60660bbe154ebad9ba52e`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L227">Original source, line 227</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L227">Original source, line 227</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3540,7 +3540,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-ab08e141493b0f9d96cb0cc8`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L229">Original source, line 229</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L229">Original source, line 229</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3563,7 +3563,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-ddd8dfbca3156b6c8de225bc`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L230">Original source, line 230</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L230">Original source, line 230</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3587,7 +3587,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-5088b1bfe60b359dd67aa5b4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L231">Original source, line 231</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L231">Original source, line 231</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3611,7 +3611,7 @@ ASSERT_EQ(Vector3d(0.0, 5.0, 5.0), collision_point)
 
 **macro\_use** · `s-0136e91613ef8d1ecff9014c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L232">Original source, line 232</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L232">Original source, line 232</a>
 
 Enclosing declaration: [CubeCollisionTest.LeftCenter](TestBoxShape.cpp.md#s-f33c918e1aed3b4417bfeb01)
 
@@ -3635,7 +3635,7 @@ ASSERT_EQ(Vector3d(-1.0, 0.0, 0.0), normal)
 
 **macro\_use** · `s-55adf37d2949f70fb8c28d2f`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L235">Original source, line 235</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L235">Original source, line 235</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3659,7 +3659,7 @@ TEST_F(CubeCollisionTest, RightCenter)
 
 **test** · `s-ca9d2c7dd8b38bdfe0137285`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L235">Original source, line 235</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L235">Original source, line 235</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, RightCenter)
@@ -3678,7 +3678,7 @@ TEST_F(CubeCollisionTest, RightCenter)
 
 **local** · `s-f2fd813aeefd9ae63a4d0a3e`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L237">Original source, line 237</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L237">Original source, line 237</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3700,7 +3700,7 @@ Vector3d sphere_position(16.0, 5.0, 5.0);
 
 **local** · `s-f606b5083263cf3841f45fa4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L238">Original source, line 238</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L238">Original source, line 238</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3722,7 +3722,7 @@ Vector3d sphere_velocity(-10.0, 0.0, 0.0);
 
 **local** · `s-969c08256e541fb63602d9cd`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L239">Original source, line 239</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L239">Original source, line 239</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3744,7 +3744,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-c41491af9d78e32e15bfe145`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L241">Original source, line 241</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L241">Original source, line 241</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3765,7 +3765,7 @@ Vector3d collision_point;
 
 **local** · `s-19eaf8fb2007e39f5363d03d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L242">Original source, line 242</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L242">Original source, line 242</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3786,7 +3786,7 @@ double collision_time;
 
 **local** · `s-83dd00657ec373d4bcea6697`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L243">Original source, line 243</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L243">Original source, line 243</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3807,7 +3807,7 @@ Vector3d normal;
 
 **local** · `s-2cd2b75f1d48b1a853d1aa6c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L244">Original source, line 244</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L244">Original source, line 244</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3829,7 +3829,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-465d6c116c04cd890cf76205`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L246">Original source, line 246</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L246">Original source, line 246</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3852,7 +3852,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-d7f49190158a7d0820ae5146`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L247">Original source, line 247</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L247">Original source, line 247</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3876,7 +3876,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-c94155c1d39e35634a601aa6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L248">Original source, line 248</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L248">Original source, line 248</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3900,7 +3900,7 @@ ASSERT_EQ(Vector3d(10.0, 5.0, 5.0), collision_point)
 
 **macro\_use** · `s-5bbcb93f1242810df5e63b9a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L249">Original source, line 249</a>
 
 Enclosing declaration: [CubeCollisionTest.RightCenter](TestBoxShape.cpp.md#s-ca9d2c7dd8b38bdfe0137285)
 
@@ -3924,7 +3924,7 @@ ASSERT_EQ(Vector3d(1.0, 0.0, 0.0), normal)
 
 **macro\_use** · `s-37ed5ad4f17ac24b9649867b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L252">Original source, line 252</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -3948,7 +3948,7 @@ TEST_F(CubeCollisionTest, TopCenter)
 
 **test** · `s-bd3919ab97e29c83141c54cf`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L252">Original source, line 252</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L252">Original source, line 252</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, TopCenter)
@@ -3967,7 +3967,7 @@ TEST_F(CubeCollisionTest, TopCenter)
 
 **local** · `s-f4150c4e101b928370757704`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L254">Original source, line 254</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L254">Original source, line 254</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -3989,7 +3989,7 @@ Vector3d sphere_position(5.0, 16.0, 5.0);
 
 **local** · `s-a3f115f5073ee82f7428ac0f`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L255">Original source, line 255</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L255">Original source, line 255</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4011,7 +4011,7 @@ Vector3d sphere_velocity(0.0, -10.0, 0.0);
 
 **local** · `s-3ddfda44d4d63bbf61084435`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L256">Original source, line 256</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L256">Original source, line 256</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4033,7 +4033,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-b0c35390488af0bd61d83061`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L258">Original source, line 258</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L258">Original source, line 258</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4054,7 +4054,7 @@ Vector3d collision_point;
 
 **local** · `s-47163f57ba07f6f578c32fb5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L259">Original source, line 259</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L259">Original source, line 259</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4075,7 +4075,7 @@ double collision_time;
 
 **local** · `s-63d2394df4145f7ecf24cbda`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L260">Original source, line 260</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L260">Original source, line 260</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4096,7 +4096,7 @@ Vector3d normal;
 
 **local** · `s-041810ec3b7e4ec363da9bdd`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L261">Original source, line 261</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L261">Original source, line 261</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4118,7 +4118,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-eaec265df48d62d313662f34`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L263">Original source, line 263</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L263">Original source, line 263</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4141,7 +4141,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-75552e0b2eeb68abcb9dcab1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L264">Original source, line 264</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L264">Original source, line 264</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4165,7 +4165,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-6fe72ee2baaa23e0af0190fa`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L265">Original source, line 265</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L265">Original source, line 265</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4189,7 +4189,7 @@ ASSERT_EQ(Vector3d(5.0, 10.0, 5.0), collision_point)
 
 **macro\_use** · `s-0b52e2c17c04b37e7b006ae6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L266">Original source, line 266</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L266">Original source, line 266</a>
 
 Enclosing declaration: [CubeCollisionTest.TopCenter](TestBoxShape.cpp.md#s-bd3919ab97e29c83141c54cf)
 
@@ -4213,7 +4213,7 @@ ASSERT_EQ(Vector3d(0.0, 1.0, 0.0), normal)
 
 **macro\_use** · `s-e1201f9f32eb0cdcde0f7b34`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L269">Original source, line 269</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L269">Original source, line 269</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4237,7 +4237,7 @@ TEST_F(CubeCollisionTest, BottomCenter)
 
 **test** · `s-06c2b7f37d0c912291e97fce`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L269">Original source, line 269</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L269">Original source, line 269</a>
 
 ```cpp
 TEST_F(CubeCollisionTest, BottomCenter)
@@ -4256,7 +4256,7 @@ TEST_F(CubeCollisionTest, BottomCenter)
 
 **local** · `s-77ceac3db55a355992d161a4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L271">Original source, line 271</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L271">Original source, line 271</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4278,7 +4278,7 @@ Vector3d sphere_position(5.0, -6.0, 5.0);
 
 **local** · `s-84ca1dbe897f4b4c241b430d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L272">Original source, line 272</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L272">Original source, line 272</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4300,7 +4300,7 @@ Vector3d sphere_velocity(0.0, 10.0, 0.0);
 
 **local** · `s-c7248a91b5aa478ad901d70e`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L273">Original source, line 273</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L273">Original source, line 273</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4322,7 +4322,7 @@ double sphere_radius = 1.0;
 
 **local** · `s-27d8915852f3b9975f4f3c3a`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L275">Original source, line 275</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L275">Original source, line 275</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4343,7 +4343,7 @@ Vector3d collision_point;
 
 **local** · `s-d73d6df32c078e4b2d7325f6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L276">Original source, line 276</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L276">Original source, line 276</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4364,7 +4364,7 @@ double collision_time;
 
 **local** · `s-b1f6f0db7150796c234968f9`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L277">Original source, line 277</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L277">Original source, line 277</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4385,7 +4385,7 @@ Vector3d normal;
 
 **local** · `s-4c28e4f3df229150cd2f1a77`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L278">Original source, line 278</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L278">Original source, line 278</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4407,7 +4407,7 @@ bool collision_exists = box.CollideWithSphere(sphere_position, sphere_radius, sp
 
 **macro\_use** · `s-c4e3320daa36760a92dc38e7`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L280">Original source, line 280</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L280">Original source, line 280</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4430,7 +4430,7 @@ ASSERT_TRUE(collision_exists)
 
 **macro\_use** · `s-b727baa24e4ccc60b885dbb0`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L281">Original source, line 281</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L281">Original source, line 281</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4454,7 +4454,7 @@ ASSERT_EQ(0.5, collision_time)
 
 **macro\_use** · `s-dd8bcc433a98ac1ad93bfd4c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L282">Original source, line 282</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L282">Original source, line 282</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4478,7 +4478,7 @@ ASSERT_EQ(Vector3d(5.0, 0.0, 5.0), collision_point)
 
 **macro\_use** · `s-748cf114b62de3b6584d4168`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L283">Original source, line 283</a>
 
 Enclosing declaration: [CubeCollisionTest.BottomCenter](TestBoxShape.cpp.md#s-06c2b7f37d0c912291e97fce)
 
@@ -4502,7 +4502,7 @@ ASSERT_EQ(Vector3d(0.0, -1.0, 0.0), normal)
 
 **class** · `s-cd512965a1c6605fb71287c3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L286">Original source, line 286</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L286">Original source, line 286</a>
 
 ```cpp
 class GetClosestPointOnBoxTest : public ::testing::Test
@@ -4524,7 +4524,7 @@ class GetClosestPointOnBoxTest : public ::testing::Test
 
 **field** · `s-14506bc8114a38f86dd670c3`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L289">Original source, line 289</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L289">Original source, line 289</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest](TestBoxShape.cpp.md#s-cd512965a1c6605fb71287c3)
 
@@ -4546,7 +4546,7 @@ BoxShape box;
 
 **method** · `s-28a318c21014b724a9e1620b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L290">Original source, line 290</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L290">Original source, line 290</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest](TestBoxShape.cpp.md#s-cd512965a1c6605fb71287c3)
 
@@ -4571,7 +4571,7 @@ virtual void SetUp()
 
 **local** · `s-1660fe0316abf818a2690ff6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L292">Original source, line 292</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L292">Original source, line 292</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest::SetUp](TestBoxShape.cpp.md#s-28a318c21014b724a9e1620b)
 
@@ -4593,7 +4593,7 @@ Vector3d corner(0.0, 0.0, 0.0);
 
 **local** · `s-61d5adc9e313ee3f28fddb9c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L293">Original source, line 293</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L293">Original source, line 293</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest::SetUp](TestBoxShape.cpp.md#s-28a318c21014b724a9e1620b)
 
@@ -4615,7 +4615,7 @@ Vector3d local_x(10.0, 0.0, 0.0);
 
 **local** · `s-2d09844f7483fb3fd5199837`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L294">Original source, line 294</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L294">Original source, line 294</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest::SetUp](TestBoxShape.cpp.md#s-28a318c21014b724a9e1620b)
 
@@ -4637,7 +4637,7 @@ Vector3d local_y(0.0, 10.0, 0.0);
 
 **local** · `s-b95888603e547b45acdef37d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L295">Original source, line 295</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L295">Original source, line 295</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest::SetUp](TestBoxShape.cpp.md#s-28a318c21014b724a9e1620b)
 
@@ -4659,7 +4659,7 @@ Vector3d local_z(0.0, 0.0, 10.0);
 
 **macro\_use** · `s-ca5d416da0f3b64ff0f53b2b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L300">Original source, line 300</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L300">Original source, line 300</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.CenterOfBox](TestBoxShape.cpp.md#s-4ba5e970f02b07ac69754255)
 
@@ -4683,7 +4683,7 @@ TEST_F(GetClosestPointOnBoxTest, CenterOfBox)
 
 **test** · `s-4ba5e970f02b07ac69754255`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L300">Original source, line 300</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L300">Original source, line 300</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, CenterOfBox)
@@ -4702,7 +4702,7 @@ TEST_F(GetClosestPointOnBoxTest, CenterOfBox)
 
 **local** · `s-e159cfe1f840ea4fa05b56e6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.CenterOfBox](TestBoxShape.cpp.md#s-4ba5e970f02b07ac69754255)
 
@@ -4724,7 +4724,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(5.0, 5.0, 5.0));
 
 **macro\_use** · `s-b3dfe6b93a06bc9a38543a28`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L303">Original source, line 303</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L303">Original source, line 303</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.CenterOfBox](TestBoxShape.cpp.md#s-4ba5e970f02b07ac69754255)
 
@@ -4748,7 +4748,7 @@ ASSERT_EQ(Vector3d(5.0, 5.0, 5.0), actual)
 
 **macro\_use** · `s-a365c876679243a787ef4a50`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L306">Original source, line 306</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L306">Original source, line 306</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.TopFrontRightCorner](TestBoxShape.cpp.md#s-6ceb9bc0068eb235e18cf497)
 
@@ -4772,7 +4772,7 @@ TEST_F(GetClosestPointOnBoxTest, TopFrontRightCorner)
 
 **test** · `s-6ceb9bc0068eb235e18cf497`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L306">Original source, line 306</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L306">Original source, line 306</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, TopFrontRightCorner)
@@ -4791,7 +4791,7 @@ TEST_F(GetClosestPointOnBoxTest, TopFrontRightCorner)
 
 **local** · `s-56c777d4da40fc63bfeff522`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L308">Original source, line 308</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L308">Original source, line 308</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.TopFrontRightCorner](TestBoxShape.cpp.md#s-6ceb9bc0068eb235e18cf497)
 
@@ -4813,7 +4813,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(11.0, 11.0, 11.0));
 
 **macro\_use** · `s-660b1aedbcc429883e324ad5`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L309">Original source, line 309</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L309">Original source, line 309</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.TopFrontRightCorner](TestBoxShape.cpp.md#s-6ceb9bc0068eb235e18cf497)
 
@@ -4837,7 +4837,7 @@ ASSERT_EQ(Vector3d(10.0, 10.0, 10.0), actual)
 
 **macro\_use** · `s-a575cad7bbe878baf8162179`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L312">Original source, line 312</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L312">Original source, line 312</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Left](TestBoxShape.cpp.md#s-25b5ab0be07f8873b2b54fb9)
 
@@ -4861,7 +4861,7 @@ TEST_F(GetClosestPointOnBoxTest, Left)
 
 **test** · `s-25b5ab0be07f8873b2b54fb9`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L312">Original source, line 312</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L312">Original source, line 312</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Left)
@@ -4880,7 +4880,7 @@ TEST_F(GetClosestPointOnBoxTest, Left)
 
 **local** · `s-db0e4485d9f06fcc8454a3e8`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L314">Original source, line 314</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L314">Original source, line 314</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Left](TestBoxShape.cpp.md#s-25b5ab0be07f8873b2b54fb9)
 
@@ -4902,7 +4902,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(-1.0, 5.0, 5.0));
 
 **macro\_use** · `s-2fc8e9ba45f3b9b8bf163647`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L315">Original source, line 315</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L315">Original source, line 315</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Left](TestBoxShape.cpp.md#s-25b5ab0be07f8873b2b54fb9)
 
@@ -4926,7 +4926,7 @@ ASSERT_EQ(Vector3d(0.0, 5.0, 5.0), actual)
 
 **macro\_use** · `s-8684832d4f200a2abf409e42`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L318">Original source, line 318</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L318">Original source, line 318</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Right](TestBoxShape.cpp.md#s-98dd11d9541ec01b580d6976)
 
@@ -4950,7 +4950,7 @@ TEST_F(GetClosestPointOnBoxTest, Right)
 
 **test** · `s-98dd11d9541ec01b580d6976`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L318">Original source, line 318</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L318">Original source, line 318</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Right)
@@ -4969,7 +4969,7 @@ TEST_F(GetClosestPointOnBoxTest, Right)
 
 **local** · `s-623071fe352c4f451f39679b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L320">Original source, line 320</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L320">Original source, line 320</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Right](TestBoxShape.cpp.md#s-98dd11d9541ec01b580d6976)
 
@@ -4991,7 +4991,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(11.0, 5.0, 5.0));
 
 **macro\_use** · `s-559348ba35955f26d6ae5ea1`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L321">Original source, line 321</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L321">Original source, line 321</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Right](TestBoxShape.cpp.md#s-98dd11d9541ec01b580d6976)
 
@@ -5015,7 +5015,7 @@ ASSERT_EQ(Vector3d(10.0, 5.0, 5.0), actual)
 
 **macro\_use** · `s-de14a0009c3044e097978d14`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L324">Original source, line 324</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L324">Original source, line 324</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Top](TestBoxShape.cpp.md#s-770fc1829a865dca313aa36c)
 
@@ -5039,7 +5039,7 @@ TEST_F(GetClosestPointOnBoxTest, Top)
 
 **test** · `s-770fc1829a865dca313aa36c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L324">Original source, line 324</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L324">Original source, line 324</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Top)
@@ -5058,7 +5058,7 @@ TEST_F(GetClosestPointOnBoxTest, Top)
 
 **local** · `s-6a7eaf55e51816bd7cca2281`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L326">Original source, line 326</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L326">Original source, line 326</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Top](TestBoxShape.cpp.md#s-770fc1829a865dca313aa36c)
 
@@ -5080,7 +5080,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(5.0, 11.0, 5.0));
 
 **macro\_use** · `s-ad913c1b3daf62f733978753`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L327">Original source, line 327</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L327">Original source, line 327</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Top](TestBoxShape.cpp.md#s-770fc1829a865dca313aa36c)
 
@@ -5104,7 +5104,7 @@ ASSERT_EQ(Vector3d(5.0, 10.0, 5.0), actual)
 
 **macro\_use** · `s-a667701fbc97ce93e774aad6`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L330">Original source, line 330</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L330">Original source, line 330</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Bottom](TestBoxShape.cpp.md#s-2b5260fba9461be4d1b2b15d)
 
@@ -5128,7 +5128,7 @@ TEST_F(GetClosestPointOnBoxTest, Bottom)
 
 **test** · `s-2b5260fba9461be4d1b2b15d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L330">Original source, line 330</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L330">Original source, line 330</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Bottom)
@@ -5147,7 +5147,7 @@ TEST_F(GetClosestPointOnBoxTest, Bottom)
 
 **local** · `s-cd4ece7546355eb7814d44cb`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L332">Original source, line 332</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L332">Original source, line 332</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Bottom](TestBoxShape.cpp.md#s-2b5260fba9461be4d1b2b15d)
 
@@ -5169,7 +5169,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(5.0, -1.0, 5.0));
 
 **macro\_use** · `s-49ff623347af4ce41f794d0b`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L333">Original source, line 333</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L333">Original source, line 333</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Bottom](TestBoxShape.cpp.md#s-2b5260fba9461be4d1b2b15d)
 
@@ -5193,7 +5193,7 @@ ASSERT_EQ(Vector3d(5.0, 0.0, 5.0), actual)
 
 **macro\_use** · `s-38f241b973553b6320bc9bb4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L336">Original source, line 336</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L336">Original source, line 336</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Back](TestBoxShape.cpp.md#s-3662f3b6600fb1c009a6eb16)
 
@@ -5217,7 +5217,7 @@ TEST_F(GetClosestPointOnBoxTest, Back)
 
 **test** · `s-3662f3b6600fb1c009a6eb16`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L336">Original source, line 336</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L336">Original source, line 336</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Back)
@@ -5236,7 +5236,7 @@ TEST_F(GetClosestPointOnBoxTest, Back)
 
 **local** · `s-28407f322433d4393228814c`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L338">Original source, line 338</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L338">Original source, line 338</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Back](TestBoxShape.cpp.md#s-3662f3b6600fb1c009a6eb16)
 
@@ -5258,7 +5258,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(5.0, 5.0, -1.0));
 
 **macro\_use** · `s-71d85c7f8385c1a41b45f5d4`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L339">Original source, line 339</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L339">Original source, line 339</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Back](TestBoxShape.cpp.md#s-3662f3b6600fb1c009a6eb16)
 
@@ -5282,7 +5282,7 @@ ASSERT_EQ(Vector3d(5.0, 5.0, 0.0), actual)
 
 **macro\_use** · `s-fe5c6711461469c93d8625ef`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L342">Original source, line 342</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L342">Original source, line 342</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Front](TestBoxShape.cpp.md#s-285cb242c8db4f3adc3cd297)
 
@@ -5306,7 +5306,7 @@ TEST_F(GetClosestPointOnBoxTest, Front)
 
 **test** · `s-285cb242c8db4f3adc3cd297`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L342">Original source, line 342</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L342">Original source, line 342</a>
 
 ```cpp
 TEST_F(GetClosestPointOnBoxTest, Front)
@@ -5325,7 +5325,7 @@ TEST_F(GetClosestPointOnBoxTest, Front)
 
 **local** · `s-0e1a9b02e96f76642bb9bd8d`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L344">Original source, line 344</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L344">Original source, line 344</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Front](TestBoxShape.cpp.md#s-285cb242c8db4f3adc3cd297)
 
@@ -5347,7 +5347,7 @@ Vector3d actual = box.GetClosestPointOnBox(Vector3d(5.0, 5.0, 11.0));
 
 **macro\_use** · `s-99a00032c2a08e3b2bc7f353`
 
-<a href="../../../../../tests/TestBoxShape.cpp#L345">Original source, line 345</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestBoxShape.cpp#L345">Original source, line 345</a>
 
 Enclosing declaration: [GetClosestPointOnBoxTest.Front](TestBoxShape.cpp.md#s-285cb242c8db4f3adc3cd297)
 

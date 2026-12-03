@@ -1,10 +1,11 @@
-# Reading this reference
+# Reading the original C++ catalog
 
 The source snapshot is original Destiny at
 `114e89fa584f0e1a81eb0a679aabf41af8870072`. Every catalog occurrence has
 original byte coordinates, a source hash, and a link to the bundled source.
-The reference includes headers, implementation files and C++ tests. Python,
-Rust, compatibility wrappers and dependency inventories are excluded.
+The catalog covers headers, implementation files and C++ tests. The migration
+guide documents the service architecture, the source changes and the tests
+for both implementations.
 
 The JSON tree preserves directories, files and lexical containment. Indices
 provide alternative views by declaration kind and qualified source name.
@@ -40,9 +41,9 @@ Macro replacement text is retained at the definition. Invocations refer to
 possible source definitions without choosing a preprocessor configuration.
 Locals that would be introduced by expansion are not invented.
 
-Existing comments and declarations are displayed literally. They may contain
-historical statements or TODOs; the generator does not reinterpret them as
-current behavior guarantees. No authored behavior explanations are included.
+The catalog displays original comments and declarations literally, including
+historical statements and TODOs. The migration guide explains behavior and
+links each implementation to its source.
 
 Completeness means that every scoped file and every occurrence in the
 independent declaration census has a catalog entry and a rendered anchor.

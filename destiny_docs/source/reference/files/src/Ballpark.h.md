@@ -10,7 +10,7 @@ Source SHA-256: `2fc7d886c089d9e477a36ec635c86305bcfd5d775051fb366ab55e9b81117ff
 
 **macro\_definition** · `s-02ca2f21a3cc8453e2cdf666`
 
-<a href="../../../../../src/Ballpark.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _DYNAMIC_H_
@@ -34,7 +34,7 @@ Source SHA-256: `2fc7d886c089d9e477a36ec635c86305bcfd5d775051fb366ab55e9b81117ff
 
 **include** · `s-6180c010de8469da3ca63439`
 
-<a href="../../../../../src/Ballpark.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "IEveBallpark.h"
@@ -58,7 +58,7 @@ Source SHA-256: `2fc7d886c089d9e477a36ec635c86305bcfd5d775051fb366ab55e9b81117ff
 
 **include** · `s-a3d825861658a04f4912bcdb`
 
-<a href="../../../../../src/Ballpark.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "IDstConstants.h"
@@ -82,7 +82,7 @@ Source SHA-256: `2fc7d886c089d9e477a36ec635c86305bcfd5d775051fb366ab55e9b81117ff
 
 **struct** · `s-2111c8bc397d8713b2b30da6`
 
-<a href="../../../../../src/Ballpark.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L9">Original source, line 9</a>
 
 ```cpp
 struct Vector3d
@@ -108,7 +108,7 @@ struct Vector3d
 
 **include** · `s-b3acab5b4bcdfbd482a45ce3`
 
-<a href="../../../../../src/Ballpark.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L11">Original source, line 11</a>
 
 ```cpp
 #include <unordered_map>
@@ -132,7 +132,7 @@ struct Vector3d
 
 **include** · `s-9b076df812277df227850f4b`
 
-<a href="../../../../../src/Ballpark.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L12">Original source, line 12</a>
 
 ```cpp
 #include <unordered_set>
@@ -156,7 +156,7 @@ struct Vector3d
 
 **include** · `s-c495b5a67796744e9c06a513`
 
-<a href="../../../../../src/Ballpark.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L13">Original source, line 13</a>
 
 ```cpp
 #include <vector>
@@ -180,7 +180,7 @@ struct Vector3d
 
 **include** · `s-86037d2ade187dcf3b4db164`
 
-<a href="../../../../../src/Ballpark.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L14">Original source, line 14</a>
 
 ```cpp
 #include <iterator>
@@ -204,7 +204,7 @@ struct Vector3d
 
 **class** · `s-ee42045fbf92ce5609ad7be8`
 
-<a href="../../../../../src/Ballpark.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L16">Original source, line 16</a>
 
 ```cpp
 class Ball
@@ -230,7 +230,7 @@ class Ball
 
 **class** · `s-2d08b52a593b515adf21e858`
 
-<a href="../../../../../src/Ballpark.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L17">Original source, line 17</a>
 
 ```cpp
 class ClientBall
@@ -256,7 +256,7 @@ class ClientBall
 
 **class** · `s-1d90bd11b9a40a60db9cc68c`
 
-<a href="../../../../../src/Ballpark.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L18">Original source, line 18</a>
 
 ```cpp
 class Partition
@@ -282,7 +282,7 @@ class Partition
 
 **class** · `s-c7b372e4f5d95be4e21b954e`
 
-<a href="../../../../../src/Ballpark.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L19">Original source, line 19</a>
 
 ```cpp
 class Box
@@ -308,7 +308,7 @@ class Box
 
 **class** · `s-504140ce11548fd6e48b2c65`
 
-<a href="../../../../../src/Ballpark.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L20">Original source, line 20</a>
 
 ```cpp
 class OrientedBox
@@ -334,7 +334,7 @@ class OrientedBox
 
 **macro\_use** · `s-c4b386ffe51463b2bfdb676f`
 
-<a href="../../../../../src/Ballpark.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L22">Original source, line 22</a>
 
 ```cpp
 TYPEDEF_BLUECLASS(Ball)
@@ -362,7 +362,7 @@ TYPEDEF_BLUECLASS(Ball)
 
 **macro\_use** · `s-41c4a82c15deaec095c72b2c`
 
-<a href="../../../../../src/Ballpark.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L23">Original source, line 23</a>
 
 ```cpp
 TYPEDEF_BLUECLASS(ClientBall)
@@ -390,7 +390,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **include** · `s-f2493a978f33f6aac3265ce0`
 
-<a href="../../../../../src/Ballpark.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L25">Original source, line 25</a>
 
 ```cpp
 #include "MapOfBalls.h"
@@ -414,7 +414,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **include** · `s-3c4504268ebd8c2c4238e8b3`
 
-<a href="../../../../../src/Ballpark.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L26">Original source, line 26</a>
 
 ```cpp
 #include "Capsule.h"
@@ -438,7 +438,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **include** · `s-be922df966692125f3ea6258`
 
-<a href="../../../../../src/Ballpark.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L27">Original source, line 27</a>
 
 ```cpp
 #include "CollisionBallProperties.h"
@@ -462,7 +462,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **include** · `s-3347784f8273a4089020e249`
 
-<a href="../../../../../src/Ballpark.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L28">Original source, line 28</a>
 
 ```cpp
 #include "CollisionStructures.h"
@@ -486,7 +486,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **include** · `s-d5202bb077505f0bae7beda5`
 
-<a href="../../../../../src/Ballpark.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L29">Original source, line 29</a>
 
 ```cpp
 #include "OrientedBox.h"
@@ -510,7 +510,7 @@ TYPEDEF_BLUECLASS(ClientBall)
 
 **variable** · `s-2048b7a9a8530a6de3779786`
 
-<a href="../../../../../src/Ballpark.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L31">Original source, line 31</a>
 
 ```cpp
 const double AU = .1495978707e12;
@@ -540,7 +540,7 @@ const double AU = .1495978707e12;
 
 **typedef** · `s-1398dedd65b4ba494846e01c`
 
-<a href="../../../../../src/Ballpark.h#L59">Original source, line 59</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L59">Original source, line 59</a>
 
 ```cpp
 typedef std::unordered_map<ID, Ball *> DictOfBalls;
@@ -595,7 +595,7 @@ typedef std::unordered_map<ID, Ball *> DictOfBalls;
 
 **typedef** · `s-73a2396426dfb044d2d2a6ff`
 
-<a href="../../../../../src/Ballpark.h#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L60">Original source, line 60</a>
 
 ```cpp
 typedef std::map<ID, Ball *> DictOfFreeBalls;
@@ -621,7 +621,7 @@ typedef std::map<ID, Ball *> DictOfFreeBalls;
 
 **typedef** · `s-53dd2133bb89ba713f4d3364`
 
-<a href="../../../../../src/Ballpark.h#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L61">Original source, line 61</a>
 
 ```cpp
 typedef std::pair<ID, Ball*> DictEntry;
@@ -647,7 +647,7 @@ typedef std::pair<ID, Ball*> DictEntry;
 
 **typedef** · `s-1b406ac13df5ad6bab7a422f`
 
-<a href="../../../../../src/Ballpark.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L62">Original source, line 62</a>
 
 ```cpp
 typedef std::unordered_set<Ball *> SetOfBalls;
@@ -673,7 +673,7 @@ typedef std::unordered_set<Ball *> SetOfBalls;
 
 **typedef** · `s-087353686324edde986535ef`
 
-<a href="../../../../../src/Ballpark.h#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L63">Original source, line 63</a>
 
 ```cpp
 typedef std::vector<Ball *> VectorOfBalls;
@@ -699,7 +699,7 @@ typedef std::vector<Ball *> VectorOfBalls;
 
 **typedef** · `s-9dbaabc7c858af5e2bb593b2`
 
-<a href="../../../../../src/Ballpark.h#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L64">Original source, line 64</a>
 
 ```cpp
 typedef std::vector<Capsule *> VectorOfCapsules;
@@ -725,7 +725,7 @@ typedef std::vector<Capsule *> VectorOfCapsules;
 
 **typedef** · `s-1503ec21f5944583cfa29516`
 
-<a href="../../../../../src/Ballpark.h#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L65">Original source, line 65</a>
 
 ```cpp
 typedef std::back_insert_iterator< VectorOfBalls > BallVectorInsertor;
@@ -751,7 +751,7 @@ typedef std::back_insert_iterator< VectorOfBalls > BallVectorInsertor;
 
 **typedef** · `s-265b416979d006a1d9aed454`
 
-<a href="../../../../../src/Ballpark.h#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L66">Original source, line 66</a>
 
 ```cpp
 typedef std::vector<Box *> VectorOfBoxes;
@@ -777,7 +777,7 @@ typedef std::vector<Box *> VectorOfBoxes;
 
 **typedef** · `s-30b9e6e2a4069a8fba7768f7`
 
-<a href="../../../../../src/Ballpark.h#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L67">Original source, line 67</a>
 
 ```cpp
 typedef std::back_insert_iterator< VectorOfBoxes > BoxVectorInsertor;
@@ -803,7 +803,7 @@ typedef std::back_insert_iterator< VectorOfBoxes > BoxVectorInsertor;
 
 **typedef** · `s-f6d6f3b766e85be15689bf45`
 
-<a href="../../../../../src/Ballpark.h#L68">Original source, line 68</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L68">Original source, line 68</a>
 
 ```cpp
 typedef std::vector<Vector3d> VectorOfVectors;
@@ -829,7 +829,7 @@ typedef std::vector<Vector3d> VectorOfVectors;
 
 **typedef** · `s-17f96cf831e5d1d4136bd497`
 
-<a href="../../../../../src/Ballpark.h#L69">Original source, line 69</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L69">Original source, line 69</a>
 
 ```cpp
 typedef std::unordered_set<Capsule *> SetOfCapsules;
@@ -855,7 +855,7 @@ typedef std::unordered_set<Capsule *> SetOfCapsules;
 
 **typedef** · `s-99b3d9a15d325134b589afca`
 
-<a href="../../../../../src/Ballpark.h#L70">Original source, line 70</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L70">Original source, line 70</a>
 
 ```cpp
 typedef std::unordered_set<OrientedBox *> SetOfOrientedBoxes;
@@ -881,7 +881,7 @@ typedef std::unordered_set<OrientedBox *> SetOfOrientedBoxes;
 
 **class** · `s-a4d1785e380e570b0729642b`
 
-<a href="../../../../../src/Ballpark.h#L72">Original source, line 72</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L72">Original source, line 72</a>
 
 ```cpp
 class Ballpark :
@@ -912,7 +912,7 @@ class Ballpark :
 
 **friend** · `s-4be5a552ba5136dcdd7a67af`
 
-<a href="../../../../../src/Ballpark.h#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L77">Original source, line 77</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -939,7 +939,7 @@ friend class Ball;
 
 **friend** · `s-23ace2d5b981835448a20931`
 
-<a href="../../../../../src/Ballpark.h#L78">Original source, line 78</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L78">Original source, line 78</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -966,7 +966,7 @@ friend class ClientBall;
 
 **friend** · `s-bc917ff208a5e8b92a3a1698`
 
-<a href="../../../../../src/Ballpark.h#L79">Original source, line 79</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L79">Original source, line 79</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -993,7 +993,7 @@ friend class Capsule;
 
 **friend** · `s-1cedc9e839ad3c1253955a3d`
 
-<a href="../../../../../src/Ballpark.h#L80">Original source, line 80</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L80">Original source, line 80</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1020,7 +1020,7 @@ friend class CollisionBallProperties;
 
 **friend** · `s-81259e81b065242bca0d2cd8`
 
-<a href="../../../../../src/Ballpark.h#L81">Original source, line 81</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L81">Original source, line 81</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1047,7 +1047,7 @@ friend class OrientedBox;
 
 **field** · `s-cd817101824ba6faea3ad2cb`
 
-<a href="../../../../../src/Ballpark.h#L84">Original source, line 84</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L84">Original source, line 84</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1079,7 +1079,7 @@ static PyObject* s_ballNotInParkCallback;
 
 **field** · `s-f89b82dce513c7854a4d14f0`
 
-<a href="../../../../../src/Ballpark.h#L85">Original source, line 85</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L85">Original source, line 85</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1112,7 +1112,7 @@ Be::Time mTime;
 
 **field** · `s-15ca63a47080b13ca5f68baf`
 
-<a href="../../../../../src/Ballpark.h#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L86">Original source, line 86</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1145,7 +1145,7 @@ int mTickInterval;
 
 **field** · `s-2160f70fac52c3ee84bcd4d6`
 
-<a href="../../../../../src/Ballpark.h#L88">Original source, line 88</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L88">Original source, line 88</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1178,7 +1178,7 @@ long mCurrentTime;
 
 **field** · `s-d16e03b0571f0eb6dd0bf789`
 
-<a href="../../../../../src/Ballpark.h#L89">Original source, line 89</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L89">Original source, line 89</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1207,7 +1207,7 @@ double mLagDamping;
 
 **field** · `s-9aaeddc16befb5e7fbbd4b2c`
 
-<a href="../../../../../src/Ballpark.h#L90">Original source, line 90</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L90">Original source, line 90</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1236,7 +1236,7 @@ ID mEgo;
 
 **field** · `s-0bbb9306524093a7c6d6e33b`
 
-<a href="../../../../../src/Ballpark.h#L91">Original source, line 91</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L91">Original source, line 91</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1265,7 +1265,7 @@ ID mProbe;
 
 **field** · `s-8d3f7af1befdac1fc3285cc7`
 
-<a href="../../../../../src/Ballpark.h#L92">Original source, line 92</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L92">Original source, line 92</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1294,7 +1294,7 @@ ID mLocalCnt;
 
 **field** · `s-d8d716621d7d82eeca73dd1f`
 
-<a href="../../../../../src/Ballpark.h#L93">Original source, line 93</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L93">Original source, line 93</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1323,7 +1323,7 @@ ID mLocalHiCnt;
 
 **field** · `s-88f5d36ee992bec622117589`
 
-<a href="../../../../../src/Ballpark.h#L94">Original source, line 94</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L94">Original source, line 94</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1356,7 +1356,7 @@ double mFriction;
 
 **field** · `s-a265e9b4dcb19f41077873f7`
 
-<a href="../../../../../src/Ballpark.h#L95">Original source, line 95</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L95">Original source, line 95</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1385,7 +1385,7 @@ double mWarpSpeed;
 
 **field** · `s-dde4a934b830831191fde5a1`
 
-<a href="../../../../../src/Ballpark.h#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L96">Original source, line 96</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1414,7 +1414,7 @@ ID mSolarsystemID;
 
 **field** · `s-81336bb292a758adb669722e`
 
-<a href="../../../../../src/Ballpark.h#L98">Original source, line 98</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L98">Original source, line 98</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1443,7 +1443,7 @@ float mSomeWeirdHackToFixSomething;
 
 **field** · `s-95865c6c6c628a7dfe37d349`
 
-<a href="../../../../../src/Ballpark.h#L100">Original source, line 100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L100">Original source, line 100</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1472,7 +1472,7 @@ double mPara1;
 
 **field** · `s-8a4881e63d02d66c80cd0dbc`
 
-<a href="../../../../../src/Ballpark.h#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L101">Original source, line 101</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1501,7 +1501,7 @@ double mPara2;
 
 **field** · `s-8aae77c5f6f12e5ec1323291`
 
-<a href="../../../../../src/Ballpark.h#L102">Original source, line 102</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L102">Original source, line 102</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1530,7 +1530,7 @@ int mInt1;
 
 **field** · `s-aa3c18e86cdc0ddecb3cb0e1`
 
-<a href="../../../../../src/Ballpark.h#L103">Original source, line 103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L103">Original source, line 103</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1559,7 +1559,7 @@ int mInt2;
 
 **field** · `s-10e2457f4f9f3f35cd773d2f`
 
-<a href="../../../../../src/Ballpark.h#L105">Original source, line 105</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L105">Original source, line 105</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1592,7 +1592,7 @@ int mMoribundBallRemovalCount;
 
 **field** · `s-c2d812639eb23a9e77507705`
 
-<a href="../../../../../src/Ballpark.h#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L106">Original source, line 106</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1625,7 +1625,7 @@ int mMoribundBallRemovalBuffer;
 
 **field** · `s-84775a01b5ee150454b60489`
 
-<a href="../../../../../src/Ballpark.h#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L108">Original source, line 108</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1654,7 +1654,7 @@ double mRollSpeedAcceleration;
 
 **field** · `s-31256e8ee72a0a72e73ee04d`
 
-<a href="../../../../../src/Ballpark.h#L109">Original source, line 109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L109">Original source, line 109</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1683,7 +1683,7 @@ double mRollSpeedDecay;
 
 **field** · `s-14d84ee86851348e25c8357c`
 
-<a href="../../../../../src/Ballpark.h#L110">Original source, line 110</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L110">Original source, line 110</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1712,7 +1712,7 @@ double mRollAcceleration;
 
 **field** · `s-bf256a89a7744b4c26c40e50`
 
-<a href="../../../../../src/Ballpark.h#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L111">Original source, line 111</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1741,7 +1741,7 @@ double mRollDecay;
 
 **field** · `s-c5b7900744f10aaba5b53be5`
 
-<a href="../../../../../src/Ballpark.h#L115">Original source, line 115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L115">Original source, line 115</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1774,7 +1774,7 @@ double dt;
 
 **field** · `s-033aa33408d848fd8f3e26e7`
 
-<a href="../../../../../src/Ballpark.h#L116">Original source, line 116</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L116">Original source, line 116</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1803,7 +1803,7 @@ ID mLastEgo;
 
 **field** · `s-a67679954f123ca1b274b71a`
 
-<a href="../../../../../src/Ballpark.h#L117">Original source, line 117</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L117">Original source, line 117</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1832,7 +1832,7 @@ ClientBall *mLastEgoBall;
 
 **field** · `s-24e044ffe3b26f40a579beff`
 
-<a href="../../../../../src/Ballpark.h#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L119">Original source, line 119</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1865,7 +1865,7 @@ MapOfBalls mBalls;
 
 **field** · `s-32ebc096808bd4ac5551217e`
 
-<a href="../../../../../src/Ballpark.h#L120">Original source, line 120</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L120">Original source, line 120</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1898,7 +1898,7 @@ MapOfBalls mGlobals;
 
 **field** · `s-89676f14aa7d3fbc0941dc79`
 
-<a href="../../../../../src/Ballpark.h#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L121">Original source, line 121</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1927,7 +1927,7 @@ std::unordered_map<ID, StaticCollidable*> mStaticCollidables;
 
 **field** · `s-e694beac8f17baa51a6fe3f9`
 
-<a href="../../../../../src/Ballpark.h#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L122">Original source, line 122</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1956,7 +1956,7 @@ std::unordered_map<ID, Capsule*> mCapsules;
 
 **field** · `s-640a1c6d98c393543157c87b`
 
-<a href="../../../../../src/Ballpark.h#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L123">Original source, line 123</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -1985,7 +1985,7 @@ std::unordered_map<ID, OrientedBox*> mOrientedBoxes;
 
 **field** · `s-29107bf6b18f70d7ae450e39`
 
-<a href="../../../../../src/Ballpark.h#L124">Original source, line 124</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L124">Original source, line 124</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2014,7 +2014,7 @@ SetOfBalls mBubbleConflicts;
 
 **field** · `s-5d6156857ab74d7d37604474`
 
-<a href="../../../../../src/Ballpark.h#L125">Original source, line 125</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L125">Original source, line 125</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2043,7 +2043,7 @@ PyObject *bubbleInteractives;
 
 **field** · `s-ef7baa3eb9ba5089bbfdd019`
 
-<a href="../../../../../src/Ballpark.h#L126">Original source, line 126</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L126">Original source, line 126</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2076,7 +2076,7 @@ PyObject *bubbleKeepAlives;
 
 **field** · `s-cefb51302f50795fd28532ff`
 
-<a href="../../../../../src/Ballpark.h#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L127">Original source, line 127</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2109,7 +2109,7 @@ PyObject *bubbleKeepAliveBalls;
 
 **field** · `s-b668124c725929487c8cc31d`
 
-<a href="../../../../../src/Ballpark.h#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L128">Original source, line 128</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2138,7 +2138,7 @@ PyObject *bubbles;
 
 **field** · `s-8af17910468b8193859e7f15`
 
-<a href="../../../../../src/Ballpark.h#L129">Original source, line 129</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L129">Original source, line 129</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2167,7 +2167,7 @@ PyObject *mBubbleSubscriptions;
 
 **field** · `s-ec73cd35925472482b252159`
 
-<a href="../../../../../src/Ballpark.h#L131">Original source, line 131</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L131">Original source, line 131</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2196,7 +2196,7 @@ SetOfBalls moribundBalls;
 
 **field** · `s-db8ba249ac7461798738387f`
 
-<a href="../../../../../src/Ballpark.h#L132">Original source, line 132</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L132">Original source, line 132</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2225,7 +2225,7 @@ SetOfCapsules moribundCapsules;
 
 **field** · `s-58373f56cd278866fe827519`
 
-<a href="../../../../../src/Ballpark.h#L133">Original source, line 133</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L133">Original source, line 133</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2254,7 +2254,7 @@ SetOfOrientedBoxes moribundOrientedBoxes;
 
 **field** · `s-ae8db3ae95f22c70be8819a4`
 
-<a href="../../../../../src/Ballpark.h#L135">Original source, line 135</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L135">Original source, line 135</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2283,7 +2283,7 @@ bool mHaveTicks;
 
 **field** · `s-5f82306aaf0017780a5bf699`
 
-<a href="../../../../../src/Ballpark.h#L136">Original source, line 136</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L136">Original source, line 136</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2312,7 +2312,7 @@ bool mFirstTime;
 
 **field** · `s-d2068f545a0c66c0346b18f6`
 
-<a href="../../../../../src/Ballpark.h#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L137">Original source, line 137</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2341,7 +2341,7 @@ bool isMaster;
 
 **field** · `s-39b21323b4e88ca5784a44f6`
 
-<a href="../../../../../src/Ballpark.h#L138">Original source, line 138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L138">Original source, line 138</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2370,7 +2370,7 @@ bool inEvolve;
 
 **field** · `s-b13c11a476d38b58a20f95ba`
 
-<a href="../../../../../src/Ballpark.h#L140">Original source, line 140</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L140">Original source, line 140</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2399,7 +2399,7 @@ Partition *mPartition;
 
 **field** · `s-a47c32ac24cb59951579373c`
 
-<a href="../../../../../src/Ballpark.h#L141">Original source, line 141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L141">Original source, line 141</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2428,7 +2428,7 @@ Vector3d mLastReference;
 
 **field** · `s-b32c22cdce752ab46234125e`
 
-<a href="../../../../../src/Ballpark.h#L142">Original source, line 142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L142">Original source, line 142</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2457,7 +2457,7 @@ Vector3d mOldReference;
 
 **field** · `s-9a93543a380106f11d62de6a`
 
-<a href="../../../../../src/Ballpark.h#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L143">Original source, line 143</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2486,7 +2486,7 @@ Vector3d mLastDelta;
 
 **field** · `s-c7916126026df0bfe5e8720e`
 
-<a href="../../../../../src/Ballpark.h#L144">Original source, line 144</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L144">Original source, line 144</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2515,7 +2515,7 @@ Be::Time mLastReferenceTime;
 
 **field** · `s-c0d7ef0160c0a0197295e6a4`
 
-<a href="../../../../../src/Ballpark.h#L145">Original source, line 145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L145">Original source, line 145</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2544,7 +2544,7 @@ DictOfFreeBalls mFreeBalls;
 
 **field** · `s-8bdb4b8a6627bb9a69cfb5e0`
 
-<a href="../../../../../src/Ballpark.h#L146">Original source, line 146</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L146">Original source, line 146</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2573,7 +2573,7 @@ DictOfBalls mProximityBalls;
 
 **field** · `s-9ef59de850e8d251b920b93e`
 
-<a href="../../../../../src/Ballpark.h#L148">Original source, line 148</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L148">Original source, line 148</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2602,7 +2602,7 @@ std::vector<VectorOfVectors> mFormations;
 
 **field** · `s-17f62640901735e305f48035`
 
-<a href="../../../../../src/Ballpark.h#L150">Original source, line 150</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L150">Original source, line 150</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2631,7 +2631,7 @@ long mBubbleId;
 
 **method** · `s-ce7598944d502be0827e0ac8`
 
-<a href="../../../../../src/Ballpark.h#L152">Original source, line 152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L152">Original source, line 152</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -2781,7 +2781,7 @@ Ball* AddBall(
 
 **parameter** · `s-a80a11588cec18bcf30647cb`
 
-<a href="../../../../../src/Ballpark.h#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L153">Original source, line 153</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2809,7 +2809,7 @@ const ID& objectId
 
 **parameter** · `s-422e34c002cdd904bcc4dfa8`
 
-<a href="../../../../../src/Ballpark.h#L154">Original source, line 154</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L154">Original source, line 154</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2837,7 +2837,7 @@ double mass
 
 **parameter** · `s-ecc7fb5f44d23fc2f98db77a`
 
-<a href="../../../../../src/Ballpark.h#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L155">Original source, line 155</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2865,7 +2865,7 @@ float radius
 
 **parameter** · `s-59a39253f561d014a5973fa2`
 
-<a href="../../../../../src/Ballpark.h#L156">Original source, line 156</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L156">Original source, line 156</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2893,7 +2893,7 @@ float maxVel
 
 **parameter** · `s-62941a5f694720610ae65300`
 
-<a href="../../../../../src/Ballpark.h#L157">Original source, line 157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L157">Original source, line 157</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2921,7 +2921,7 @@ bool isFree
 
 **parameter** · `s-84a428e75db422e4ac370145`
 
-<a href="../../../../../src/Ballpark.h#L158">Original source, line 158</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L158">Original source, line 158</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2949,7 +2949,7 @@ bool isGlobal
 
 **parameter** · `s-627b2c0581ad3e50bfb6cf2f`
 
-<a href="../../../../../src/Ballpark.h#L159">Original source, line 159</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L159">Original source, line 159</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -2977,7 +2977,7 @@ bool isMassive
 
 **parameter** · `s-e422c50a3a4be04bba9e3ec1`
 
-<a href="../../../../../src/Ballpark.h#L160">Original source, line 160</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L160">Original source, line 160</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3005,7 +3005,7 @@ bool isInteractive
 
 **parameter** · `s-f9da2be594f165156ccd0680`
 
-<a href="../../../../../src/Ballpark.h#L161">Original source, line 161</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L161">Original source, line 161</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3033,7 +3033,7 @@ bool isSpaceJunk
 
 **parameter** · `s-10817e5053726a59f2f70e4e`
 
-<a href="../../../../../src/Ballpark.h#L162">Original source, line 162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L162">Original source, line 162</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3061,7 +3061,7 @@ double x
 
 **parameter** · `s-7cd0c09a539c6aaa169acc8c`
 
-<a href="../../../../../src/Ballpark.h#L163">Original source, line 163</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L163">Original source, line 163</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3089,7 +3089,7 @@ double y
 
 **parameter** · `s-b0210dfb29456b355e3b6572`
 
-<a href="../../../../../src/Ballpark.h#L164">Original source, line 164</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L164">Original source, line 164</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3117,7 +3117,7 @@ double z
 
 **parameter** · `s-f721c2f4700c67174911d373`
 
-<a href="../../../../../src/Ballpark.h#L165">Original source, line 165</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L165">Original source, line 165</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3145,7 +3145,7 @@ double vx
 
 **parameter** · `s-faf2b00dc4b427346ed9aec2`
 
-<a href="../../../../../src/Ballpark.h#L166">Original source, line 166</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L166">Original source, line 166</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3173,7 +3173,7 @@ double vy
 
 **parameter** · `s-94058840f651552d17ea1669`
 
-<a href="../../../../../src/Ballpark.h#L167">Original source, line 167</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L167">Original source, line 167</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3201,7 +3201,7 @@ double vz
 
 **parameter** · `s-b9568710cd629c54c4599846`
 
-<a href="../../../../../src/Ballpark.h#L168">Original source, line 168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L168">Original source, line 168</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3229,7 +3229,7 @@ float agility
 
 **parameter** · `s-f070630e26bf2ae93a51e2ef`
 
-<a href="../../../../../src/Ballpark.h#L169">Original source, line 169</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L169">Original source, line 169</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-ce7598944d502be0827e0ac8)
 
@@ -3257,7 +3257,7 @@ float speedFraction
 
 **method** · `s-0b7bf67e5488b6a670620487`
 
-<a href="../../../../../src/Ballpark.h#L171">Original source, line 171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L171">Original source, line 171</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3290,7 +3290,7 @@ void ClearBubbles();
 
 **macro\_use** · `s-00d2dee61fea765115337a1f`
 
-<a href="../../../../../src/Ballpark.h#L174">Original source, line 174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L174">Original source, line 174</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3320,7 +3320,7 @@ EXPOSE_TO_BLUE()
 
 **constructor** · `s-49b6fe2d615ad10be78ee5a1`
 
-<a href="../../../../../src/Ballpark.h#L176">Original source, line 176</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L176">Original source, line 176</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3356,7 +3356,7 @@ Ballpark(IRoot* lockobj = NULL);
 
 **parameter** · `s-95197abc67f368de6add5852`
 
-<a href="../../../../../src/Ballpark.h#L176">Original source, line 176</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L176">Original source, line 176</a>
 
 Enclosing declaration: [Ballpark::Ballpark](Ballpark.h.md#s-49b6fe2d615ad10be78ee5a1)
 
@@ -3385,7 +3385,7 @@ IRoot* lockobj = NULL
 
 **destructor** · `s-0b2ccf073b1f0b651cd18576`
 
-<a href="../../../../../src/Ballpark.h#L177">Original source, line 177</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L177">Original source, line 177</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3413,7 +3413,7 @@ Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
 **method** · `s-b80e3461a6cf61adbeb28b37`
 
-<a href="../../../../../src/Ballpark.h#L194">Original source, line 194</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L194">Original source, line 194</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3499,7 +3499,7 @@ Ball* AddBall(
 
 **parameter** · `s-6a1f4f26cb749228f4219d00`
 
-<a href="../../../../../src/Ballpark.h#L195">Original source, line 195</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L195">Original source, line 195</a>
 
 Enclosing declaration: [Ballpark::AddBall](Ballpark.h.md#s-b80e3461a6cf61adbeb28b37)
 
@@ -3527,7 +3527,7 @@ Ball* ball
 
 **method** · `s-ed8b5e5e151e7a40c77c803c`
 
-<a href="../../../../../src/Ballpark.h#L197">Original source, line 197</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L197">Original source, line 197</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -3677,7 +3677,7 @@ Ball* AddOldStyleOrientedBall(
 
 **parameter** · `s-a7296bacb456d3e1f5e6b7c9`
 
-<a href="../../../../../src/Ballpark.h#L198">Original source, line 198</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L198">Original source, line 198</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3705,7 +3705,7 @@ const ID& objectId
 
 **parameter** · `s-361d06028ff7bafae0380bf4`
 
-<a href="../../../../../src/Ballpark.h#L199">Original source, line 199</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L199">Original source, line 199</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3733,7 +3733,7 @@ double mass
 
 **parameter** · `s-f2b5b4820be8fb0049dc57d3`
 
-<a href="../../../../../src/Ballpark.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3761,7 +3761,7 @@ float radius
 
 **parameter** · `s-824b79ec207ba139979003e4`
 
-<a href="../../../../../src/Ballpark.h#L201">Original source, line 201</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L201">Original source, line 201</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3789,7 +3789,7 @@ float maxVel
 
 **parameter** · `s-f303c89ff7e76a40e3f47cbd`
 
-<a href="../../../../../src/Ballpark.h#L202">Original source, line 202</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L202">Original source, line 202</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3817,7 +3817,7 @@ bool isFree
 
 **parameter** · `s-3ef672f736845b663fbe0f4c`
 
-<a href="../../../../../src/Ballpark.h#L203">Original source, line 203</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L203">Original source, line 203</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3845,7 +3845,7 @@ bool isGlobal
 
 **parameter** · `s-1e256670a429e5c5af177e53`
 
-<a href="../../../../../src/Ballpark.h#L204">Original source, line 204</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L204">Original source, line 204</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3873,7 +3873,7 @@ bool isMassive
 
 **parameter** · `s-977914789b3717f3d4ec4731`
 
-<a href="../../../../../src/Ballpark.h#L205">Original source, line 205</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L205">Original source, line 205</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3901,7 +3901,7 @@ bool isInteractive
 
 **parameter** · `s-fcfad390a9f38919676f27ad`
 
-<a href="../../../../../src/Ballpark.h#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L206">Original source, line 206</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3929,7 +3929,7 @@ bool isSpaceJunk
 
 **parameter** · `s-4712b1ea2e29e74f41b034e7`
 
-<a href="../../../../../src/Ballpark.h#L207">Original source, line 207</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L207">Original source, line 207</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3957,7 +3957,7 @@ double x
 
 **parameter** · `s-2493961f8101381b72b428be`
 
-<a href="../../../../../src/Ballpark.h#L208">Original source, line 208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L208">Original source, line 208</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -3985,7 +3985,7 @@ double y
 
 **parameter** · `s-fa1f2fcb24b3569c584a678e`
 
-<a href="../../../../../src/Ballpark.h#L209">Original source, line 209</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L209">Original source, line 209</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4013,7 +4013,7 @@ double z
 
 **parameter** · `s-4856cc71519901bbbe10523e`
 
-<a href="../../../../../src/Ballpark.h#L210">Original source, line 210</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L210">Original source, line 210</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4041,7 +4041,7 @@ double vx
 
 **parameter** · `s-f1fcc3af276d83e8c8b9aa57`
 
-<a href="../../../../../src/Ballpark.h#L211">Original source, line 211</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L211">Original source, line 211</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4069,7 +4069,7 @@ double vy
 
 **parameter** · `s-f97ae0531432872dce8fb3d6`
 
-<a href="../../../../../src/Ballpark.h#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L212">Original source, line 212</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4097,7 +4097,7 @@ double vz
 
 **parameter** · `s-dbe35202438e8303bb02d817`
 
-<a href="../../../../../src/Ballpark.h#L213">Original source, line 213</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L213">Original source, line 213</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4125,7 +4125,7 @@ float agility
 
 **parameter** · `s-e3996f732954e7638bce7bda`
 
-<a href="../../../../../src/Ballpark.h#L214">Original source, line 214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L214">Original source, line 214</a>
 
 Enclosing declaration: [Ballpark::AddOldStyleOrientedBall](Ballpark.h.md#s-ed8b5e5e151e7a40c77c803c)
 
@@ -4153,7 +4153,7 @@ float speedFraction
 
 **method** · `s-4ea44302193bcd92101e4675`
 
-<a href="../../../../../src/Ballpark.h#L216">Original source, line 216</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L216">Original source, line 216</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -4366,7 +4366,7 @@ Ball* AddDynamicallyOrientedBall(
 
 **parameter** · `s-210b93991d54e00af70a8f66`
 
-<a href="../../../../../src/Ballpark.h#L217">Original source, line 217</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L217">Original source, line 217</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4394,7 +4394,7 @@ const ID& objectId
 
 **parameter** · `s-98f7cccba7b272447bc4615a`
 
-<a href="../../../../../src/Ballpark.h#L218">Original source, line 218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L218">Original source, line 218</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4422,7 +4422,7 @@ double mass
 
 **parameter** · `s-e8c235efeb051f539250d99d`
 
-<a href="../../../../../src/Ballpark.h#L219">Original source, line 219</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L219">Original source, line 219</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4450,7 +4450,7 @@ float radius
 
 **parameter** · `s-e74877829ff814b8f3974c8b`
 
-<a href="../../../../../src/Ballpark.h#L220">Original source, line 220</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L220">Original source, line 220</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4478,7 +4478,7 @@ float maxVel
 
 **parameter** · `s-ee3b57c67fb15b4ead9f42a8`
 
-<a href="../../../../../src/Ballpark.h#L221">Original source, line 221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L221">Original source, line 221</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4506,7 +4506,7 @@ float maxAngVel
 
 **parameter** · `s-8f8f4da2296f82ec65f6f585`
 
-<a href="../../../../../src/Ballpark.h#L222">Original source, line 222</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L222">Original source, line 222</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4534,7 +4534,7 @@ bool isFree
 
 **parameter** · `s-ed856065b68cacedcb5e9836`
 
-<a href="../../../../../src/Ballpark.h#L223">Original source, line 223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L223">Original source, line 223</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4562,7 +4562,7 @@ bool isGlobal
 
 **parameter** · `s-7308d1742cb1d9cdf7b4578b`
 
-<a href="../../../../../src/Ballpark.h#L224">Original source, line 224</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L224">Original source, line 224</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4590,7 +4590,7 @@ bool isMassive
 
 **parameter** · `s-351dd57455192c43c5dd1141`
 
-<a href="../../../../../src/Ballpark.h#L225">Original source, line 225</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L225">Original source, line 225</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4618,7 +4618,7 @@ bool isInteractive
 
 **parameter** · `s-bfea7e79ea9c24999bf9be2e`
 
-<a href="../../../../../src/Ballpark.h#L226">Original source, line 226</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L226">Original source, line 226</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4646,7 +4646,7 @@ bool isSpaceJunk
 
 **parameter** · `s-be06f839e33cc808f93529d8`
 
-<a href="../../../../../src/Ballpark.h#L227">Original source, line 227</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L227">Original source, line 227</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4674,7 +4674,7 @@ double x
 
 **parameter** · `s-91387a9f8b687ad8ada027b6`
 
-<a href="../../../../../src/Ballpark.h#L228">Original source, line 228</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L228">Original source, line 228</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4702,7 +4702,7 @@ double y
 
 **parameter** · `s-e43c23262bb3cc1c94e76c18`
 
-<a href="../../../../../src/Ballpark.h#L229">Original source, line 229</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L229">Original source, line 229</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4730,7 +4730,7 @@ double z
 
 **parameter** · `s-b583f8c30a1fe288231b1678`
 
-<a href="../../../../../src/Ballpark.h#L230">Original source, line 230</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L230">Original source, line 230</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4758,7 +4758,7 @@ double vx
 
 **parameter** · `s-8ffbde6af0ea03b770e7d2c5`
 
-<a href="../../../../../src/Ballpark.h#L231">Original source, line 231</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L231">Original source, line 231</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4786,7 +4786,7 @@ double vy
 
 **parameter** · `s-607e59876401f3111d4a1504`
 
-<a href="../../../../../src/Ballpark.h#L232">Original source, line 232</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L232">Original source, line 232</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4814,7 +4814,7 @@ double vz
 
 **parameter** · `s-641fcf577362953cf00a1fcb`
 
-<a href="../../../../../src/Ballpark.h#L233">Original source, line 233</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L233">Original source, line 233</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4842,7 +4842,7 @@ float rx
 
 **parameter** · `s-d9737d97f7875dc2af5d71fb`
 
-<a href="../../../../../src/Ballpark.h#L234">Original source, line 234</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L234">Original source, line 234</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4870,7 +4870,7 @@ float ry
 
 **parameter** · `s-225c9c3dc238ff61214f80dc`
 
-<a href="../../../../../src/Ballpark.h#L235">Original source, line 235</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L235">Original source, line 235</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4898,7 +4898,7 @@ float rz
 
 **parameter** · `s-ff4144ae707cfdbec6bae3ef`
 
-<a href="../../../../../src/Ballpark.h#L236">Original source, line 236</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L236">Original source, line 236</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4926,7 +4926,7 @@ float rw
 
 **parameter** · `s-64937bc307fa5d094f45e72d`
 
-<a href="../../../../../src/Ballpark.h#L237">Original source, line 237</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L237">Original source, line 237</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4954,7 +4954,7 @@ float wx
 
 **parameter** · `s-ffc4a9192e65b7c74d985273`
 
-<a href="../../../../../src/Ballpark.h#L238">Original source, line 238</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L238">Original source, line 238</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -4982,7 +4982,7 @@ float wy
 
 **parameter** · `s-9ba018472e59f55fc9915370`
 
-<a href="../../../../../src/Ballpark.h#L239">Original source, line 239</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L239">Original source, line 239</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -5010,7 +5010,7 @@ float wz
 
 **parameter** · `s-e8fbb2a70083d7c685ceb162`
 
-<a href="../../../../../src/Ballpark.h#L240">Original source, line 240</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L240">Original source, line 240</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -5038,7 +5038,7 @@ float agility
 
 **parameter** · `s-270bcb504eca7900064b6f02`
 
-<a href="../../../../../src/Ballpark.h#L241">Original source, line 241</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L241">Original source, line 241</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -5066,7 +5066,7 @@ float rotAgility
 
 **parameter** · `s-23a0f5a53d726b825d034f3b`
 
-<a href="../../../../../src/Ballpark.h#L242">Original source, line 242</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L242">Original source, line 242</a>
 
 Enclosing declaration: [Ballpark::AddDynamicallyOrientedBall](Ballpark.h.md#s-4ea44302193bcd92101e4675)
 
@@ -5094,7 +5094,7 @@ float speedFraction
 
 **method** · `s-d634f5df3a7243fd30c18869`
 
-<a href="../../../../../src/Ballpark.h#L244">Original source, line 244</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L244">Original source, line 244</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -5168,7 +5168,7 @@ Ball * AddMiniball(
 
 **parameter** · `s-92505ddedbef3b590aa8eb1a`
 
-<a href="../../../../../src/Ballpark.h#L245">Original source, line 245</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L245">Original source, line 245</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5196,7 +5196,7 @@ const ID& parentObjectId
 
 **parameter** · `s-d09dc935b7d5527b68706a3a`
 
-<a href="../../../../../src/Ballpark.h#L246">Original source, line 246</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L246">Original source, line 246</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5224,7 +5224,7 @@ double mass
 
 **parameter** · `s-d36785dbc90d1b17cf42125a`
 
-<a href="../../../../../src/Ballpark.h#L247">Original source, line 247</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L247">Original source, line 247</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5252,7 +5252,7 @@ float radius
 
 **parameter** · `s-c015439f5e91180fe8cb86c5`
 
-<a href="../../../../../src/Ballpark.h#L248">Original source, line 248</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L248">Original source, line 248</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5280,7 +5280,7 @@ double x
 
 **parameter** · `s-9520f9a56e1bfe5eaf5312d9`
 
-<a href="../../../../../src/Ballpark.h#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L249">Original source, line 249</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5308,7 +5308,7 @@ double y
 
 **parameter** · `s-863c64babe5ef2f2d8b548df`
 
-<a href="../../../../../src/Ballpark.h#L250">Original source, line 250</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L250">Original source, line 250</a>
 
 Enclosing declaration: [Ballpark::AddMiniball](Ballpark.h.md#s-d634f5df3a7243fd30c18869)
 
@@ -5336,7 +5336,7 @@ double z
 
 **method** · `s-642d882c3328ec6556dd361a`
 
-<a href="../../../../../src/Ballpark.h#L253">Original source, line 253</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L253">Original source, line 253</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -5431,7 +5431,7 @@ Capsule * AddCapsule(
 
 **parameter** · `s-49ff0997082385c91944dd7c`
 
-<a href="../../../../../src/Ballpark.h#L254">Original source, line 254</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L254">Original source, line 254</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5459,7 +5459,7 @@ const ID& objectId
 
 **parameter** · `s-7f10c0c66ea4427eaedf306d`
 
-<a href="../../../../../src/Ballpark.h#L255">Original source, line 255</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L255">Original source, line 255</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5487,7 +5487,7 @@ const ID& parentObjectId
 
 **parameter** · `s-0aee1a3cd8e244b2b86226e5`
 
-<a href="../../../../../src/Ballpark.h#L256">Original source, line 256</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L256">Original source, line 256</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5515,7 +5515,7 @@ double ax
 
 **parameter** · `s-5b7b6ddcdd88ef7839dfa6a0`
 
-<a href="../../../../../src/Ballpark.h#L257">Original source, line 257</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L257">Original source, line 257</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5543,7 +5543,7 @@ double ay
 
 **parameter** · `s-16ec11ede5d2c403cf14830b`
 
-<a href="../../../../../src/Ballpark.h#L258">Original source, line 258</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L258">Original source, line 258</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5571,7 +5571,7 @@ double az
 
 **parameter** · `s-fe92b78d8a17a71a0c9d8fe9`
 
-<a href="../../../../../src/Ballpark.h#L259">Original source, line 259</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L259">Original source, line 259</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5599,7 +5599,7 @@ double bx
 
 **parameter** · `s-ecfde4434a3ee95390f6b031`
 
-<a href="../../../../../src/Ballpark.h#L260">Original source, line 260</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L260">Original source, line 260</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5627,7 +5627,7 @@ double by
 
 **parameter** · `s-2d7d303fc0579e6faabe658a`
 
-<a href="../../../../../src/Ballpark.h#L261">Original source, line 261</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L261">Original source, line 261</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5655,7 +5655,7 @@ double bz
 
 **parameter** · `s-05c2aad901e2967d871db79a`
 
-<a href="../../../../../src/Ballpark.h#L262">Original source, line 262</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L262">Original source, line 262</a>
 
 Enclosing declaration: [Ballpark::AddCapsule](Ballpark.h.md#s-642d882c3328ec6556dd361a)
 
@@ -5683,7 +5683,7 @@ float radius
 
 **method** · `s-19a501840972c876a10fe57b`
 
-<a href="../../../../../src/Ballpark.h#L265">Original source, line 265</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L265">Original source, line 265</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -5813,7 +5813,7 @@ OrientedBox * AddOrientedBox(
 
 **parameter** · `s-09cd218d0120c354480fe88a`
 
-<a href="../../../../../src/Ballpark.h#L266">Original source, line 266</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L266">Original source, line 266</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5841,7 +5841,7 @@ const ID& objectId
 
 **parameter** · `s-f5b60de7dbacb6b76537b871`
 
-<a href="../../../../../src/Ballpark.h#L267">Original source, line 267</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L267">Original source, line 267</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5869,7 +5869,7 @@ const ID& parentObjectId
 
 **parameter** · `s-b90f4e24db6f83c13dbb97d6`
 
-<a href="../../../../../src/Ballpark.h#L268">Original source, line 268</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L268">Original source, line 268</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5897,7 +5897,7 @@ double corner_0
 
 **parameter** · `s-52d652761b21227b92d0a16c`
 
-<a href="../../../../../src/Ballpark.h#L269">Original source, line 269</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L269">Original source, line 269</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5925,7 +5925,7 @@ double corner_1
 
 **parameter** · `s-9c61ad399cd43a792be68ae4`
 
-<a href="../../../../../src/Ballpark.h#L270">Original source, line 270</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L270">Original source, line 270</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5953,7 +5953,7 @@ double corner_2
 
 **parameter** · `s-507e9a5cde13b9e742d0b177`
 
-<a href="../../../../../src/Ballpark.h#L271">Original source, line 271</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L271">Original source, line 271</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -5981,7 +5981,7 @@ double x0
 
 **parameter** · `s-ae148f84365811305b16effc`
 
-<a href="../../../../../src/Ballpark.h#L272">Original source, line 272</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L272">Original source, line 272</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6009,7 +6009,7 @@ double x1
 
 **parameter** · `s-4d9866444d42b41539258591`
 
-<a href="../../../../../src/Ballpark.h#L273">Original source, line 273</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L273">Original source, line 273</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6037,7 +6037,7 @@ double x2
 
 **parameter** · `s-5d31ed70671fcd68f841eb13`
 
-<a href="../../../../../src/Ballpark.h#L274">Original source, line 274</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L274">Original source, line 274</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6065,7 +6065,7 @@ double y0
 
 **parameter** · `s-12303e2bc45d83548e938de0`
 
-<a href="../../../../../src/Ballpark.h#L275">Original source, line 275</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L275">Original source, line 275</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6093,7 +6093,7 @@ double y1
 
 **parameter** · `s-77aa0311c8d45815a4acfecc`
 
-<a href="../../../../../src/Ballpark.h#L276">Original source, line 276</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L276">Original source, line 276</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6121,7 +6121,7 @@ double y2
 
 **parameter** · `s-2a38ab1cabdb62f875fb2c40`
 
-<a href="../../../../../src/Ballpark.h#L277">Original source, line 277</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L277">Original source, line 277</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6149,7 +6149,7 @@ double z0
 
 **parameter** · `s-e98c7623a3746472d259431f`
 
-<a href="../../../../../src/Ballpark.h#L278">Original source, line 278</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L278">Original source, line 278</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6177,7 +6177,7 @@ double z1
 
 **parameter** · `s-cfe043d27ec4ffc6ee717d16`
 
-<a href="../../../../../src/Ballpark.h#L279">Original source, line 279</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L279">Original source, line 279</a>
 
 Enclosing declaration: [Ballpark::AddOrientedBox](Ballpark.h.md#s-19a501840972c876a10fe57b)
 
@@ -6205,7 +6205,7 @@ double z2
 
 **method** · `s-7a4d4fd7999783174af07e08`
 
-<a href="../../../../../src/Ballpark.h#L295">Original source, line 295</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L295">Original source, line 295</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -6306,7 +6306,7 @@ void FollowBall(
 
 **parameter** · `s-beab25e2981db27ffe39e372`
 
-<a href="../../../../../src/Ballpark.h#L296">Original source, line 296</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L296">Original source, line 296</a>
 
 Enclosing declaration: [Ballpark::FollowBall](Ballpark.h.md#s-7a4d4fd7999783174af07e08)
 
@@ -6334,7 +6334,7 @@ const ID& srcId
 
 **parameter** · `s-e4306ac78425217c074c6b68`
 
-<a href="../../../../../src/Ballpark.h#L297">Original source, line 297</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L297">Original source, line 297</a>
 
 Enclosing declaration: [Ballpark::FollowBall](Ballpark.h.md#s-7a4d4fd7999783174af07e08)
 
@@ -6362,7 +6362,7 @@ const ID& dstId
 
 **parameter** · `s-e2bd2b86f1935bdbd9d5a77c`
 
-<a href="../../../../../src/Ballpark.h#L298">Original source, line 298</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L298">Original source, line 298</a>
 
 Enclosing declaration: [Ballpark::FollowBall](Ballpark.h.md#s-7a4d4fd7999783174af07e08)
 
@@ -6390,7 +6390,7 @@ float range
 
 **method** · `s-7566c23d4d73d722730a49d0`
 
-<a href="../../../../../src/Ballpark.h#L309">Original source, line 309</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L309">Original source, line 309</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -6475,7 +6475,7 @@ void MissileFollow(
 
 **parameter** · `s-3c801bee38a852afd3189173`
 
-<a href="../../../../../src/Ballpark.h#L310">Original source, line 310</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L310">Original source, line 310</a>
 
 Enclosing declaration: [Ballpark::MissileFollow](Ballpark.h.md#s-7566c23d4d73d722730a49d0)
 
@@ -6503,7 +6503,7 @@ const ID& srcId
 
 **parameter** · `s-008f41b7bee377c72c434a81`
 
-<a href="../../../../../src/Ballpark.h#L311">Original source, line 311</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L311">Original source, line 311</a>
 
 Enclosing declaration: [Ballpark::MissileFollow](Ballpark.h.md#s-7566c23d4d73d722730a49d0)
 
@@ -6531,7 +6531,7 @@ const ID& dstId
 
 **parameter** · `s-cbe60390398bfe3c839d0052`
 
-<a href="../../../../../src/Ballpark.h#L312">Original source, line 312</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L312">Original source, line 312</a>
 
 Enclosing declaration: [Ballpark::MissileFollow](Ballpark.h.md#s-7566c23d4d73d722730a49d0)
 
@@ -6559,7 +6559,7 @@ const ID& ownerId
 
 **method** · `s-6c0c900d0366e0e0fb60bc86`
 
-<a href="../../../../../src/Ballpark.h#L315">Original source, line 315</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L315">Original source, line 315</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -6612,7 +6612,7 @@ void FormationFollow(
 
 **parameter** · `s-a0e118ce945d5a5563e8a681`
 
-<a href="../../../../../src/Ballpark.h#L316">Original source, line 316</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L316">Original source, line 316</a>
 
 Enclosing declaration: [Ballpark::FormationFollow](Ballpark.h.md#s-6c0c900d0366e0e0fb60bc86)
 
@@ -6640,7 +6640,7 @@ const ID& srcId
 
 **parameter** · `s-c7ac2130d689f8846d569d9e`
 
-<a href="../../../../../src/Ballpark.h#L317">Original source, line 317</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L317">Original source, line 317</a>
 
 Enclosing declaration: [Ballpark::FormationFollow](Ballpark.h.md#s-6c0c900d0366e0e0fb60bc86)
 
@@ -6668,7 +6668,7 @@ const ID& dstId
 
 **parameter** · `s-2f4542388185357562334665`
 
-<a href="../../../../../src/Ballpark.h#L318">Original source, line 318</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L318">Original source, line 318</a>
 
 Enclosing declaration: [Ballpark::FormationFollow](Ballpark.h.md#s-6c0c900d0366e0e0fb60bc86)
 
@@ -6696,7 +6696,7 @@ char slot
 
 **method** · `s-aa74dff9d09ed7adb7a689a5`
 
-<a href="../../../../../src/Ballpark.h#L330">Original source, line 330</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L330">Original source, line 330</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -6806,7 +6806,7 @@ void WarpTo(
 
 **parameter** · `s-8f7bf7628e57d4f0fc6c04d9`
 
-<a href="../../../../../src/Ballpark.h#L331">Original source, line 331</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L331">Original source, line 331</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6834,7 +6834,7 @@ const ID& srcId
 
 **parameter** · `s-efbd2402e37b122facbd9f01`
 
-<a href="../../../../../src/Ballpark.h#L332">Original source, line 332</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L332">Original source, line 332</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6862,7 +6862,7 @@ double x
 
 **parameter** · `s-9d010f28827a9c1cc71a0368`
 
-<a href="../../../../../src/Ballpark.h#L333">Original source, line 333</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L333">Original source, line 333</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6890,7 +6890,7 @@ double y
 
 **parameter** · `s-68c397130dac39a38c5a6171`
 
-<a href="../../../../../src/Ballpark.h#L334">Original source, line 334</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L334">Original source, line 334</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6918,7 +6918,7 @@ double z
 
 **parameter** · `s-48c4b26438c554c91efbc39a`
 
-<a href="../../../../../src/Ballpark.h#L335">Original source, line 335</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L335">Original source, line 335</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6946,7 +6946,7 @@ double minRange
 
 **parameter** · `s-64dc14181edc5b4e627d7a94`
 
-<a href="../../../../../src/Ballpark.h#L336">Original source, line 336</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L336">Original source, line 336</a>
 
 Enclosing declaration: [Ballpark::WarpTo](Ballpark.h.md#s-aa74dff9d09ed7adb7a689a5)
 
@@ -6974,7 +6974,7 @@ int warpFactor
 
 **method** · `s-094bc97309059c95c885d050`
 
-<a href="../../../../../src/Ballpark.h#L339">Original source, line 339</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L339">Original source, line 339</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7011,7 +7011,7 @@ void RealWarp(Ball *ball);
 
 **parameter** · `s-ae06483a182e5d26aa963925`
 
-<a href="../../../../../src/Ballpark.h#L339">Original source, line 339</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L339">Original source, line 339</a>
 
 Enclosing declaration: [Ballpark::RealWarp](Ballpark.h.md#s-094bc97309059c95c885d050)
 
@@ -7039,7 +7039,7 @@ Ball *ball
 
 **method** · `s-25145f37b1661be38c39d715`
 
-<a href="../../../../../src/Ballpark.h#L352">Original source, line 352</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L352">Original source, line 352</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7147,7 +7147,7 @@ void GotoPoint(
 
 **parameter** · `s-1be433c25f77ec6b2e0362d0`
 
-<a href="../../../../../src/Ballpark.h#L353">Original source, line 353</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L353">Original source, line 353</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-25145f37b1661be38c39d715)
 
@@ -7175,7 +7175,7 @@ const ID& srcId
 
 **parameter** · `s-b13b6e9df0d6ec321b50c9fc`
 
-<a href="../../../../../src/Ballpark.h#L354">Original source, line 354</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L354">Original source, line 354</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-25145f37b1661be38c39d715)
 
@@ -7203,7 +7203,7 @@ double x
 
 **parameter** · `s-d180a468845baeecd3ef3af9`
 
-<a href="../../../../../src/Ballpark.h#L355">Original source, line 355</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L355">Original source, line 355</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-25145f37b1661be38c39d715)
 
@@ -7231,7 +7231,7 @@ double y
 
 **parameter** · `s-aeec530f46914f73567076c0`
 
-<a href="../../../../../src/Ballpark.h#L356">Original source, line 356</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L356">Original source, line 356</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-25145f37b1661be38c39d715)
 
@@ -7259,7 +7259,7 @@ double z
 
 **method** · `s-738490179a7cb4250bfed35f`
 
-<a href="../../../../../src/Ballpark.h#L359">Original source, line 359</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L359">Original source, line 359</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7305,7 +7305,7 @@ void GotoPoint(
 
 **parameter** · `s-49f4b7fc67008f5c49d191b5`
 
-<a href="../../../../../src/Ballpark.h#L360">Original source, line 360</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L360">Original source, line 360</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-738490179a7cb4250bfed35f)
 
@@ -7333,7 +7333,7 @@ Ball *ball
 
 **parameter** · `s-b9006f89792602639e70f890`
 
-<a href="../../../../../src/Ballpark.h#L361">Original source, line 361</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L361">Original source, line 361</a>
 
 Enclosing declaration: [Ballpark::GotoPoint](Ballpark.h.md#s-738490179a7cb4250bfed35f)
 
@@ -7361,7 +7361,7 @@ const Vector3d& p
 
 **method** · `s-64e2ad4ebd34e07a310fe883`
 
-<a href="../../../../../src/Ballpark.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7465,7 +7465,7 @@ void GotoDirection(
 
 **parameter** · `s-f165520a4f48f2c1ff403035`
 
-<a href="../../../../../src/Ballpark.h#L376">Original source, line 376</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L376">Original source, line 376</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-64e2ad4ebd34e07a310fe883)
 
@@ -7493,7 +7493,7 @@ const ID& srcId
 
 **parameter** · `s-f6fc4e668de944e4f8806971`
 
-<a href="../../../../../src/Ballpark.h#L377">Original source, line 377</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L377">Original source, line 377</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-64e2ad4ebd34e07a310fe883)
 
@@ -7521,7 +7521,7 @@ double x
 
 **parameter** · `s-fd68c3f8622237a436b0e679`
 
-<a href="../../../../../src/Ballpark.h#L378">Original source, line 378</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L378">Original source, line 378</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-64e2ad4ebd34e07a310fe883)
 
@@ -7549,7 +7549,7 @@ double y
 
 **parameter** · `s-aca32b6cf1072bc558adc2a0`
 
-<a href="../../../../../src/Ballpark.h#L379">Original source, line 379</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L379">Original source, line 379</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-64e2ad4ebd34e07a310fe883)
 
@@ -7577,7 +7577,7 @@ double z
 
 **method** · `s-b880bbb3cac14aceb497d07e`
 
-<a href="../../../../../src/Ballpark.h#L382">Original source, line 382</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L382">Original source, line 382</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7623,7 +7623,7 @@ void GotoDirection(
 
 **parameter** · `s-f8fe016d47b23ddf692ebd3b`
 
-<a href="../../../../../src/Ballpark.h#L383">Original source, line 383</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L383">Original source, line 383</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-b880bbb3cac14aceb497d07e)
 
@@ -7651,7 +7651,7 @@ Ball *ball
 
 **parameter** · `s-ca487851c7289e0237443a29`
 
-<a href="../../../../../src/Ballpark.h#L384">Original source, line 384</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L384">Original source, line 384</a>
 
 Enclosing declaration: [Ballpark::GotoDirection](Ballpark.h.md#s-b880bbb3cac14aceb497d07e)
 
@@ -7679,7 +7679,7 @@ Vector3d dir
 
 **method** · `s-c2fa9081b4ed90262c9542de`
 
-<a href="../../../../../src/Ballpark.h#L400">Original source, line 400</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L400">Original source, line 400</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7784,7 +7784,7 @@ void Orbit(
 
 **parameter** · `s-bb488a4f3ba43d372bfe2c58`
 
-<a href="../../../../../src/Ballpark.h#L401">Original source, line 401</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L401">Original source, line 401</a>
 
 Enclosing declaration: [Ballpark::Orbit](Ballpark.h.md#s-c2fa9081b4ed90262c9542de)
 
@@ -7812,7 +7812,7 @@ const ID& srcId
 
 **parameter** · `s-b8e4177e88fe158f6c442580`
 
-<a href="../../../../../src/Ballpark.h#L402">Original source, line 402</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L402">Original source, line 402</a>
 
 Enclosing declaration: [Ballpark::Orbit](Ballpark.h.md#s-c2fa9081b4ed90262c9542de)
 
@@ -7840,7 +7840,7 @@ const ID& dstId
 
 **parameter** · `s-23198bb82fba73a9ff321cdc`
 
-<a href="../../../../../src/Ballpark.h#L403">Original source, line 403</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L403">Original source, line 403</a>
 
 Enclosing declaration: [Ballpark::Orbit](Ballpark.h.md#s-c2fa9081b4ed90262c9542de)
 
@@ -7868,7 +7868,7 @@ float range
 
 **method** · `s-ffd80881c55c37984658796c`
 
-<a href="../../../../../src/Ballpark.h#L414">Original source, line 414</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L414">Original source, line 414</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -7939,7 +7939,7 @@ void Stop(
 
 **parameter** · `s-34822f793d59366dc46f853a`
 
-<a href="../../../../../src/Ballpark.h#L415">Original source, line 415</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L415">Original source, line 415</a>
 
 Enclosing declaration: [Ballpark::Stop](Ballpark.h.md#s-ffd80881c55c37984658796c)
 
@@ -7967,7 +7967,7 @@ const ID& srcId
 
 **method** · `s-f0b842de32662bc13f9502b9`
 
-<a href="../../../../../src/Ballpark.h#L418">Original source, line 418</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L418">Original source, line 418</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8006,7 +8006,7 @@ void Stop(
 
 **parameter** · `s-6a327ee681ca4a5af8bd9aba`
 
-<a href="../../../../../src/Ballpark.h#L419">Original source, line 419</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L419">Original source, line 419</a>
 
 Enclosing declaration: [Ballpark::Stop](Ballpark.h.md#s-f0b842de32662bc13f9502b9)
 
@@ -8034,7 +8034,7 @@ Ball *ball
 
 **method** · `s-60587b259711eb682ed21097`
 
-<a href="../../../../../src/Ballpark.h#L432">Original source, line 432</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L432">Original source, line 432</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8116,7 +8116,7 @@ void RemoveBall(
 
 **parameter** · `s-d28551e48117b440189ea076`
 
-<a href="../../../../../src/Ballpark.h#L433">Original source, line 433</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L433">Original source, line 433</a>
 
 Enclosing declaration: [Ballpark::RemoveBall](Ballpark.h.md#s-60587b259711eb682ed21097)
 
@@ -8144,7 +8144,7 @@ const ID& srcId
 
 **parameter** · `s-8725dc72eba0288ff685f063`
 
-<a href="../../../../../src/Ballpark.h#L434">Original source, line 434</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L434">Original source, line 434</a>
 
 Enclosing declaration: [Ballpark::RemoveBall](Ballpark.h.md#s-60587b259711eb682ed21097)
 
@@ -8173,7 +8173,7 @@ int delay =0
 
 **method** · `s-9aeb2560387f9a0d750c2210`
 
-<a href="../../../../../src/Ballpark.h#L445">Original source, line 445</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L445">Original source, line 445</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8247,7 +8247,7 @@ void RemoveCapsule(
 
 **parameter** · `s-d320c9ba5265a9fa80a8760c`
 
-<a href="../../../../../src/Ballpark.h#L446">Original source, line 446</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L446">Original source, line 446</a>
 
 Enclosing declaration: [Ballpark::RemoveCapsule](Ballpark.h.md#s-9aeb2560387f9a0d750c2210)
 
@@ -8275,7 +8275,7 @@ const ID& srcId
 
 **parameter** · `s-39528289f3fbd7f42e506f40`
 
-<a href="../../../../../src/Ballpark.h#L447">Original source, line 447</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L447">Original source, line 447</a>
 
 Enclosing declaration: [Ballpark::RemoveCapsule](Ballpark.h.md#s-9aeb2560387f9a0d750c2210)
 
@@ -8304,7 +8304,7 @@ int delay =0
 
 **method** · `s-9ad9a1ca4932e78999ed8c4c`
 
-<a href="../../../../../src/Ballpark.h#L458">Original source, line 458</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L458">Original source, line 458</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8378,7 +8378,7 @@ void RemoveOrientedBox(
 
 **parameter** · `s-20a51fd0be881d71a158b6f1`
 
-<a href="../../../../../src/Ballpark.h#L459">Original source, line 459</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L459">Original source, line 459</a>
 
 Enclosing declaration: [Ballpark::RemoveOrientedBox](Ballpark.h.md#s-9ad9a1ca4932e78999ed8c4c)
 
@@ -8406,7 +8406,7 @@ const ID& srcId
 
 **parameter** · `s-e11ddfaa958cd2d320e5c344`
 
-<a href="../../../../../src/Ballpark.h#L460">Original source, line 460</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L460">Original source, line 460</a>
 
 Enclosing declaration: [Ballpark::RemoveOrientedBox](Ballpark.h.md#s-9ad9a1ca4932e78999ed8c4c)
 
@@ -8435,7 +8435,7 @@ int delay =0
 
 **method** · `s-fc2ae624bfd3286cf8d67c32`
 
-<a href="../../../../../src/Ballpark.h#L471">Original source, line 471</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L471">Original source, line 471</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8509,7 +8509,7 @@ void SetBallMass(
 
 **parameter** · `s-f09ac0024c2c7e779c681830`
 
-<a href="../../../../../src/Ballpark.h#L472">Original source, line 472</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L472">Original source, line 472</a>
 
 Enclosing declaration: [Ballpark::SetBallMass](Ballpark.h.md#s-fc2ae624bfd3286cf8d67c32)
 
@@ -8537,7 +8537,7 @@ const ID& srcId
 
 **parameter** · `s-a32dcb8731a4e5b69fcb4bfc`
 
-<a href="../../../../../src/Ballpark.h#L473">Original source, line 473</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L473">Original source, line 473</a>
 
 Enclosing declaration: [Ballpark::SetBallMass](Ballpark.h.md#s-fc2ae624bfd3286cf8d67c32)
 
@@ -8565,7 +8565,7 @@ double mass
 
 **method** · `s-b49249f0a27310de36e1b203`
 
-<a href="../../../../../src/Ballpark.h#L483">Original source, line 483</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L483">Original source, line 483</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8639,7 +8639,7 @@ void SetBallRadius(
 
 **parameter** · `s-a02fa83a872e49f659a9043c`
 
-<a href="../../../../../src/Ballpark.h#L484">Original source, line 484</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L484">Original source, line 484</a>
 
 Enclosing declaration: [Ballpark::SetBallRadius](Ballpark.h.md#s-b49249f0a27310de36e1b203)
 
@@ -8667,7 +8667,7 @@ const ID& srcId
 
 **parameter** · `s-04424f16f42b06ac257509a3`
 
-<a href="../../../../../src/Ballpark.h#L485">Original source, line 485</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L485">Original source, line 485</a>
 
 Enclosing declaration: [Ballpark::SetBallRadius](Ballpark.h.md#s-b49249f0a27310de36e1b203)
 
@@ -8695,7 +8695,7 @@ float radius
 
 **method** · `s-9f962fd45a1bf5a271d0799e`
 
-<a href="../../../../../src/Ballpark.h#L488">Original source, line 488</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L488">Original source, line 488</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8741,7 +8741,7 @@ void SetBallRadius(
 
 **parameter** · `s-3c8a9f1614a69d46b798b9b0`
 
-<a href="../../../../../src/Ballpark.h#L489">Original source, line 489</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L489">Original source, line 489</a>
 
 Enclosing declaration: [Ballpark::SetBallRadius](Ballpark.h.md#s-9f962fd45a1bf5a271d0799e)
 
@@ -8769,7 +8769,7 @@ Ball *ball
 
 **parameter** · `s-89e4b688e807a996fcee1a56`
 
-<a href="../../../../../src/Ballpark.h#L490">Original source, line 490</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L490">Original source, line 490</a>
 
 Enclosing declaration: [Ballpark::SetBallRadius](Ballpark.h.md#s-9f962fd45a1bf5a271d0799e)
 
@@ -8797,7 +8797,7 @@ float radius
 
 **method** · `s-b8062b2fb7dac5f37efac02c`
 
-<a href="../../../../../src/Ballpark.h#L500">Original source, line 500</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L500">Original source, line 500</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -8871,7 +8871,7 @@ void SetMaxSpeed(
 
 **parameter** · `s-07c056dfec96d9005754c98c`
 
-<a href="../../../../../src/Ballpark.h#L501">Original source, line 501</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L501">Original source, line 501</a>
 
 Enclosing declaration: [Ballpark::SetMaxSpeed](Ballpark.h.md#s-b8062b2fb7dac5f37efac02c)
 
@@ -8899,7 +8899,7 @@ const ID& srcId
 
 **parameter** · `s-2babe1331980b79668d3b2ea`
 
-<a href="../../../../../src/Ballpark.h#L502">Original source, line 502</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L502">Original source, line 502</a>
 
 Enclosing declaration: [Ballpark::SetMaxSpeed](Ballpark.h.md#s-b8062b2fb7dac5f37efac02c)
 
@@ -8927,7 +8927,7 @@ float maxVel
 
 **method** · `s-a6c8d3acab566d41687a88f9`
 
-<a href="../../../../../src/Ballpark.h#L512">Original source, line 512</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L512">Original source, line 512</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9000,7 +9000,7 @@ void SetMaxAngularSpeed(
 
 **parameter** · `s-59582ce232315f1a3ffccffe`
 
-<a href="../../../../../src/Ballpark.h#L513">Original source, line 513</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L513">Original source, line 513</a>
 
 Enclosing declaration: [Ballpark::SetMaxAngularSpeed](Ballpark.h.md#s-a6c8d3acab566d41687a88f9)
 
@@ -9028,7 +9028,7 @@ const ID& srcId
 
 **parameter** · `s-f82c535f97d0a968a052eea8`
 
-<a href="../../../../../src/Ballpark.h#L514">Original source, line 514</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L514">Original source, line 514</a>
 
 Enclosing declaration: [Ballpark::SetMaxAngularSpeed](Ballpark.h.md#s-a6c8d3acab566d41687a88f9)
 
@@ -9056,7 +9056,7 @@ float maxAngVel
 
 **method** · `s-306c705b5abf7bafa8fbe91f`
 
-<a href="../../../../../src/Ballpark.h#L523">Original source, line 523</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L523">Original source, line 523</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9144,7 +9144,7 @@ void SetBallPosition(
 
 **parameter** · `s-ce71a96ecceaea0a6e400ebf`
 
-<a href="../../../../../src/Ballpark.h#L524">Original source, line 524</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L524">Original source, line 524</a>
 
 Enclosing declaration: [Ballpark::SetBallPosition](Ballpark.h.md#s-306c705b5abf7bafa8fbe91f)
 
@@ -9172,7 +9172,7 @@ const ID& srcId
 
 **parameter** · `s-098723dc58ce18fb6975e677`
 
-<a href="../../../../../src/Ballpark.h#L525">Original source, line 525</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L525">Original source, line 525</a>
 
 Enclosing declaration: [Ballpark::SetBallPosition](Ballpark.h.md#s-306c705b5abf7bafa8fbe91f)
 
@@ -9200,7 +9200,7 @@ double x
 
 **parameter** · `s-355ea74e1d6f0ffcbfba9152`
 
-<a href="../../../../../src/Ballpark.h#L526">Original source, line 526</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L526">Original source, line 526</a>
 
 Enclosing declaration: [Ballpark::SetBallPosition](Ballpark.h.md#s-306c705b5abf7bafa8fbe91f)
 
@@ -9228,7 +9228,7 @@ double y
 
 **parameter** · `s-cf4526af6dffdf08640388c8`
 
-<a href="../../../../../src/Ballpark.h#L527">Original source, line 527</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L527">Original source, line 527</a>
 
 Enclosing declaration: [Ballpark::SetBallPosition](Ballpark.h.md#s-306c705b5abf7bafa8fbe91f)
 
@@ -9256,7 +9256,7 @@ double z
 
 **method** · `s-79195289205c0ac3af46b14d`
 
-<a href="../../../../../src/Ballpark.h#L537">Original source, line 537</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L537">Original source, line 537</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9344,7 +9344,7 @@ void SetBallVelocity(
 
 **parameter** · `s-27ebde8ce33380476860371a`
 
-<a href="../../../../../src/Ballpark.h#L538">Original source, line 538</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L538">Original source, line 538</a>
 
 Enclosing declaration: [Ballpark::SetBallVelocity](Ballpark.h.md#s-79195289205c0ac3af46b14d)
 
@@ -9372,7 +9372,7 @@ const ID& srcId
 
 **parameter** · `s-821462cf521be843c383c177`
 
-<a href="../../../../../src/Ballpark.h#L539">Original source, line 539</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L539">Original source, line 539</a>
 
 Enclosing declaration: [Ballpark::SetBallVelocity](Ballpark.h.md#s-79195289205c0ac3af46b14d)
 
@@ -9400,7 +9400,7 @@ double vx
 
 **parameter** · `s-df8853208f8cedfd7b53d4f8`
 
-<a href="../../../../../src/Ballpark.h#L540">Original source, line 540</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L540">Original source, line 540</a>
 
 Enclosing declaration: [Ballpark::SetBallVelocity](Ballpark.h.md#s-79195289205c0ac3af46b14d)
 
@@ -9428,7 +9428,7 @@ double vy
 
 **parameter** · `s-87914222d0d038c0aee6b8c8`
 
-<a href="../../../../../src/Ballpark.h#L541">Original source, line 541</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L541">Original source, line 541</a>
 
 Enclosing declaration: [Ballpark::SetBallVelocity](Ballpark.h.md#s-79195289205c0ac3af46b14d)
 
@@ -9456,7 +9456,7 @@ double vz
 
 **method** · `s-ff57e8470d353a070aa84478`
 
-<a href="../../../../../src/Ballpark.h#L551">Original source, line 551</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L551">Original source, line 551</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9543,7 +9543,7 @@ void SetBallAngularVelocity(
 
 **parameter** · `s-a7e6348c11f0b7dcd3f6a666`
 
-<a href="../../../../../src/Ballpark.h#L552">Original source, line 552</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L552">Original source, line 552</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularVelocity](Ballpark.h.md#s-ff57e8470d353a070aa84478)
 
@@ -9571,7 +9571,7 @@ const ID& srcId
 
 **parameter** · `s-38201bcf227c2e1d5af5d924`
 
-<a href="../../../../../src/Ballpark.h#L553">Original source, line 553</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L553">Original source, line 553</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularVelocity](Ballpark.h.md#s-ff57e8470d353a070aa84478)
 
@@ -9599,7 +9599,7 @@ double wx
 
 **parameter** · `s-860af81df7f8ef5d5bdf1950`
 
-<a href="../../../../../src/Ballpark.h#L554">Original source, line 554</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L554">Original source, line 554</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularVelocity](Ballpark.h.md#s-ff57e8470d353a070aa84478)
 
@@ -9627,7 +9627,7 @@ double wy
 
 **parameter** · `s-3e2a7554bf9b3ba5ec25d287`
 
-<a href="../../../../../src/Ballpark.h#L555">Original source, line 555</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L555">Original source, line 555</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularVelocity](Ballpark.h.md#s-ff57e8470d353a070aa84478)
 
@@ -9655,7 +9655,7 @@ double wz
 
 **method** · `s-70d2a276e97240f793d2aa4a`
 
-<a href="../../../../../src/Ballpark.h#L564">Original source, line 564</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L564">Original source, line 564</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9749,7 +9749,7 @@ void SetBallRotation(
 
 **parameter** · `s-640006966fc4e05d9d1b7215`
 
-<a href="../../../../../src/Ballpark.h#L565">Original source, line 565</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L565">Original source, line 565</a>
 
 Enclosing declaration: [Ballpark::SetBallRotation](Ballpark.h.md#s-70d2a276e97240f793d2aa4a)
 
@@ -9777,7 +9777,7 @@ const ID& srcId
 
 **parameter** · `s-3b219ac68fbdf22c848c8c06`
 
-<a href="../../../../../src/Ballpark.h#L566">Original source, line 566</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L566">Original source, line 566</a>
 
 Enclosing declaration: [Ballpark::SetBallRotation](Ballpark.h.md#s-70d2a276e97240f793d2aa4a)
 
@@ -9805,7 +9805,7 @@ double rx
 
 **parameter** · `s-b78c058090932893cb42f1fc`
 
-<a href="../../../../../src/Ballpark.h#L567">Original source, line 567</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L567">Original source, line 567</a>
 
 Enclosing declaration: [Ballpark::SetBallRotation](Ballpark.h.md#s-70d2a276e97240f793d2aa4a)
 
@@ -9833,7 +9833,7 @@ double ry
 
 **parameter** · `s-38d53efcc72f6862688e4459`
 
-<a href="../../../../../src/Ballpark.h#L568">Original source, line 568</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L568">Original source, line 568</a>
 
 Enclosing declaration: [Ballpark::SetBallRotation](Ballpark.h.md#s-70d2a276e97240f793d2aa4a)
 
@@ -9861,7 +9861,7 @@ double rz
 
 **parameter** · `s-15442fbd495566e0b26b054e`
 
-<a href="../../../../../src/Ballpark.h#L569">Original source, line 569</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L569">Original source, line 569</a>
 
 Enclosing declaration: [Ballpark::SetBallRotation](Ballpark.h.md#s-70d2a276e97240f793d2aa4a)
 
@@ -9889,7 +9889,7 @@ double rw
 
 **method** · `s-7258fd7596b41160917e6f06`
 
-<a href="../../../../../src/Ballpark.h#L578">Original source, line 578</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L578">Original source, line 578</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -9963,7 +9963,7 @@ void SetBallFree(
 
 **parameter** · `s-fa2702e8511a4e1685885db9`
 
-<a href="../../../../../src/Ballpark.h#L579">Original source, line 579</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L579">Original source, line 579</a>
 
 Enclosing declaration: [Ballpark::SetBallFree](Ballpark.h.md#s-7258fd7596b41160917e6f06)
 
@@ -9991,7 +9991,7 @@ const ID& srcId
 
 **parameter** · `s-5cfcd0eee9a1400f704a781e`
 
-<a href="../../../../../src/Ballpark.h#L580">Original source, line 580</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L580">Original source, line 580</a>
 
 Enclosing declaration: [Ballpark::SetBallFree](Ballpark.h.md#s-7258fd7596b41160917e6f06)
 
@@ -10019,7 +10019,7 @@ bool flag
 
 **method** · `s-a2c753fedc679dd800d6cd64`
 
-<a href="../../../../../src/Ballpark.h#L590">Original source, line 590</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L590">Original source, line 590</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10093,7 +10093,7 @@ void SetBallMassive(
 
 **parameter** · `s-680cdf9d8b430f9703005107`
 
-<a href="../../../../../src/Ballpark.h#L591">Original source, line 591</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L591">Original source, line 591</a>
 
 Enclosing declaration: [Ballpark::SetBallMassive](Ballpark.h.md#s-a2c753fedc679dd800d6cd64)
 
@@ -10121,7 +10121,7 @@ const ID& srcId
 
 **parameter** · `s-64b18983c4d413174054b395`
 
-<a href="../../../../../src/Ballpark.h#L592">Original source, line 592</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L592">Original source, line 592</a>
 
 Enclosing declaration: [Ballpark::SetBallMassive](Ballpark.h.md#s-a2c753fedc679dd800d6cd64)
 
@@ -10149,7 +10149,7 @@ bool flag
 
 **method** · `s-96bd05e5c745180089dc5dc0`
 
-<a href="../../../../../src/Ballpark.h#L602">Original source, line 602</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L602">Original source, line 602</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10223,7 +10223,7 @@ void SetBallInteractive(
 
 **parameter** · `s-5e09cb095f353d33145a49d6`
 
-<a href="../../../../../src/Ballpark.h#L603">Original source, line 603</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L603">Original source, line 603</a>
 
 Enclosing declaration: [Ballpark::SetBallInteractive](Ballpark.h.md#s-96bd05e5c745180089dc5dc0)
 
@@ -10251,7 +10251,7 @@ const ID& srcId
 
 **parameter** · `s-367a47666a7ee315e27edf66`
 
-<a href="../../../../../src/Ballpark.h#L604">Original source, line 604</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L604">Original source, line 604</a>
 
 Enclosing declaration: [Ballpark::SetBallInteractive](Ballpark.h.md#s-96bd05e5c745180089dc5dc0)
 
@@ -10279,7 +10279,7 @@ bool flag
 
 **method** · `s-b073d98d763ad7f45e522610`
 
-<a href="../../../../../src/Ballpark.h#L614">Original source, line 614</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L614">Original source, line 614</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10353,7 +10353,7 @@ void SetBallGlobal(
 
 **parameter** · `s-de12b7061915e4ca4a39bce0`
 
-<a href="../../../../../src/Ballpark.h#L615">Original source, line 615</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L615">Original source, line 615</a>
 
 Enclosing declaration: [Ballpark::SetBallGlobal](Ballpark.h.md#s-b073d98d763ad7f45e522610)
 
@@ -10381,7 +10381,7 @@ const ID& srcId
 
 **parameter** · `s-6cf0709d5bb19af1618fe27f`
 
-<a href="../../../../../src/Ballpark.h#L616">Original source, line 616</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L616">Original source, line 616</a>
 
 Enclosing declaration: [Ballpark::SetBallGlobal](Ballpark.h.md#s-b073d98d763ad7f45e522610)
 
@@ -10409,7 +10409,7 @@ bool flag
 
 **method** · `s-1f6d3ddd6e2944701df0b324`
 
-<a href="../../../../../src/Ballpark.h#L626">Original source, line 626</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L626">Original source, line 626</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10483,7 +10483,7 @@ void SetBallAgility(
 
 **parameter** · `s-0abfe0320615d7c5eaf1c6e3`
 
-<a href="../../../../../src/Ballpark.h#L627">Original source, line 627</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L627">Original source, line 627</a>
 
 Enclosing declaration: [Ballpark::SetBallAgility](Ballpark.h.md#s-1f6d3ddd6e2944701df0b324)
 
@@ -10511,7 +10511,7 @@ const ID& srcId
 
 **parameter** · `s-bb9cb2df36408e2cd3c05d50`
 
-<a href="../../../../../src/Ballpark.h#L628">Original source, line 628</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L628">Original source, line 628</a>
 
 Enclosing declaration: [Ballpark::SetBallAgility](Ballpark.h.md#s-1f6d3ddd6e2944701df0b324)
 
@@ -10539,7 +10539,7 @@ float agility
 
 **method** · `s-5a685064b2ff6f96bc85fbc7`
 
-<a href="../../../../../src/Ballpark.h#L638">Original source, line 638</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L638">Original source, line 638</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10612,7 +10612,7 @@ void SetBallAngularAgility(
 
 **parameter** · `s-a117a8f6ef214cf072b3eff9`
 
-<a href="../../../../../src/Ballpark.h#L639">Original source, line 639</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L639">Original source, line 639</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularAgility](Ballpark.h.md#s-5a685064b2ff6f96bc85fbc7)
 
@@ -10640,7 +10640,7 @@ const ID& srcId
 
 **parameter** · `s-f9ae3d68cfef5a7f04808713`
 
-<a href="../../../../../src/Ballpark.h#L640">Original source, line 640</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L640">Original source, line 640</a>
 
 Enclosing declaration: [Ballpark::SetBallAngularAgility](Ballpark.h.md#s-5a685064b2ff6f96bc85fbc7)
 
@@ -10668,7 +10668,7 @@ float rotAgility
 
 **method** · `s-e30eac16887d31e5e9c2db89`
 
-<a href="../../../../../src/Ballpark.h#L651">Original source, line 651</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L651">Original source, line 651</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10753,7 +10753,7 @@ void AddMushroom(
 
 **parameter** · `s-f17bb61adc403359254aeab5`
 
-<a href="../../../../../src/Ballpark.h#L652">Original source, line 652</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L652">Original source, line 652</a>
 
 Enclosing declaration: [Ballpark::AddMushroom](Ballpark.h.md#s-e30eac16887d31e5e9c2db89)
 
@@ -10781,7 +10781,7 @@ const ID& srcId
 
 **parameter** · `s-92edd663718cac81bc0c8557`
 
-<a href="../../../../../src/Ballpark.h#L653">Original source, line 653</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L653">Original source, line 653</a>
 
 Enclosing declaration: [Ballpark::AddMushroom](Ballpark.h.md#s-e30eac16887d31e5e9c2db89)
 
@@ -10809,7 +10809,7 @@ float range
 
 **parameter** · `s-c3b25e37f5a0f477a85c02ce`
 
-<a href="../../../../../src/Ballpark.h#L654">Original source, line 654</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L654">Original source, line 654</a>
 
 Enclosing declaration: [Ballpark::AddMushroom](Ballpark.h.md#s-e30eac16887d31e5e9c2db89)
 
@@ -10837,7 +10837,7 @@ double time
 
 **method** · `s-0185d78980e604ce3fb9cf26`
 
-<a href="../../../../../src/Ballpark.h#L664">Original source, line 664</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L664">Original source, line 664</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -10911,7 +10911,7 @@ void SetSpeedFraction(
 
 **parameter** · `s-306c0c73c09463cc94dc75c0`
 
-<a href="../../../../../src/Ballpark.h#L665">Original source, line 665</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L665">Original source, line 665</a>
 
 Enclosing declaration: [Ballpark::SetSpeedFraction](Ballpark.h.md#s-0185d78980e604ce3fb9cf26)
 
@@ -10939,7 +10939,7 @@ const ID& srcId
 
 **parameter** · `s-8cdcd327739187adb3323630`
 
-<a href="../../../../../src/Ballpark.h#L666">Original source, line 666</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L666">Original source, line 666</a>
 
 Enclosing declaration: [Ballpark::SetSpeedFraction](Ballpark.h.md#s-0185d78980e604ce3fb9cf26)
 
@@ -10967,7 +10967,7 @@ float fraction
 
 **method** · `s-2c08f3fe4fc1570983cbf8f0`
 
-<a href="../../../../../src/Ballpark.h#L678">Original source, line 678</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L678">Original source, line 678</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11049,7 +11049,7 @@ void SetBallTroll(
 
 **parameter** · `s-6cb8446ae3317c9c2bb606d6`
 
-<a href="../../../../../src/Ballpark.h#L679">Original source, line 679</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L679">Original source, line 679</a>
 
 Enclosing declaration: [Ballpark::SetBallTroll](Ballpark.h.md#s-2c08f3fe4fc1570983cbf8f0)
 
@@ -11077,7 +11077,7 @@ const ID& srcId
 
 **parameter** · `s-17d5ae73d67ee41c31779d50`
 
-<a href="../../../../../src/Ballpark.h#L680">Original source, line 680</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L680">Original source, line 680</a>
 
 Enclosing declaration: [Ballpark::SetBallTroll](Ballpark.h.md#s-2c08f3fe4fc1570983cbf8f0)
 
@@ -11105,7 +11105,7 @@ int delay
 
 **method** · `s-7f0cd2e2b6e935ba6fe359de`
 
-<a href="../../../../../src/Ballpark.h#L683">Original source, line 683</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L683">Original source, line 683</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11144,7 +11144,7 @@ void SetBallRigid(
 
 **parameter** · `s-55fd67c38ec45174acbbdb67`
 
-<a href="../../../../../src/Ballpark.h#L684">Original source, line 684</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L684">Original source, line 684</a>
 
 Enclosing declaration: [Ballpark::SetBallRigid](Ballpark.h.md#s-7f0cd2e2b6e935ba6fe359de)
 
@@ -11172,7 +11172,7 @@ const ID& srcId
 
 **method** · `s-a180291b910fa4a7a545796e`
 
-<a href="../../../../../src/Ballpark.h#L696">Original source, line 696</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L696">Original source, line 696</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11275,7 +11275,7 @@ void SetBallHarmonic(
 
 **parameter** · `s-463cff9c44fbc55ae3243499`
 
-<a href="../../../../../src/Ballpark.h#L697">Original source, line 697</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L697">Original source, line 697</a>
 
 Enclosing declaration: [Ballpark::SetBallHarmonic](Ballpark.h.md#s-a180291b910fa4a7a545796e)
 
@@ -11303,7 +11303,7 @@ const ID& srcId
 
 **parameter** · `s-e72b9862e2308e0e24fc61ff`
 
-<a href="../../../../../src/Ballpark.h#L698">Original source, line 698</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L698">Original source, line 698</a>
 
 Enclosing declaration: [Ballpark::SetBallHarmonic](Ballpark.h.md#s-a180291b910fa4a7a545796e)
 
@@ -11331,7 +11331,7 @@ int64_t harmonic
 
 **parameter** · `s-7f01963ea325a14583e35401`
 
-<a href="../../../../../src/Ballpark.h#L699">Original source, line 699</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L699">Original source, line 699</a>
 
 Enclosing declaration: [Ballpark::SetBallHarmonic](Ballpark.h.md#s-a180291b910fa4a7a545796e)
 
@@ -11359,7 +11359,7 @@ int corporationID
 
 **parameter** · `s-233558c6ec470bcbaeb14c86`
 
-<a href="../../../../../src/Ballpark.h#L700">Original source, line 700</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L700">Original source, line 700</a>
 
 Enclosing declaration: [Ballpark::SetBallHarmonic](Ballpark.h.md#s-a180291b910fa4a7a545796e)
 
@@ -11387,7 +11387,7 @@ int allianceID
 
 **parameter** · `s-18f10e545f920800388abd5b`
 
-<a href="../../../../../src/Ballpark.h#L701">Original source, line 701</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L701">Original source, line 701</a>
 
 Enclosing declaration: [Ballpark::SetBallHarmonic](Ballpark.h.md#s-a180291b910fa4a7a545796e)
 
@@ -11415,7 +11415,7 @@ bool field
 
 **method** · `s-f5b81ab29e005037bf194e2e`
 
-<a href="../../../../../src/Ballpark.h#L704">Original source, line 704</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L704">Original source, line 704</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11461,7 +11461,7 @@ void SetBallFormation(
 
 **parameter** · `s-ab200b4af154a6326fa4ae6e`
 
-<a href="../../../../../src/Ballpark.h#L705">Original source, line 705</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L705">Original source, line 705</a>
 
 Enclosing declaration: [Ballpark::SetBallFormation](Ballpark.h.md#s-f5b81ab29e005037bf194e2e)
 
@@ -11489,7 +11489,7 @@ const ID& srcId
 
 **parameter** · `s-a79ef551346750271b84b250`
 
-<a href="../../../../../src/Ballpark.h#L706">Original source, line 706</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L706">Original source, line 706</a>
 
 Enclosing declaration: [Ballpark::SetBallFormation](Ballpark.h.md#s-f5b81ab29e005037bf194e2e)
 
@@ -11517,7 +11517,7 @@ char formationID
 
 **method** · `s-a3efe735f47647325610322a`
 
-<a href="../../../../../src/Ballpark.h#L717">Original source, line 717</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L717">Original source, line 717</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11595,7 +11595,7 @@ void SetNotificationRange(
 
 **parameter** · `s-4c18ea72befb3c88ec333b3e`
 
-<a href="../../../../../src/Ballpark.h#L718">Original source, line 718</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L718">Original source, line 718</a>
 
 Enclosing declaration: [Ballpark::SetNotificationRange](Ballpark.h.md#s-a3efe735f47647325610322a)
 
@@ -11623,7 +11623,7 @@ const ID& srcId
 
 **parameter** · `s-85d89e81a88d6dca01ac489a`
 
-<a href="../../../../../src/Ballpark.h#L719">Original source, line 719</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L719">Original source, line 719</a>
 
 Enclosing declaration: [Ballpark::SetNotificationRange](Ballpark.h.md#s-a3efe735f47647325610322a)
 
@@ -11651,7 +11651,7 @@ double notificationRange
 
 **method** · `s-d9ff1b38a55a3f8226f011e4`
 
-<a href="../../../../../src/Ballpark.h#L731">Original source, line 731</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L731">Original source, line 731</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11736,7 +11736,7 @@ void SetTargetTracking(const ID& srcID, const ID& targetID, double trackingRange
 
 **parameter** · `s-5c79fef3a117805114fc9f77`
 
-<a href="../../../../../src/Ballpark.h#L731">Original source, line 731</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L731">Original source, line 731</a>
 
 Enclosing declaration: [Ballpark::SetTargetTracking](Ballpark.h.md#s-d9ff1b38a55a3f8226f011e4)
 
@@ -11764,7 +11764,7 @@ const ID& srcID
 
 **parameter** · `s-9685ff515f8148115a16bb9d`
 
-<a href="../../../../../src/Ballpark.h#L731">Original source, line 731</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L731">Original source, line 731</a>
 
 Enclosing declaration: [Ballpark::SetTargetTracking](Ballpark.h.md#s-d9ff1b38a55a3f8226f011e4)
 
@@ -11792,7 +11792,7 @@ const ID& targetID
 
 **parameter** · `s-ebe7cd058c47a05156b85765`
 
-<a href="../../../../../src/Ballpark.h#L731">Original source, line 731</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L731">Original source, line 731</a>
 
 Enclosing declaration: [Ballpark::SetTargetTracking](Ballpark.h.md#s-d9ff1b38a55a3f8226f011e4)
 
@@ -11820,7 +11820,7 @@ double trackingRange
 
 **method** · `s-5ae91d7be4091ed506563f24`
 
-<a href="../../../../../src/Ballpark.h#L741">Original source, line 741</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L741">Original source, line 741</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -11915,7 +11915,7 @@ void AddProximitySensor(
 
 **parameter** · `s-a9573d51ee8075962bb610d3`
 
-<a href="../../../../../src/Ballpark.h#L742">Original source, line 742</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L742">Original source, line 742</a>
 
 Enclosing declaration: [Ballpark::AddProximitySensor](Ballpark.h.md#s-5ae91d7be4091ed506563f24)
 
@@ -11943,7 +11943,7 @@ const ID& srcId
 
 **parameter** · `s-9db7d18f8e3cf53f0acf5a96`
 
-<a href="../../../../../src/Ballpark.h#L743">Original source, line 743</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L743">Original source, line 743</a>
 
 Enclosing declaration: [Ballpark::AddProximitySensor](Ballpark.h.md#s-5ae91d7be4091ed506563f24)
 
@@ -11971,7 +11971,7 @@ float range
 
 **parameter** · `s-d6af019016e455fb508ff5c2`
 
-<a href="../../../../../src/Ballpark.h#L744">Original source, line 744</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L744">Original source, line 744</a>
 
 Enclosing declaration: [Ballpark::AddProximitySensor](Ballpark.h.md#s-5ae91d7be4091ed506563f24)
 
@@ -11999,7 +11999,7 @@ double period
 
 **parameter** · `s-46396d9e5d89eac41a0aa394`
 
-<a href="../../../../../src/Ballpark.h#L745">Original source, line 745</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L745">Original source, line 745</a>
 
 Enclosing declaration: [Ballpark::AddProximitySensor](Ballpark.h.md#s-5ae91d7be4091ed506563f24)
 
@@ -12027,7 +12027,7 @@ int shuffle
 
 **parameter** · `s-dd5affc4618a86167a925134`
 
-<a href="../../../../../src/Ballpark.h#L746">Original source, line 746</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L746">Original source, line 746</a>
 
 Enclosing declaration: [Ballpark::AddProximitySensor](Ballpark.h.md#s-5ae91d7be4091ed506563f24)
 
@@ -12055,7 +12055,7 @@ bool onlyInteractives
 
 **method** · `s-d1e202b59328dd2563921a82`
 
-<a href="../../../../../src/Ballpark.h#L757">Original source, line 757</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L757">Original source, line 757</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12122,7 +12122,7 @@ void RemoveProximitySensor(
 
 **parameter** · `s-0df7e8fcabf419a72599460f`
 
-<a href="../../../../../src/Ballpark.h#L758">Original source, line 758</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L758">Original source, line 758</a>
 
 Enclosing declaration: [Ballpark::RemoveProximitySensor](Ballpark.h.md#s-d1e202b59328dd2563921a82)
 
@@ -12150,7 +12150,7 @@ const ID& srcId
 
 **method** · `s-52df50892508253ee6fd3d72`
 
-<a href="../../../../../src/Ballpark.h#L771">Original source, line 771</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L771">Original source, line 771</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12232,7 +12232,7 @@ ID CheckVisibility(
 
 **parameter** · `s-38bf8f865a85af7be7d7e19a`
 
-<a href="../../../../../src/Ballpark.h#L772">Original source, line 772</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L772">Original source, line 772</a>
 
 Enclosing declaration: [Ballpark::CheckVisibility](Ballpark.h.md#s-52df50892508253ee6fd3d72)
 
@@ -12260,7 +12260,7 @@ const ID& srcId
 
 **parameter** · `s-1c2258df5529d1ec0ccbff58`
 
-<a href="../../../../../src/Ballpark.h#L773">Original source, line 773</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L773">Original source, line 773</a>
 
 Enclosing declaration: [Ballpark::CheckVisibility](Ballpark.h.md#s-52df50892508253ee6fd3d72)
 
@@ -12288,7 +12288,7 @@ const ID& dstId
 
 **method** · `s-2a48735cd1eb8a1caeaf49df`
 
-<a href="../../../../../src/Ballpark.h#L782">Original source, line 782</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L782">Original source, line 782</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12389,7 +12389,7 @@ double GetAccuracy(
 
 **parameter** · `s-73418b701d550a38078d7f79`
 
-<a href="../../../../../src/Ballpark.h#L783">Original source, line 783</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L783">Original source, line 783</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12417,7 +12417,7 @@ const ID& srcId
 
 **parameter** · `s-9c632d58a6211bcf7da254e5`
 
-<a href="../../../../../src/Ballpark.h#L784">Original source, line 784</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L784">Original source, line 784</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12445,7 +12445,7 @@ const ID& dstId
 
 **parameter** · `s-19cc93269f5d7766c35dfd4f`
 
-<a href="../../../../../src/Ballpark.h#L785">Original source, line 785</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L785">Original source, line 785</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12473,7 +12473,7 @@ double& optimalRange
 
 **parameter** · `s-5f2b44d98dba437ab3b5114f`
 
-<a href="../../../../../src/Ballpark.h#L786">Original source, line 786</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L786">Original source, line 786</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12501,7 +12501,7 @@ double falloff
 
 **parameter** · `s-dfdb68e1ae5282be660bd377`
 
-<a href="../../../../../src/Ballpark.h#L787">Original source, line 787</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L787">Original source, line 787</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12529,7 +12529,7 @@ double& trackingSpeed
 
 **parameter** · `s-8f979cd20dd4504e7c4fb1f7`
 
-<a href="../../../../../src/Ballpark.h#L788">Original source, line 788</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L788">Original source, line 788</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12557,7 +12557,7 @@ double signatureRadius
 
 **parameter** · `s-45e33bcaa67c95ca865c554c`
 
-<a href="../../../../../src/Ballpark.h#L789">Original source, line 789</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L789">Original source, line 789</a>
 
 Enclosing declaration: [Ballpark::GetAccuracy](Ballpark.h.md#s-2a48735cd1eb8a1caeaf49df)
 
@@ -12585,7 +12585,7 @@ double optimalSignatureRadius
 
 **method** · `s-e7531f02d66a80a2571af05a`
 
-<a href="../../../../../src/Ballpark.h#L800">Original source, line 800</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L800">Original source, line 800</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12666,7 +12666,7 @@ void CloakBall(
 
 **parameter** · `s-f269418f7c8db083937606a9`
 
-<a href="../../../../../src/Ballpark.h#L801">Original source, line 801</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L801">Original source, line 801</a>
 
 Enclosing declaration: [Ballpark::CloakBall](Ballpark.h.md#s-e7531f02d66a80a2571af05a)
 
@@ -12694,7 +12694,7 @@ const ID& srcId
 
 **parameter** · `s-cdfdb9b845ccb42f36c3993f`
 
-<a href="../../../../../src/Ballpark.h#L802">Original source, line 802</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L802">Original source, line 802</a>
 
 Enclosing declaration: [Ballpark::CloakBall](Ballpark.h.md#s-e7531f02d66a80a2571af05a)
 
@@ -12722,7 +12722,7 @@ char cloakMode
 
 **parameter** · `s-802eb6a02b916a55a18a649d`
 
-<a href="../../../../../src/Ballpark.h#L803">Original source, line 803</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L803">Original source, line 803</a>
 
 Enclosing declaration: [Ballpark::CloakBall](Ballpark.h.md#s-e7531f02d66a80a2571af05a)
 
@@ -12750,7 +12750,7 @@ float range
 
 **method** · `s-ea22dd2e566961243f68e96a`
 
-<a href="../../../../../src/Ballpark.h#L805">Original source, line 805</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L805">Original source, line 805</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12789,7 +12789,7 @@ void UncloakBall(
 
 **parameter** · `s-b788fb67b3ce3d5285fb52cc`
 
-<a href="../../../../../src/Ballpark.h#L806">Original source, line 806</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L806">Original source, line 806</a>
 
 Enclosing declaration: [Ballpark::UncloakBall](Ballpark.h.md#s-ea22dd2e566961243f68e96a)
 
@@ -12817,7 +12817,7 @@ const ID& srcId
 
 **method** · `s-dd3ebc7f7702f342ca6232f7`
 
-<a href="../../../../../src/Ballpark.h#L820">Original source, line 820</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L820">Original source, line 820</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12898,7 +12898,7 @@ void Evolve(Be::Time timestamp);
 
 **parameter** · `s-5f945b87122d3f764c10137c`
 
-<a href="../../../../../src/Ballpark.h#L820">Original source, line 820</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L820">Original source, line 820</a>
 
 Enclosing declaration: [Ballpark::Evolve](Ballpark.h.md#s-dd3ebc7f7702f342ca6232f7)
 
@@ -12926,7 +12926,7 @@ Be::Time timestamp
 
 **method** · `s-9f198649a238a6845b93130d`
 
-<a href="../../../../../src/Ballpark.h#L823">Original source, line 823</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L823">Original source, line 823</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -12967,7 +12967,7 @@ void EvolveBehaviorForBall(Ball* ball);
 
 **parameter** · `s-db0741f64f19816b085a37e1`
 
-<a href="../../../../../src/Ballpark.h#L823">Original source, line 823</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L823">Original source, line 823</a>
 
 Enclosing declaration: [Ballpark::EvolveBehaviorForBall](Ballpark.h.md#s-9f198649a238a6845b93130d)
 
@@ -12995,7 +12995,7 @@ Ball* ball
 
 **method** · `s-f732e6795f8f570898c8b53c`
 
-<a href="../../../../../src/Ballpark.h#L826">Original source, line 826</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L826">Original source, line 826</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13036,7 +13036,7 @@ Vector3d EvolveWarp(Ball* ball);
 
 **parameter** · `s-a48e1d3b75cb6305b3fcd7fe`
 
-<a href="../../../../../src/Ballpark.h#L826">Original source, line 826</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L826">Original source, line 826</a>
 
 Enclosing declaration: [Ballpark::EvolveWarp](Ballpark.h.md#s-f732e6795f8f570898c8b53c)
 
@@ -13064,7 +13064,7 @@ Ball* ball
 
 **method** · `s-914094fec50baadc1786cdfc`
 
-<a href="../../../../../src/Ballpark.h#L827">Original source, line 827</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L827">Original source, line 827</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13101,7 +13101,7 @@ Vector3d EvolveGoto(Ball* ball);
 
 **parameter** · `s-07de059849553738976f5e2b`
 
-<a href="../../../../../src/Ballpark.h#L827">Original source, line 827</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L827">Original source, line 827</a>
 
 Enclosing declaration: [Ballpark::EvolveGoto](Ballpark.h.md#s-914094fec50baadc1786cdfc)
 
@@ -13129,7 +13129,7 @@ Ball* ball
 
 **method** · `s-00d39840dacbaa7aed6fb4c4`
 
-<a href="../../../../../src/Ballpark.h#L828">Original source, line 828</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L828">Original source, line 828</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13166,7 +13166,7 @@ Vector3d EvolveMissile(Ball* ball);
 
 **parameter** · `s-8e130af6caf385a0315288e5`
 
-<a href="../../../../../src/Ballpark.h#L828">Original source, line 828</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L828">Original source, line 828</a>
 
 Enclosing declaration: [Ballpark::EvolveMissile](Ballpark.h.md#s-00d39840dacbaa7aed6fb4c4)
 
@@ -13194,7 +13194,7 @@ Ball* ball
 
 **method** · `s-2c8f347a6eee03b3f197ad68`
 
-<a href="../../../../../src/Ballpark.h#L829">Original source, line 829</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L829">Original source, line 829</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13231,7 +13231,7 @@ Vector3d EvolveFormation(Ball* ball);
 
 **parameter** · `s-86adba053480e761f09ea7af`
 
-<a href="../../../../../src/Ballpark.h#L829">Original source, line 829</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L829">Original source, line 829</a>
 
 Enclosing declaration: [Ballpark::EvolveFormation](Ballpark.h.md#s-2c8f347a6eee03b3f197ad68)
 
@@ -13259,7 +13259,7 @@ Ball* ball
 
 **method** · `s-3285545aaeb361757ccfcb4e`
 
-<a href="../../../../../src/Ballpark.h#L830">Original source, line 830</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L830">Original source, line 830</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13296,7 +13296,7 @@ Vector3d EvolveFollow(Ball* ball);
 
 **parameter** · `s-49c2423480058fcf6e3e6e8e`
 
-<a href="../../../../../src/Ballpark.h#L830">Original source, line 830</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L830">Original source, line 830</a>
 
 Enclosing declaration: [Ballpark::EvolveFollow](Ballpark.h.md#s-3285545aaeb361757ccfcb4e)
 
@@ -13324,7 +13324,7 @@ Ball* ball
 
 **method** · `s-bbccb93b8a9d4ec6d7df406f`
 
-<a href="../../../../../src/Ballpark.h#L831">Original source, line 831</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L831">Original source, line 831</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13367,7 +13367,7 @@ Vector3d EvolveOrbit(Ball* ball, long currentTime);
 
 **parameter** · `s-da2e6f92f92ef67c0c7b2be7`
 
-<a href="../../../../../src/Ballpark.h#L831">Original source, line 831</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L831">Original source, line 831</a>
 
 Enclosing declaration: [Ballpark::EvolveOrbit](Ballpark.h.md#s-bbccb93b8a9d4ec6d7df406f)
 
@@ -13395,7 +13395,7 @@ Ball* ball
 
 **parameter** · `s-42cb59dffffc06f04953f862`
 
-<a href="../../../../../src/Ballpark.h#L831">Original source, line 831</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L831">Original source, line 831</a>
 
 Enclosing declaration: [Ballpark::EvolveOrbit](Ballpark.h.md#s-bbccb93b8a9d4ec6d7df406f)
 
@@ -13423,7 +13423,7 @@ long currentTime
 
 **method** · `s-ae2ff3951a82d00d122070ae`
 
-<a href="../../../../../src/Ballpark.h#L832">Original source, line 832</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L832">Original source, line 832</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13466,7 +13466,7 @@ Vector3d EvolveOldStyleOrbit( Ball* ball, long currentTime );
 
 **parameter** · `s-07ec2a5916afe3d6bc2acddb`
 
-<a href="../../../../../src/Ballpark.h#L832">Original source, line 832</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L832">Original source, line 832</a>
 
 Enclosing declaration: [Ballpark::EvolveOldStyleOrbit](Ballpark.h.md#s-ae2ff3951a82d00d122070ae)
 
@@ -13494,7 +13494,7 @@ Ball* ball
 
 **parameter** · `s-85fe38c4aae6d4ac5a13065c`
 
-<a href="../../../../../src/Ballpark.h#L832">Original source, line 832</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L832">Original source, line 832</a>
 
 Enclosing declaration: [Ballpark::EvolveOldStyleOrbit](Ballpark.h.md#s-ae2ff3951a82d00d122070ae)
 
@@ -13522,7 +13522,7 @@ long currentTime
 
 **method** · `s-96b0244621f8af4aa396a0f7`
 
-<a href="../../../../../src/Ballpark.h#L833">Original source, line 833</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L833">Original source, line 833</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13565,7 +13565,7 @@ Vector3d EvolveNewStyleOrbit( Ball* ball, long currentTime );
 
 **parameter** · `s-0163814dbe96b7b3b0744bc5`
 
-<a href="../../../../../src/Ballpark.h#L833">Original source, line 833</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L833">Original source, line 833</a>
 
 Enclosing declaration: [Ballpark::EvolveNewStyleOrbit](Ballpark.h.md#s-96b0244621f8af4aa396a0f7)
 
@@ -13593,7 +13593,7 @@ Ball* ball
 
 **parameter** · `s-29260527ae414e4faf241293`
 
-<a href="../../../../../src/Ballpark.h#L833">Original source, line 833</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L833">Original source, line 833</a>
 
 Enclosing declaration: [Ballpark::EvolveNewStyleOrbit](Ballpark.h.md#s-96b0244621f8af4aa396a0f7)
 
@@ -13621,7 +13621,7 @@ long currentTime
 
 **method** · `s-cdc274324b0d2b0f52b637fe`
 
-<a href="../../../../../src/Ballpark.h#L834">Original source, line 834</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L834">Original source, line 834</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13662,7 +13662,7 @@ void EvolveStop(Ball* ball);
 
 **parameter** · `s-7b00352cd61d42a151975dda`
 
-<a href="../../../../../src/Ballpark.h#L834">Original source, line 834</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L834">Original source, line 834</a>
 
 Enclosing declaration: [Ballpark::EvolveStop](Ballpark.h.md#s-cdc274324b0d2b0f52b637fe)
 
@@ -13690,7 +13690,7 @@ Ball* ball
 
 **method** · `s-1e9cfc4c99ba210e06e2e1d6`
 
-<a href="../../../../../src/Ballpark.h#L845">Original source, line 845</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L845">Original source, line 845</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13751,7 +13751,7 @@ void InitializeBubbles();
 
 **method** · `s-b04af6fad00c2be983cb4c2f`
 
-<a href="../../../../../src/Ballpark.h#L846">Original source, line 846</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L846">Original source, line 846</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13788,7 +13788,7 @@ void UpdateBallBubble(const ID& srcID);
 
 **parameter** · `s-18fa754eb40c941bd706ea5f`
 
-<a href="../../../../../src/Ballpark.h#L846">Original source, line 846</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L846">Original source, line 846</a>
 
 Enclosing declaration: [Ballpark::UpdateBallBubble](Ballpark.h.md#s-b04af6fad00c2be983cb4c2f)
 
@@ -13816,7 +13816,7 @@ const ID& srcID
 
 **method** · `s-d228f37848ebab922438ee45`
 
-<a href="../../../../../src/Ballpark.h#L847">Original source, line 847</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L847">Original source, line 847</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13853,7 +13853,7 @@ size_t GetInteractiveCnt(Ball *ball);
 
 **parameter** · `s-7b928b8e6f99489fead7a8f1`
 
-<a href="../../../../../src/Ballpark.h#L847">Original source, line 847</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L847">Original source, line 847</a>
 
 Enclosing declaration: [Ballpark::GetInteractiveCnt](Ballpark.h.md#s-d228f37848ebab922438ee45)
 
@@ -13881,7 +13881,7 @@ Ball *ball
 
 **method** · `s-8f1e6edac0afeace50ebd868`
 
-<a href="../../../../../src/Ballpark.h#L849">Original source, line 849</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L849">Original source, line 849</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -13924,7 +13924,7 @@ void AddTransitionToList(const Ball *ball, PyObject *transitions);
 
 **parameter** · `s-3ede5160ea3681c3e4975f09`
 
-<a href="../../../../../src/Ballpark.h#L849">Original source, line 849</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L849">Original source, line 849</a>
 
 Enclosing declaration: [Ballpark::AddTransitionToList](Ballpark.h.md#s-8f1e6edac0afeace50ebd868)
 
@@ -13952,7 +13952,7 @@ const Ball *ball
 
 **parameter** · `s-d2c8e411c439db614d853f6c`
 
-<a href="../../../../../src/Ballpark.h#L849">Original source, line 849</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L849">Original source, line 849</a>
 
 Enclosing declaration: [Ballpark::AddTransitionToList](Ballpark.h.md#s-8f1e6edac0afeace50ebd868)
 
@@ -13980,7 +13980,7 @@ PyObject *transitions
 
 **method** · `s-598240d97a9dee1d801c3cc1`
 
-<a href="../../../../../src/Ballpark.h#L850">Original source, line 850</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L850">Original source, line 850</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14017,7 +14017,7 @@ void NotifyOfBubbleTransitions(const PyObject* transitions);
 
 **parameter** · `s-75bb606cfcbbba2c7f9ab7b5`
 
-<a href="../../../../../src/Ballpark.h#L850">Original source, line 850</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L850">Original source, line 850</a>
 
 Enclosing declaration: [Ballpark::NotifyOfBubbleTransitions](Ballpark.h.md#s-598240d97a9dee1d801c3cc1)
 
@@ -14045,7 +14045,7 @@ const PyObject* transitions
 
 **method** · `s-900b1de6a35a4c6ca4f9e095`
 
-<a href="../../../../../src/Ballpark.h#L852">Original source, line 852</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L852">Original source, line 852</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14074,7 +14074,7 @@ void Pause();
 
 **method** · `s-bed591f7cad7351efa7fcf2e`
 
-<a href="../../../../../src/Ballpark.h#L853">Original source, line 853</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L853">Original source, line 853</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14103,7 +14103,7 @@ void Start();
 
 **method** · `s-6ae052ab13f595d2b60a6aa2`
 
-<a href="../../../../../src/Ballpark.h#L854">Original source, line 854</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L854">Original source, line 854</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14140,7 +14140,7 @@ bool InDeadBubble(Ball *ball);
 
 **parameter** · `s-912bc04ed1b1b80a966025dc`
 
-<a href="../../../../../src/Ballpark.h#L854">Original source, line 854</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L854">Original source, line 854</a>
 
 Enclosing declaration: [Ballpark::InDeadBubble](Ballpark.h.md#s-6ae052ab13f595d2b60a6aa2)
 
@@ -14168,7 +14168,7 @@ Ball *ball
 
 **method** · `s-5bec6c9898ba00a7d0db64fe`
 
-<a href="../../../../../src/Ballpark.h#L855">Original source, line 855</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L855">Original source, line 855</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14197,7 +14197,7 @@ void ClearAll();
 
 **method** · `s-4b6d0be863290288b497c15d`
 
-<a href="../../../../../src/Ballpark.h#L857">Original source, line 857</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L857">Original source, line 857</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14234,7 +14234,7 @@ void AddFormation(PyObject *);
 
 **parameter** · `s-d179b1fc2a0a7040d9fd6eea`
 
-<a href="../../../../../src/Ballpark.h#L857">Original source, line 857</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L857">Original source, line 857</a>
 
 Enclosing declaration: [Ballpark::AddFormation](Ballpark.h.md#s-4b6d0be863290288b497c15d)
 
@@ -14262,7 +14262,7 @@ PyObject *
 
 **method** · `s-d7ad6daa02f0206aa177fd85`
 
-<a href="../../../../../src/Ballpark.h#L862">Original source, line 862</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L862">Original source, line 862</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14331,7 +14331,7 @@ void OnTick(
 
 **parameter** · `s-1cdfae8416e29665e3c89bb0`
 
-<a href="../../../../../src/Ballpark.h#L863">Original source, line 863</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L863">Original source, line 863</a>
 
 Enclosing declaration: [Ballpark::OnTick](Ballpark.h.md#s-d7ad6daa02f0206aa177fd85)
 
@@ -14359,7 +14359,7 @@ Be::Time realTime
 
 **parameter** · `s-86383f9f7f3e35a0fc18e147`
 
-<a href="../../../../../src/Ballpark.h#L864">Original source, line 864</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L864">Original source, line 864</a>
 
 Enclosing declaration: [Ballpark::OnTick](Ballpark.h.md#s-d7ad6daa02f0206aa177fd85)
 
@@ -14387,7 +14387,7 @@ Be::Time simTime
 
 **parameter** · `s-fdfbf6b231da8fb737aac578`
 
-<a href="../../../../../src/Ballpark.h#L865">Original source, line 865</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L865">Original source, line 865</a>
 
 Enclosing declaration: [Ballpark::OnTick](Ballpark.h.md#s-d7ad6daa02f0206aa177fd85)
 
@@ -14415,7 +14415,7 @@ void* cookie
 
 **method** · `s-34d7bd78c7441116a02285ee`
 
-<a href="../../../../../src/Ballpark.h#L871">Original source, line 871</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L871">Original source, line 871</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14484,7 +14484,7 @@ void Delta(
 
 **parameter** · `s-47697abfe382499b4751417f`
 
-<a href="../../../../../src/Ballpark.h#L872">Original source, line 872</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L872">Original source, line 872</a>
 
 Enclosing declaration: [Ballpark::Delta](Ballpark.h.md#s-34d7bd78c7441116a02285ee)
 
@@ -14512,7 +14512,7 @@ Vector3* ref
 
 **parameter** · `s-0794834ba9fca5fbe843b37d`
 
-<a href="../../../../../src/Ballpark.h#L873">Original source, line 873</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L873">Original source, line 873</a>
 
 Enclosing declaration: [Ballpark::Delta](Ballpark.h.md#s-34d7bd78c7441116a02285ee)
 
@@ -14540,7 +14540,7 @@ Vector3* sref
 
 **parameter** · `s-aef0ab1b2cd6a8b45eed2ab7`
 
-<a href="../../../../../src/Ballpark.h#L874">Original source, line 874</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L874">Original source, line 874</a>
 
 Enclosing declaration: [Ballpark::Delta](Ballpark.h.md#s-34d7bd78c7441116a02285ee)
 
@@ -14568,7 +14568,7 @@ Be::Time time
 
 **method** · `s-9afcd28af5b0c46b3878c8eb`
 
-<a href="../../../../../src/Ballpark.h#L877">Original source, line 877</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L877">Original source, line 877</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14618,7 +14618,7 @@ void DeltaVel(
 
 **parameter** · `s-07a41c8c2fe481931d273b49`
 
-<a href="../../../../../src/Ballpark.h#L878">Original source, line 878</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L878">Original source, line 878</a>
 
 Enclosing declaration: [Ballpark::DeltaVel](Ballpark.h.md#s-9afcd28af5b0c46b3878c8eb)
 
@@ -14646,7 +14646,7 @@ Vector3* vel
 
 **parameter** · `s-e202e68a82b9c20da3ba4083`
 
-<a href="../../../../../src/Ballpark.h#L879">Original source, line 879</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L879">Original source, line 879</a>
 
 Enclosing declaration: [Ballpark::DeltaVel](Ballpark.h.md#s-9afcd28af5b0c46b3878c8eb)
 
@@ -14674,7 +14674,7 @@ Be::Time time
 
 **method** · `s-c04ed173847d999aa9f9957d`
 
-<a href="../../../../../src/Ballpark.h#L882">Original source, line 882</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L882">Original source, line 882</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14708,7 +14708,7 @@ float GetUnitBase(
 
 **method** · `s-ed48faf4f8dc4f88f66e20c5`
 
-<a href="../../../../../src/Ballpark.h#L885">Original source, line 885</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L885">Original source, line 885</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14751,7 +14751,7 @@ void SetUnitBase(
 
 **parameter** · `s-65d4216597486a7f62d956ab`
 
-<a href="../../../../../src/Ballpark.h#L886">Original source, line 886</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L886">Original source, line 886</a>
 
 Enclosing declaration: [Ballpark::SetUnitBase](Ballpark.h.md#s-ed48faf4f8dc4f88f66e20c5)
 
@@ -14779,7 +14779,7 @@ float unit
 
 **method** · `s-ab050f5d490ba9cf3c5a62e4`
 
-<a href="../../../../../src/Ballpark.h#L889">Original source, line 889</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L889">Original source, line 889</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14826,7 +14826,7 @@ Vector3d* GetReferencePoint(Vector3d* out, Be::Time time) override;
 
 **parameter** · `s-fc15206b354f3cf416cc8409`
 
-<a href="../../../../../src/Ballpark.h#L889">Original source, line 889</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L889">Original source, line 889</a>
 
 Enclosing declaration: [Ballpark::GetReferencePoint](Ballpark.h.md#s-ab050f5d490ba9cf3c5a62e4)
 
@@ -14854,7 +14854,7 @@ Vector3d* out
 
 **parameter** · `s-504fdbec38f84236214cba7f`
 
-<a href="../../../../../src/Ballpark.h#L889">Original source, line 889</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L889">Original source, line 889</a>
 
 Enclosing declaration: [Ballpark::GetReferencePoint](Ballpark.h.md#s-ab050f5d490ba9cf3c5a62e4)
 
@@ -14882,7 +14882,7 @@ Be::Time time
 
 **method** · `s-8c2252c0c046ae41e5fbf9a2`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -14943,7 +14943,7 @@ void EntityWarpIn(const ID& srcId, double x, double y, double z, int warpFactor)
 
 **parameter** · `s-cf653c52884220b7002fa3e6`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark::EntityWarpIn](Ballpark.h.md#s-8c2252c0c046ae41e5fbf9a2)
 
@@ -14971,7 +14971,7 @@ const ID& srcId
 
 **parameter** · `s-98efdbd272ff948e853e273f`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark::EntityWarpIn](Ballpark.h.md#s-8c2252c0c046ae41e5fbf9a2)
 
@@ -14999,7 +14999,7 @@ double x
 
 **parameter** · `s-203ab700de57a480a4c9ed19`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark::EntityWarpIn](Ballpark.h.md#s-8c2252c0c046ae41e5fbf9a2)
 
@@ -15027,7 +15027,7 @@ double y
 
 **parameter** · `s-29ddef3ea21a93a8c6005b45`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark::EntityWarpIn](Ballpark.h.md#s-8c2252c0c046ae41e5fbf9a2)
 
@@ -15055,7 +15055,7 @@ double z
 
 **parameter** · `s-05f9cf1ec7984cb0fa03cb3f`
 
-<a href="../../../../../src/Ballpark.h#L891">Original source, line 891</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L891">Original source, line 891</a>
 
 Enclosing declaration: [Ballpark::EntityWarpIn](Ballpark.h.md#s-8c2252c0c046ae41e5fbf9a2)
 
@@ -15083,7 +15083,7 @@ int warpFactor
 
 **method** · `s-7e6c5e042fdc351cf9752a6c`
 
-<a href="../../../../../src/Ballpark.h#L893">Original source, line 893</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L893">Original source, line 893</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15120,7 +15120,7 @@ void AdjustTimes(Be::Time timeDelta);
 
 **parameter** · `s-d8be58b45d0a0163e72a5202`
 
-<a href="../../../../../src/Ballpark.h#L893">Original source, line 893</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L893">Original source, line 893</a>
 
 Enclosing declaration: [Ballpark::AdjustTimes](Ballpark.h.md#s-7e6c5e042fdc351cf9752a6c)
 
@@ -15148,7 +15148,7 @@ Be::Time timeDelta
 
 **method** · `s-5b00d84434968a78ab0208df`
 
-<a href="../../../../../src/Ballpark.h#L896">Original source, line 896</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L896">Original source, line 896</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15191,7 +15191,7 @@ void InsertInBox(Box *box,Partitionable *partitionable);
 
 **parameter** · `s-cc86f1c5bfc2e542b2209a1d`
 
-<a href="../../../../../src/Ballpark.h#L896">Original source, line 896</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L896">Original source, line 896</a>
 
 Enclosing declaration: [Ballpark::InsertInBox](Ballpark.h.md#s-5b00d84434968a78ab0208df)
 
@@ -15219,7 +15219,7 @@ Box *box
 
 **parameter** · `s-dd708a07e534c7577e7a75ba`
 
-<a href="../../../../../src/Ballpark.h#L896">Original source, line 896</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L896">Original source, line 896</a>
 
 Enclosing declaration: [Ballpark::InsertInBox](Ballpark.h.md#s-5b00d84434968a78ab0208df)
 
@@ -15247,7 +15247,7 @@ Partitionable *partitionable
 
 **method** · `s-0001b88017b887a9ec299ced`
 
-<a href="../../../../../src/Ballpark.h#L897">Original source, line 897</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L897">Original source, line 897</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15284,7 +15284,7 @@ void InsertInBoxes(Partitionable *Partitionable);
 
 **parameter** · `s-6bacc81be833bd09780e835a`
 
-<a href="../../../../../src/Ballpark.h#L897">Original source, line 897</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L897">Original source, line 897</a>
 
 Enclosing declaration: [Ballpark::InsertInBoxes](Ballpark.h.md#s-0001b88017b887a9ec299ced)
 
@@ -15312,7 +15312,7 @@ Partitionable *Partitionable
 
 **method** · `s-15548dc625f246be08640678`
 
-<a href="../../../../../src/Ballpark.h#L898">Original source, line 898</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L898">Original source, line 898</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15349,7 +15349,7 @@ void InsertBallInBoxes(Ball *ball);
 
 **parameter** · `s-098835027f130b980f2bebd4`
 
-<a href="../../../../../src/Ballpark.h#L898">Original source, line 898</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L898">Original source, line 898</a>
 
 Enclosing declaration: [Ballpark::InsertBallInBoxes](Ballpark.h.md#s-15548dc625f246be08640678)
 
@@ -15377,7 +15377,7 @@ Ball *ball
 
 **method** · `s-43c07a399ae78d8f9d34eb02`
 
-<a href="../../../../../src/Ballpark.h#L899">Original source, line 899</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L899">Original source, line 899</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15414,7 +15414,7 @@ void InsertStaticCollidableInBoxes(StaticCollidable* collidable);
 
 **parameter** · `s-2c7b9e7c1fd8b5bde0bd6512`
 
-<a href="../../../../../src/Ballpark.h#L899">Original source, line 899</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L899">Original source, line 899</a>
 
 Enclosing declaration: [Ballpark::InsertStaticCollidableInBoxes](Ballpark.h.md#s-43c07a399ae78d8f9d34eb02)
 
@@ -15442,7 +15442,7 @@ StaticCollidable* collidable
 
 **method** · `s-66ab1d14b720bec5d85ac7dc`
 
-<a href="../../../../../src/Ballpark.h#L900">Original source, line 900</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L900">Original source, line 900</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15485,7 +15485,7 @@ void IncreaseInteractiveCnt(Partitionable *p, long inBubble);
 
 **parameter** · `s-22d5000b813f35e6ed6a6397`
 
-<a href="../../../../../src/Ballpark.h#L900">Original source, line 900</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L900">Original source, line 900</a>
 
 Enclosing declaration: [Ballpark::IncreaseInteractiveCnt](Ballpark.h.md#s-66ab1d14b720bec5d85ac7dc)
 
@@ -15513,7 +15513,7 @@ Partitionable *p
 
 **parameter** · `s-6b5235da68de960b8efaf395`
 
-<a href="../../../../../src/Ballpark.h#L900">Original source, line 900</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L900">Original source, line 900</a>
 
 Enclosing declaration: [Ballpark::IncreaseInteractiveCnt](Ballpark.h.md#s-66ab1d14b720bec5d85ac7dc)
 
@@ -15541,7 +15541,7 @@ long inBubble
 
 **method** · `s-fa14f078841303da0df1e053`
 
-<a href="../../../../../src/Ballpark.h#L901">Original source, line 901</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L901">Original source, line 901</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15584,7 +15584,7 @@ void DecreaseInteractiveCnt(Partitionable *p, long inBubble);
 
 **parameter** · `s-6653d3eff9e5c7d985b5e11b`
 
-<a href="../../../../../src/Ballpark.h#L901">Original source, line 901</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L901">Original source, line 901</a>
 
 Enclosing declaration: [Ballpark::DecreaseInteractiveCnt](Ballpark.h.md#s-fa14f078841303da0df1e053)
 
@@ -15612,7 +15612,7 @@ Partitionable *p
 
 **parameter** · `s-2b9949aac45de70167f28256`
 
-<a href="../../../../../src/Ballpark.h#L901">Original source, line 901</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L901">Original source, line 901</a>
 
 Enclosing declaration: [Ballpark::DecreaseInteractiveCnt](Ballpark.h.md#s-fa14f078841303da0df1e053)
 
@@ -15640,7 +15640,7 @@ long inBubble
 
 **method** · `s-a8c625a874b8433254839f0c`
 
-<a href="../../../../../src/Ballpark.h#L902">Original source, line 902</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L902">Original source, line 902</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15689,7 +15689,7 @@ void UpdateInteractiveCnt(Partitionable *p, long oldBubble, long newBubble);
 
 **parameter** · `s-ce73196d879562105b67ae69`
 
-<a href="../../../../../src/Ballpark.h#L902">Original source, line 902</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L902">Original source, line 902</a>
 
 Enclosing declaration: [Ballpark::UpdateInteractiveCnt](Ballpark.h.md#s-a8c625a874b8433254839f0c)
 
@@ -15717,7 +15717,7 @@ Partitionable *p
 
 **parameter** · `s-68074f8846d43626bd1f6d03`
 
-<a href="../../../../../src/Ballpark.h#L902">Original source, line 902</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L902">Original source, line 902</a>
 
 Enclosing declaration: [Ballpark::UpdateInteractiveCnt](Ballpark.h.md#s-a8c625a874b8433254839f0c)
 
@@ -15745,7 +15745,7 @@ long oldBubble
 
 **parameter** · `s-ad4d7ef9a449778e33598e9a`
 
-<a href="../../../../../src/Ballpark.h#L902">Original source, line 902</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L902">Original source, line 902</a>
 
 Enclosing declaration: [Ballpark::UpdateInteractiveCnt](Ballpark.h.md#s-a8c625a874b8433254839f0c)
 
@@ -15773,7 +15773,7 @@ long newBubble
 
 **method** · `s-9f24dd1580e1788b46d5a044`
 
-<a href="../../../../../src/Ballpark.h#L903">Original source, line 903</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L903">Original source, line 903</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15816,7 +15816,7 @@ void AddKeepAliveBall(PyObject *ballId, long inBubble);
 
 **parameter** · `s-8cab675d82badd898fa5b949`
 
-<a href="../../../../../src/Ballpark.h#L903">Original source, line 903</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L903">Original source, line 903</a>
 
 Enclosing declaration: [Ballpark::AddKeepAliveBall](Ballpark.h.md#s-9f24dd1580e1788b46d5a044)
 
@@ -15844,7 +15844,7 @@ PyObject *ballId
 
 **parameter** · `s-6fb944905ed017715fb3f53a`
 
-<a href="../../../../../src/Ballpark.h#L903">Original source, line 903</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L903">Original source, line 903</a>
 
 Enclosing declaration: [Ballpark::AddKeepAliveBall](Ballpark.h.md#s-9f24dd1580e1788b46d5a044)
 
@@ -15872,7 +15872,7 @@ long inBubble
 
 **method** · `s-71b65b1e6d49fef687f21844`
 
-<a href="../../../../../src/Ballpark.h#L904">Original source, line 904</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L904">Original source, line 904</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -15915,7 +15915,7 @@ void RemoveKeepAliveBall(PyObject *ballId, long inBubble);
 
 **parameter** · `s-d37ef2bb65f7f74eb4cbe067`
 
-<a href="../../../../../src/Ballpark.h#L904">Original source, line 904</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L904">Original source, line 904</a>
 
 Enclosing declaration: [Ballpark::RemoveKeepAliveBall](Ballpark.h.md#s-71b65b1e6d49fef687f21844)
 
@@ -15943,7 +15943,7 @@ PyObject *ballId
 
 **parameter** · `s-c5d73e4a7c1b5e5aa391217f`
 
-<a href="../../../../../src/Ballpark.h#L904">Original source, line 904</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L904">Original source, line 904</a>
 
 Enclosing declaration: [Ballpark::RemoveKeepAliveBall](Ballpark.h.md#s-71b65b1e6d49fef687f21844)
 
@@ -15971,7 +15971,7 @@ long inBubble
 
 **method** · `s-741f11f621c0049400a286d4`
 
-<a href="../../../../../src/Ballpark.h#L905">Original source, line 905</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L905">Original source, line 905</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16020,7 +16020,7 @@ void UpdateKeepAliveBalls(Partitionable *p, long oldBubble, long newBubble);
 
 **parameter** · `s-3f031e3148c6747415294548`
 
-<a href="../../../../../src/Ballpark.h#L905">Original source, line 905</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L905">Original source, line 905</a>
 
 Enclosing declaration: [Ballpark::UpdateKeepAliveBalls](Ballpark.h.md#s-741f11f621c0049400a286d4)
 
@@ -16048,7 +16048,7 @@ Partitionable *p
 
 **parameter** · `s-6a84cccd3d1dd237ae7a5a5a`
 
-<a href="../../../../../src/Ballpark.h#L905">Original source, line 905</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L905">Original source, line 905</a>
 
 Enclosing declaration: [Ballpark::UpdateKeepAliveBalls](Ballpark.h.md#s-741f11f621c0049400a286d4)
 
@@ -16076,7 +16076,7 @@ long oldBubble
 
 **parameter** · `s-9b4a266c1237b4c7cb6d4d1d`
 
-<a href="../../../../../src/Ballpark.h#L905">Original source, line 905</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L905">Original source, line 905</a>
 
 Enclosing declaration: [Ballpark::UpdateKeepAliveBalls](Ballpark.h.md#s-741f11f621c0049400a286d4)
 
@@ -16104,7 +16104,7 @@ long newBubble
 
 **method** · `s-f5cfd23ded3358acd79d21fa`
 
-<a href="../../../../../src/Ballpark.h#L906">Original source, line 906</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L906">Original source, line 906</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16141,7 +16141,7 @@ bool TrollReady(Ball *ball);
 
 **parameter** · `s-a4a2a03fd0986f2610836716`
 
-<a href="../../../../../src/Ballpark.h#L906">Original source, line 906</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L906">Original source, line 906</a>
 
 Enclosing declaration: [Ballpark::TrollReady](Ballpark.h.md#s-f5cfd23ded3358acd79d21fa)
 
@@ -16169,7 +16169,7 @@ Ball *ball
 
 **method** · `s-062238d31cca535fbc83e197`
 
-<a href="../../../../../src/Ballpark.h#L907">Original source, line 907</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L907">Original source, line 907</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16206,7 +16206,7 @@ void PetrifyTroll(Ball *ball);
 
 **parameter** · `s-525051b5e949cc4faeb18329`
 
-<a href="../../../../../src/Ballpark.h#L907">Original source, line 907</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L907">Original source, line 907</a>
 
 Enclosing declaration: [Ballpark::PetrifyTroll](Ballpark.h.md#s-062238d31cca535fbc83e197)
 
@@ -16234,7 +16234,7 @@ Ball *ball
 
 **method** · `s-59a5f6bce7eb7336e3fe1fc2`
 
-<a href="../../../../../src/Ballpark.h#L908">Original source, line 908</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L908">Original source, line 908</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16277,7 +16277,7 @@ void CapAcceleration(const Ball *ball, Vector3d& a);
 
 **parameter** · `s-d4ee5dbf2269f04637ffac39`
 
-<a href="../../../../../src/Ballpark.h#L908">Original source, line 908</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L908">Original source, line 908</a>
 
 Enclosing declaration: [Ballpark::CapAcceleration](Ballpark.h.md#s-59a5f6bce7eb7336e3fe1fc2)
 
@@ -16305,7 +16305,7 @@ const Ball *ball
 
 **parameter** · `s-c296dbd9b20dd129e793e996`
 
-<a href="../../../../../src/Ballpark.h#L908">Original source, line 908</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L908">Original source, line 908</a>
 
 Enclosing declaration: [Ballpark::CapAcceleration](Ballpark.h.md#s-59a5f6bce7eb7336e3fe1fc2)
 
@@ -16333,7 +16333,7 @@ Vector3d& a
 
 **method** · `s-ca7948209b1f9e9a4f0a51ec`
 
-<a href="../../../../../src/Ballpark.h#L909">Original source, line 909</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L909">Original source, line 909</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16370,7 +16370,7 @@ void SetBallTimeFactor(Ball *ball);
 
 **parameter** · `s-bcc7dc0d12b7c14022e594c3`
 
-<a href="../../../../../src/Ballpark.h#L909">Original source, line 909</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L909">Original source, line 909</a>
 
 Enclosing declaration: [Ballpark::SetBallTimeFactor](Ballpark.h.md#s-ca7948209b1f9e9a4f0a51ec)
 
@@ -16398,7 +16398,7 @@ Ball *ball
 
 **method** · `s-386e1528f2c13346c11b8959`
 
-<a href="../../../../../src/Ballpark.h#L910">Original source, line 910</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L910">Original source, line 910</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16435,7 +16435,7 @@ ID GetIDForCollisionObject(ID objectId);
 
 **parameter** · `s-890f5946cecfe79b7c817144`
 
-<a href="../../../../../src/Ballpark.h#L910">Original source, line 910</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L910">Original source, line 910</a>
 
 Enclosing declaration: [Ballpark::GetIDForCollisionObject](Ballpark.h.md#s-386e1528f2c13346c11b8959)
 
@@ -16463,7 +16463,7 @@ ID objectId
 
 **method** · `s-38763f982607b6d6120106f1`
 
-<a href="../../../../../src/Ballpark.h#L912">Original source, line 912</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L912">Original source, line 912</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16492,7 +16492,7 @@ void CopyBubbles();
 
 **method** · `s-dd59d4573cc7e45e6257599e`
 
-<a href="../../../../../src/Ballpark.h#L913">Original source, line 913</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L913">Original source, line 913</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16521,7 +16521,7 @@ void ResolveBubbleConflicts();
 
 **method** · `s-944a89bf7ffe94d93f34c5c9`
 
-<a href="../../../../../src/Ballpark.h#L914">Original source, line 914</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L914">Original source, line 914</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16558,7 +16558,7 @@ void AddToBubble(Partitionable *partitionable);
 
 **parameter** · `s-fcdcbdc3405a4ddaad60cc2f`
 
-<a href="../../../../../src/Ballpark.h#L914">Original source, line 914</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L914">Original source, line 914</a>
 
 Enclosing declaration: [Ballpark::AddToBubble](Ballpark.h.md#s-944a89bf7ffe94d93f34c5c9)
 
@@ -16586,7 +16586,7 @@ Partitionable *partitionable
 
 **method** · `s-9c115a9c2edc4f1ab999d8c1`
 
-<a href="../../../../../src/Ballpark.h#L915">Original source, line 915</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L915">Original source, line 915</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16623,7 +16623,7 @@ void StopAllFollowers(Ball *ball);
 
 **parameter** · `s-57239402b8caac93e52ce906`
 
-<a href="../../../../../src/Ballpark.h#L915">Original source, line 915</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L915">Original source, line 915</a>
 
 Enclosing declaration: [Ballpark::StopAllFollowers](Ballpark.h.md#s-9c115a9c2edc4f1ab999d8c1)
 
@@ -16651,7 +16651,7 @@ Ball *ball
 
 **method** · `s-4e0511d0b6b11bf91d48f85c`
 
-<a href="../../../../../src/Ballpark.h#L916">Original source, line 916</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L916">Original source, line 916</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16688,7 +16688,7 @@ void DeleteBallFromBoxes(Ball *b);
 
 **parameter** · `s-ff1458f37d11c7da4fdbfac1`
 
-<a href="../../../../../src/Ballpark.h#L916">Original source, line 916</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L916">Original source, line 916</a>
 
 Enclosing declaration: [Ballpark::DeleteBallFromBoxes](Ballpark.h.md#s-4e0511d0b6b11bf91d48f85c)
 
@@ -16716,7 +16716,7 @@ Ball *b
 
 **method** · `s-5a773a650452e85f250b296e`
 
-<a href="../../../../../src/Ballpark.h#L917">Original source, line 917</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L917">Original source, line 917</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16753,7 +16753,7 @@ double GetMaxRadius(double);
 
 **parameter** · `s-4b6b8754c7e21754b14967bc`
 
-<a href="../../../../../src/Ballpark.h#L917">Original source, line 917</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L917">Original source, line 917</a>
 
 Enclosing declaration: [Ballpark::GetMaxRadius](Ballpark.h.md#s-5a773a650452e85f250b296e)
 
@@ -16781,7 +16781,7 @@ double
 
 **method** · `s-932e7a555a3db34e0776f319`
 
-<a href="../../../../../src/Ballpark.h#L918">Original source, line 918</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L918">Original source, line 918</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16810,7 +16810,7 @@ void HandleProximities();
 
 **method** · `s-6a80e717e459dfa1724e2b20`
 
-<a href="../../../../../src/Ballpark.h#L919">Original source, line 919</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L919">Original source, line 919</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16843,7 +16843,7 @@ void BringOutTheDeads();
 
 **method** · `s-062acf85b205f37ab81941b9`
 
-<a href="../../../../../src/Ballpark.h#L920">Original source, line 920</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L920">Original source, line 920</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16876,7 +16876,7 @@ void BringOutDeadBalls();
 
 **method** · `s-ad2714930e2030e8bfdbbbe5`
 
-<a href="../../../../../src/Ballpark.h#L921">Original source, line 921</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L921">Original source, line 921</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16905,7 +16905,7 @@ void BringOutDeadCapsules();
 
 **method** · `s-ffea29d181ddfff3dd6b0f27`
 
-<a href="../../../../../src/Ballpark.h#L923">Original source, line 923</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L923">Original source, line 923</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16938,7 +16938,7 @@ ClientBall *GetEgo();
 
 **method** · `s-d0d8140088a5426091ea82c1`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -16999,7 +16999,7 @@ double WarpDistance(Ball *b,Vector3d& p, Vector3d& v,double t,bool interpolating
 
 **parameter** · `s-36b58ce0fb539142064c70ea`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark::WarpDistance](Ballpark.h.md#s-d0d8140088a5426091ea82c1)
 
@@ -17027,7 +17027,7 @@ Ball *b
 
 **parameter** · `s-d6ec4202e271cfb69781b4bb`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark::WarpDistance](Ballpark.h.md#s-d0d8140088a5426091ea82c1)
 
@@ -17055,7 +17055,7 @@ Vector3d& p
 
 **parameter** · `s-7fe25de4d008fef94b7cd773`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark::WarpDistance](Ballpark.h.md#s-d0d8140088a5426091ea82c1)
 
@@ -17083,7 +17083,7 @@ Vector3d& v
 
 **parameter** · `s-0b93cf8a33d8be8458df842f`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark::WarpDistance](Ballpark.h.md#s-d0d8140088a5426091ea82c1)
 
@@ -17111,7 +17111,7 @@ double t
 
 **parameter** · `s-f7f5880c96b2cf7da5bda89f`
 
-<a href="../../../../../src/Ballpark.h#L924">Original source, line 924</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L924">Original source, line 924</a>
 
 Enclosing declaration: [Ballpark::WarpDistance](Ballpark.h.md#s-d0d8140088a5426091ea82c1)
 
@@ -17140,7 +17140,7 @@ bool interpolating=false
 
 **method** · `s-7c44cc40fb82caa4cc1ec7b5`
 
-<a href="../../../../../src/Ballpark.h#L925">Original source, line 925</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L925">Original source, line 925</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -17249,7 +17249,7 @@ void SetupWarpConstants(
 
 **parameter** · `s-d16e85c7b8785d2d0e83d008`
 
-<a href="../../../../../src/Ballpark.h#L926">Original source, line 926</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L926">Original source, line 926</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17277,7 +17277,7 @@ double warpFactor
 
 **parameter** · `s-4148c1eccb42a59190db25f7`
 
-<a href="../../../../../src/Ballpark.h#L927">Original source, line 927</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L927">Original source, line 927</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17305,7 +17305,7 @@ double warpDistance
 
 **parameter** · `s-85c1d60b63cef07ade42476f`
 
-<a href="../../../../../src/Ballpark.h#L928">Original source, line 928</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L928">Original source, line 928</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17333,7 +17333,7 @@ double &accelDuration
 
 **parameter** · `s-7516791d53a86bcd6c28465c`
 
-<a href="../../../../../src/Ballpark.h#L929">Original source, line 929</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L929">Original source, line 929</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17361,7 +17361,7 @@ double &cruiseDuration
 
 **parameter** · `s-4deabbcf878362e74dda32a7`
 
-<a href="../../../../../src/Ballpark.h#L930">Original source, line 930</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L930">Original source, line 930</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17389,7 +17389,7 @@ double &decelDuration
 
 **parameter** · `s-4514160ddcce3fa00283427c`
 
-<a href="../../../../../src/Ballpark.h#L931">Original source, line 931</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L931">Original source, line 931</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17417,7 +17417,7 @@ double &accelDistance
 
 **parameter** · `s-8866031a277503b16583182a`
 
-<a href="../../../../../src/Ballpark.h#L932">Original source, line 932</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L932">Original source, line 932</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17445,7 +17445,7 @@ double &cruiseDistance
 
 **parameter** · `s-5ae815f6e51cc1dc06be2f95`
 
-<a href="../../../../../src/Ballpark.h#L933">Original source, line 933</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L933">Original source, line 933</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17473,7 +17473,7 @@ double &decelDistance
 
 **parameter** · `s-f6860b058b8ba9f7e27e07a0`
 
-<a href="../../../../../src/Ballpark.h#L934">Original source, line 934</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L934">Original source, line 934</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17501,7 +17501,7 @@ double &accelRate
 
 **parameter** · `s-5542bc9465aee8465202eb18`
 
-<a href="../../../../../src/Ballpark.h#L935">Original source, line 935</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L935">Original source, line 935</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17529,7 +17529,7 @@ double &decelRate
 
 **parameter** · `s-c03462cb71dff5d050b04477`
 
-<a href="../../../../../src/Ballpark.h#L936">Original source, line 936</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L936">Original source, line 936</a>
 
 Enclosing declaration: [Ballpark::SetupWarpConstants](Ballpark.h.md#s-7c44cc40fb82caa4cc1ec7b5)
 
@@ -17557,7 +17557,7 @@ double &warpSpeed
 
 **method** · `s-387f173e5b9e741290470b10`
 
-<a href="../../../../../src/Ballpark.h#L938">Original source, line 938</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L938">Original source, line 938</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -17606,7 +17606,7 @@ bool BallIsValidForIteration(ID ballID, Ball*& ball, const Ball* refBall);
 
 **parameter** · `s-696379e0ab893447c7357c3e`
 
-<a href="../../../../../src/Ballpark.h#L938">Original source, line 938</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L938">Original source, line 938</a>
 
 Enclosing declaration: [Ballpark::BallIsValidForIteration](Ballpark.h.md#s-387f173e5b9e741290470b10)
 
@@ -17634,7 +17634,7 @@ ID ballID
 
 **parameter** · `s-1ed4a07b8a5b29e248604b40`
 
-<a href="../../../../../src/Ballpark.h#L938">Original source, line 938</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L938">Original source, line 938</a>
 
 Enclosing declaration: [Ballpark::BallIsValidForIteration](Ballpark.h.md#s-387f173e5b9e741290470b10)
 
@@ -17662,7 +17662,7 @@ Ball*& ball
 
 **parameter** · `s-a20436deea48798018c58fa4`
 
-<a href="../../../../../src/Ballpark.h#L938">Original source, line 938</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L938">Original source, line 938</a>
 
 Enclosing declaration: [Ballpark::BallIsValidForIteration](Ballpark.h.md#s-387f173e5b9e741290470b10)
 
@@ -17690,7 +17690,7 @@ const Ball* refBall
 
 **method** · `s-7775e8ddd3b4f0c92609e3b7`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -17757,7 +17757,7 @@ int GetNextValidBallInBubble(PyObject* theBubble, Py_ssize_t& pos, PyObject*& ke
 
 **parameter** · `s-2bb9f9d26223bff057321eb3`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17785,7 +17785,7 @@ PyObject* theBubble
 
 **parameter** · `s-6eaf10430a74f1c67d8a307b`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17813,7 +17813,7 @@ Py_ssize_t& pos
 
 **parameter** · `s-a1ab85f0d44bef42477b522a`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17841,7 +17841,7 @@ PyObject*& key
 
 **parameter** · `s-2acc3291e9f5ba9d971dc530`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17869,7 +17869,7 @@ PyObject*& value
 
 **parameter** · `s-be3e440b8a04ce0cef23f09e`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17897,7 +17897,7 @@ Ball*& otherBall
 
 **parameter** · `s-86e2f6c8073845d5d0574028`
 
-<a href="../../../../../src/Ballpark.h#L939">Original source, line 939</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L939">Original source, line 939</a>
 
 Enclosing declaration: [Ballpark::GetNextValidBallInBubble](Ballpark.h.md#s-7775e8ddd3b4f0c92609e3b7)
 
@@ -17925,7 +17925,7 @@ const Ball* refBall
 
 **method** · `s-844c95fcaab97a60fc176bdf`
 
-<a href="../../../../../src/Ballpark.h#L940">Original source, line 940</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L940">Original source, line 940</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -17962,7 +17962,7 @@ PyObject* GetActiveBubbleForBall(const Ball* ball);
 
 **parameter** · `s-91e33cec608d990de2590d57`
 
-<a href="../../../../../src/Ballpark.h#L940">Original source, line 940</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L940">Original source, line 940</a>
 
 Enclosing declaration: [Ballpark::GetActiveBubbleForBall](Ballpark.h.md#s-844c95fcaab97a60fc176bdf)
 
@@ -17990,7 +17990,7 @@ const Ball* ball
 
 **method** · `s-1385984ddc5a2c6864501a4c`
 
-<a href="../../../../../src/Ballpark.h#L941">Original source, line 941</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L941">Original source, line 941</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18033,7 +18033,7 @@ PyObject* GetBallIdsInRange(PyObject* args, bool includeDist);
 
 **parameter** · `s-0e4166929abc18f7cf29fb24`
 
-<a href="../../../../../src/Ballpark.h#L941">Original source, line 941</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L941">Original source, line 941</a>
 
 Enclosing declaration: [Ballpark::GetBallIdsInRange](Ballpark.h.md#s-1385984ddc5a2c6864501a4c)
 
@@ -18061,7 +18061,7 @@ PyObject* args
 
 **parameter** · `s-80118e57f1f5baf91813da80`
 
-<a href="../../../../../src/Ballpark.h#L941">Original source, line 941</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L941">Original source, line 941</a>
 
 Enclosing declaration: [Ballpark::GetBallIdsInRange](Ballpark.h.md#s-1385984ddc5a2c6864501a4c)
 
@@ -18089,7 +18089,7 @@ bool includeDist
 
 **method** · `s-9256f8efe93cc010c8fde81a`
 
-<a href="../../../../../src/Ballpark.h#L942">Original source, line 942</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L942">Original source, line 942</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18126,7 +18126,7 @@ PyObject* GetBallIdsInRangeOfTriangle(PyObject* args);
 
 **parameter** · `s-984204f6d47c74e6926c5eac`
 
-<a href="../../../../../src/Ballpark.h#L942">Original source, line 942</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L942">Original source, line 942</a>
 
 Enclosing declaration: [Ballpark::GetBallIdsInRangeOfTriangle](Ballpark.h.md#s-9256f8efe93cc010c8fde81a)
 
@@ -18154,7 +18154,7 @@ PyObject* args
 
 **method** · `s-34da0698ef1f0277b709aa89`
 
-<a href="../../../../../src/Ballpark.h#L943">Original source, line 943</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L943">Original source, line 943</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18191,7 +18191,7 @@ PyObject* GetBallIdsInCone(PyObject* args);
 
 **parameter** · `s-6b5d775ac3c073313b86692e`
 
-<a href="../../../../../src/Ballpark.h#L943">Original source, line 943</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L943">Original source, line 943</a>
 
 Enclosing declaration: [Ballpark::GetBallIdsInCone](Ballpark.h.md#s-34da0698ef1f0277b709aa89)
 
@@ -18219,7 +18219,7 @@ PyObject* args
 
 **method** · `s-d13fcc0f951df15b5255bdc6`
 
-<a href="../../../../../src/Ballpark.h#L944">Original source, line 944</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L944">Original source, line 944</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18256,7 +18256,7 @@ PyObject* GetBallIdsInCapsule(PyObject* args);
 
 **parameter** · `s-a11f4ddc9b2a4ff290c3c89d`
 
-<a href="../../../../../src/Ballpark.h#L944">Original source, line 944</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L944">Original source, line 944</a>
 
 Enclosing declaration: [Ballpark::GetBallIdsInCapsule](Ballpark.h.md#s-d13fcc0f951df15b5255bdc6)
 
@@ -18284,7 +18284,7 @@ PyObject* args
 
 **method** · `s-a35b584490d19a047c8f2d5c`
 
-<a href="../../../../../src/Ballpark.h#L946">Original source, line 946</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L946">Original source, line 946</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18321,7 +18321,7 @@ void Gradient(Ball* b);
 
 **parameter** · `s-17ccf6483b87131588116150`
 
-<a href="../../../../../src/Ballpark.h#L946">Original source, line 946</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L946">Original source, line 946</a>
 
 Enclosing declaration: [Ballpark::Gradient](Ballpark.h.md#s-a35b584490d19a047c8f2d5c)
 
@@ -18349,7 +18349,7 @@ Ball* b
 
 **method** · `s-e7a4621683251cccbe19a262`
 
-<a href="../../../../../src/Ballpark.h#L947">Original source, line 947</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L947">Original source, line 947</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18398,7 +18398,7 @@ void Potential(Ball *me, Ball *other, int recurionsDepth = 0);
 
 **parameter** · `s-12f5df439bd4e72adc821ba9`
 
-<a href="../../../../../src/Ballpark.h#L947">Original source, line 947</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L947">Original source, line 947</a>
 
 Enclosing declaration: [Ballpark::Potential](Ballpark.h.md#s-e7a4621683251cccbe19a262)
 
@@ -18426,7 +18426,7 @@ Ball *me
 
 **parameter** · `s-e7fd4115d5aeb8086e4ce0e3`
 
-<a href="../../../../../src/Ballpark.h#L947">Original source, line 947</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L947">Original source, line 947</a>
 
 Enclosing declaration: [Ballpark::Potential](Ballpark.h.md#s-e7a4621683251cccbe19a262)
 
@@ -18454,7 +18454,7 @@ Ball *other
 
 **parameter** · `s-1231e5d3181a38b6a29f25dc`
 
-<a href="../../../../../src/Ballpark.h#L947">Original source, line 947</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L947">Original source, line 947</a>
 
 Enclosing declaration: [Ballpark::Potential](Ballpark.h.md#s-e7a4621683251cccbe19a262)
 
@@ -18483,7 +18483,7 @@ int recurionsDepth = 0
 
 **method** · `s-b36faa960c007c226432005a`
 
-<a href="../../../../../src/Ballpark.h#L948">Original source, line 948</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L948">Original source, line 948</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18512,7 +18512,7 @@ void CalculateIterativeCollisionResponses();
 
 **field** · `s-2ac844f586d27f30d130d056`
 
-<a href="../../../../../src/Ballpark.h#L951">Original source, line 951</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L951">Original source, line 951</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18545,7 +18545,7 @@ std::unordered_map<ID, CollisionBallProperties> mCollisionLocations;
 
 **field** · `s-61acce2a9c4a903c555ed414`
 
-<a href="../../../../../src/Ballpark.h#L954">Original source, line 954</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L954">Original source, line 954</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18578,7 +18578,7 @@ std::unordered_map<ID, VectorOfBalls> mPotentialCollisionBalls;
 
 **field** · `s-5d13913b8a3a62dc25fba544`
 
-<a href="../../../../../src/Ballpark.h#L955">Original source, line 955</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L955">Original source, line 955</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18607,7 +18607,7 @@ std::unordered_map<ID, VectorOfStaticCollidables> mPotentialCollidables;
 
 **method** · `s-e93089dbf59adacf3f6b991c`
 
-<a href="../../../../../src/Ballpark.h#L967">Original source, line 967</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L967">Original source, line 967</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18702,7 +18702,7 @@ void GetNextCollisionStatic(CollisionBallProperties& ballProp, CollisionItem& co
 
 **parameter** · `s-ec499cc5c1c6a11da1af0ce0`
 
-<a href="../../../../../src/Ballpark.h#L967">Original source, line 967</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L967">Original source, line 967</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionStatic](Ballpark.h.md#s-e93089dbf59adacf3f6b991c)
 
@@ -18730,7 +18730,7 @@ CollisionBallProperties& ballProp
 
 **parameter** · `s-d17c271093da233193252e72`
 
-<a href="../../../../../src/Ballpark.h#L967">Original source, line 967</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L967">Original source, line 967</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionStatic](Ballpark.h.md#s-e93089dbf59adacf3f6b991c)
 
@@ -18758,7 +18758,7 @@ CollisionItem& collisionItem
 
 **parameter** · `s-2a47a2ea5e8b4190f91c61c5`
 
-<a href="../../../../../src/Ballpark.h#L967">Original source, line 967</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L967">Original source, line 967</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionStatic](Ballpark.h.md#s-e93089dbf59adacf3f6b991c)
 
@@ -18786,7 +18786,7 @@ VectorOfBalls& balls
 
 **parameter** · `s-0064a0194de134195ccc6394`
 
-<a href="../../../../../src/Ballpark.h#L967">Original source, line 967</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L967">Original source, line 967</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionStatic](Ballpark.h.md#s-e93089dbf59adacf3f6b991c)
 
@@ -18814,7 +18814,7 @@ VectorOfStaticCollidables& collidables
 
 **method** · `s-447e315607fe25c702458bb3`
 
-<a href="../../../../../src/Ballpark.h#L979">Original source, line 979</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L979">Original source, line 979</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -18909,7 +18909,7 @@ void GetNextCollisionFree(CollisionBallProperties& ballProp, CollisionItem& coll
 
 **parameter** · `s-0e7af30ef124dc269f474295`
 
-<a href="../../../../../src/Ballpark.h#L979">Original source, line 979</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L979">Original source, line 979</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionFree](Ballpark.h.md#s-447e315607fe25c702458bb3)
 
@@ -18937,7 +18937,7 @@ CollisionBallProperties& ballProp
 
 **parameter** · `s-3e61437270d44e82b800107b`
 
-<a href="../../../../../src/Ballpark.h#L979">Original source, line 979</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L979">Original source, line 979</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionFree](Ballpark.h.md#s-447e315607fe25c702458bb3)
 
@@ -18965,7 +18965,7 @@ CollisionItem& collisionItem
 
 **parameter** · `s-d04d8ee403dad6d165ca6dfd`
 
-<a href="../../../../../src/Ballpark.h#L979">Original source, line 979</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L979">Original source, line 979</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionFree](Ballpark.h.md#s-447e315607fe25c702458bb3)
 
@@ -18993,7 +18993,7 @@ VectorOfBalls& balls
 
 **parameter** · `s-a4a69b1e8caf3c2d166d7eca`
 
-<a href="../../../../../src/Ballpark.h#L979">Original source, line 979</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L979">Original source, line 979</a>
 
 Enclosing declaration: [Ballpark::GetNextCollisionFree](Ballpark.h.md#s-447e315607fe25c702458bb3)
 
@@ -19021,7 +19021,7 @@ size_t collision_iteration
 
 **method** · `s-a55ac62e10819a9b1da88f6d`
 
-<a href="../../../../../src/Ballpark.h#L993">Original source, line 993</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L993">Original source, line 993</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19118,7 +19118,7 @@ Vector3d ApproximateEllipsePointOfImpact(Ball* ball, BallLocation& ballLoc, cons
 
 **parameter** · `s-7fa98669c41dcb4606c92bd9`
 
-<a href="../../../../../src/Ballpark.h#L993">Original source, line 993</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L993">Original source, line 993</a>
 
 Enclosing declaration: [Ballpark::ApproximateEllipsePointOfImpact](Ballpark.h.md#s-a55ac62e10819a9b1da88f6d)
 
@@ -19146,7 +19146,7 @@ Ball* ball
 
 **parameter** · `s-a8f215901d2a914f8a9b4fb9`
 
-<a href="../../../../../src/Ballpark.h#L993">Original source, line 993</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L993">Original source, line 993</a>
 
 Enclosing declaration: [Ballpark::ApproximateEllipsePointOfImpact](Ballpark.h.md#s-a55ac62e10819a9b1da88f6d)
 
@@ -19174,7 +19174,7 @@ BallLocation& ballLoc
 
 **parameter** · `s-03e985a7c13cb0d132ad26a1`
 
-<a href="../../../../../src/Ballpark.h#L993">Original source, line 993</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L993">Original source, line 993</a>
 
 Enclosing declaration: [Ballpark::ApproximateEllipsePointOfImpact](Ballpark.h.md#s-a55ac62e10819a9b1da88f6d)
 
@@ -19202,7 +19202,7 @@ const CollisionItem& collision
 
 **method** · `s-9cf2dd37a006d0e5a5fee668`
 
-<a href="../../../../../src/Ballpark.h#L1004">Original source, line 1004</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1004">Original source, line 1004</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19281,7 +19281,7 @@ void CalculateCollisionImpactStatic(CollisionBallProperties& ballProp, Collision
 
 **parameter** · `s-982be3bb51c3c176b42a6528`
 
-<a href="../../../../../src/Ballpark.h#L1004">Original source, line 1004</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1004">Original source, line 1004</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionImpactStatic](Ballpark.h.md#s-9cf2dd37a006d0e5a5fee668)
 
@@ -19309,7 +19309,7 @@ CollisionBallProperties& ballProp
 
 **parameter** · `s-d8990957a3924cf290b7b9ea`
 
-<a href="../../../../../src/Ballpark.h#L1004">Original source, line 1004</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1004">Original source, line 1004</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionImpactStatic](Ballpark.h.md#s-9cf2dd37a006d0e5a5fee668)
 
@@ -19337,7 +19337,7 @@ CollisionItem& collision
 
 **method** · `s-55958be152ac864f43387ecd`
 
-<a href="../../../../../src/Ballpark.h#L1018">Original source, line 1018</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1018">Original source, line 1018</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19434,7 +19434,7 @@ CollisionItem CalculateCollisionImpactFree(CollisionBallProperties& ballProp, Co
 
 **parameter** · `s-774fd5b2cedc7571c96190ec`
 
-<a href="../../../../../src/Ballpark.h#L1018">Original source, line 1018</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1018">Original source, line 1018</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionImpactFree](Ballpark.h.md#s-55958be152ac864f43387ecd)
 
@@ -19462,7 +19462,7 @@ CollisionBallProperties& ballProp
 
 **parameter** · `s-87b9a6f8af43d5dedc29de76`
 
-<a href="../../../../../src/Ballpark.h#L1018">Original source, line 1018</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1018">Original source, line 1018</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionImpactFree](Ballpark.h.md#s-55958be152ac864f43387ecd)
 
@@ -19490,7 +19490,7 @@ CollisionBallProperties& otherProp
 
 **parameter** · `s-d6ac34895979ed38dc8bc1f3`
 
-<a href="../../../../../src/Ballpark.h#L1018">Original source, line 1018</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1018">Original source, line 1018</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionImpactFree](Ballpark.h.md#s-55958be152ac864f43387ecd)
 
@@ -19518,7 +19518,7 @@ CollisionItem& collision
 
 **method** · `s-f9b852a96915eb8310a06963`
 
-<a href="../../../../../src/Ballpark.h#L1031">Original source, line 1031</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1031">Original source, line 1031</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19611,7 +19611,7 @@ void AddImpact(CollisionImpact& impact, size_t collIter, Ball* ball);
 
 **parameter** · `s-3c0d838de58862f21bb19d5e`
 
-<a href="../../../../../src/Ballpark.h#L1031">Original source, line 1031</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1031">Original source, line 1031</a>
 
 Enclosing declaration: [Ballpark::AddImpact](Ballpark.h.md#s-f9b852a96915eb8310a06963)
 
@@ -19639,7 +19639,7 @@ CollisionImpact& impact
 
 **parameter** · `s-23b6ada51e189012d5f8a5dc`
 
-<a href="../../../../../src/Ballpark.h#L1031">Original source, line 1031</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1031">Original source, line 1031</a>
 
 Enclosing declaration: [Ballpark::AddImpact](Ballpark.h.md#s-f9b852a96915eb8310a06963)
 
@@ -19667,7 +19667,7 @@ size_t collIter
 
 **parameter** · `s-1eb461623903f945d0526076`
 
-<a href="../../../../../src/Ballpark.h#L1031">Original source, line 1031</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1031">Original source, line 1031</a>
 
 Enclosing declaration: [Ballpark::AddImpact](Ballpark.h.md#s-f9b852a96915eb8310a06963)
 
@@ -19695,7 +19695,7 @@ Ball* ball
 
 **method** · `s-2beefab1425481e004f5682b`
 
-<a href="../../../../../src/Ballpark.h#L1043">Original source, line 1043</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1043">Original source, line 1043</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19784,7 +19784,7 @@ void RemoveImpactFromFree(double time, ID collider, Ball* ball);
 
 **parameter** · `s-bc35777f47e213de9b2d5424`
 
-<a href="../../../../../src/Ballpark.h#L1043">Original source, line 1043</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1043">Original source, line 1043</a>
 
 Enclosing declaration: [Ballpark::RemoveImpactFromFree](Ballpark.h.md#s-2beefab1425481e004f5682b)
 
@@ -19812,7 +19812,7 @@ double time
 
 **parameter** · `s-f4448bfa69fc95b99ae30182`
 
-<a href="../../../../../src/Ballpark.h#L1043">Original source, line 1043</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1043">Original source, line 1043</a>
 
 Enclosing declaration: [Ballpark::RemoveImpactFromFree](Ballpark.h.md#s-2beefab1425481e004f5682b)
 
@@ -19840,7 +19840,7 @@ ID collider
 
 **parameter** · `s-50dbf7587771f35ab0ad067f`
 
-<a href="../../../../../src/Ballpark.h#L1043">Original source, line 1043</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1043">Original source, line 1043</a>
 
 Enclosing declaration: [Ballpark::RemoveImpactFromFree](Ballpark.h.md#s-2beefab1425481e004f5682b)
 
@@ -19868,7 +19868,7 @@ Ball* ball
 
 **method** · `s-7bb2ff84b9d0d419077c3598`
 
-<a href="../../../../../src/Ballpark.h#L1054">Original source, line 1054</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1054">Original source, line 1054</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -19951,7 +19951,7 @@ static inline bool CollisionBallNeighborIgnore(Ball* ball, Ball* neighbor);
 
 **parameter** · `s-4ec3825a7ce59759858c582e`
 
-<a href="../../../../../src/Ballpark.h#L1054">Original source, line 1054</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1054">Original source, line 1054</a>
 
 Enclosing declaration: [Ballpark::CollisionBallNeighborIgnore](Ballpark.h.md#s-7bb2ff84b9d0d419077c3598)
 
@@ -19979,7 +19979,7 @@ Ball* ball
 
 **parameter** · `s-f7d36aaca2ce4ee1f65b0626`
 
-<a href="../../../../../src/Ballpark.h#L1054">Original source, line 1054</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1054">Original source, line 1054</a>
 
 Enclosing declaration: [Ballpark::CollisionBallNeighborIgnore](Ballpark.h.md#s-7bb2ff84b9d0d419077c3598)
 
@@ -20007,7 +20007,7 @@ Ball* neighbor
 
 **method** · `s-2c96bf1928cc1914d6761a22`
 
-<a href="../../../../../src/Ballpark.h#L1066">Original source, line 1066</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1066">Original source, line 1066</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20090,7 +20090,7 @@ bool CalculateCollisionResponse(Ball* ball, size_t collisionIteration);
 
 **parameter** · `s-9f5ea481b44dfaf290cb5597`
 
-<a href="../../../../../src/Ballpark.h#L1066">Original source, line 1066</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1066">Original source, line 1066</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionResponse](Ballpark.h.md#s-2c96bf1928cc1914d6761a22)
 
@@ -20118,7 +20118,7 @@ Ball* ball
 
 **parameter** · `s-ea515de75ae7149e765b1724`
 
-<a href="../../../../../src/Ballpark.h#L1066">Original source, line 1066</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1066">Original source, line 1066</a>
 
 Enclosing declaration: [Ballpark::CalculateCollisionResponse](Ballpark.h.md#s-2c96bf1928cc1914d6761a22)
 
@@ -20146,7 +20146,7 @@ size_t collisionIteration
 
 **method** · `s-ed49147f2e057c85d4bf751c`
 
-<a href="../../../../../src/Ballpark.h#L1080">Original source, line 1080</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1080">Original source, line 1080</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20249,7 +20249,7 @@ void CalculateBallPositionVelocity(Ball* ball, double t, Vector3d& position, Vec
 
 **parameter** · `s-13e90d26e2e015789d17b713`
 
-<a href="../../../../../src/Ballpark.h#L1080">Original source, line 1080</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1080">Original source, line 1080</a>
 
 Enclosing declaration: [Ballpark::CalculateBallPositionVelocity](Ballpark.h.md#s-ed49147f2e057c85d4bf751c)
 
@@ -20277,7 +20277,7 @@ Ball* ball
 
 **parameter** · `s-64731c902ab6fa31baa72154`
 
-<a href="../../../../../src/Ballpark.h#L1080">Original source, line 1080</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1080">Original source, line 1080</a>
 
 Enclosing declaration: [Ballpark::CalculateBallPositionVelocity](Ballpark.h.md#s-ed49147f2e057c85d4bf751c)
 
@@ -20305,7 +20305,7 @@ double t
 
 **parameter** · `s-79a06bda8e07fb8ec5b6bbe4`
 
-<a href="../../../../../src/Ballpark.h#L1080">Original source, line 1080</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1080">Original source, line 1080</a>
 
 Enclosing declaration: [Ballpark::CalculateBallPositionVelocity](Ballpark.h.md#s-ed49147f2e057c85d4bf751c)
 
@@ -20333,7 +20333,7 @@ Vector3d& position
 
 **parameter** · `s-4cd3e713a61ec86ccb6863f0`
 
-<a href="../../../../../src/Ballpark.h#L1080">Original source, line 1080</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1080">Original source, line 1080</a>
 
 Enclosing declaration: [Ballpark::CalculateBallPositionVelocity](Ballpark.h.md#s-ed49147f2e057c85d4bf751c)
 
@@ -20361,7 +20361,7 @@ Vector3d& velocity
 
 **method** · `s-9b3c9224e9b4be099efddb2d`
 
-<a href="../../../../../src/Ballpark.h#L1092">Original source, line 1092</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1092">Original source, line 1092</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20450,7 +20450,7 @@ Vector3d GetOrbitalNormal( Ball* ball, Vector3d& toVector, double& dist );
 
 **parameter** · `s-fd9d9e16677d9d356834fca3`
 
-<a href="../../../../../src/Ballpark.h#L1092">Original source, line 1092</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1092">Original source, line 1092</a>
 
 Enclosing declaration: [Ballpark::GetOrbitalNormal](Ballpark.h.md#s-9b3c9224e9b4be099efddb2d)
 
@@ -20478,7 +20478,7 @@ Ball* ball
 
 **parameter** · `s-fc75cdfcacffc8006c8b8a37`
 
-<a href="../../../../../src/Ballpark.h#L1092">Original source, line 1092</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1092">Original source, line 1092</a>
 
 Enclosing declaration: [Ballpark::GetOrbitalNormal](Ballpark.h.md#s-9b3c9224e9b4be099efddb2d)
 
@@ -20506,7 +20506,7 @@ Vector3d& toVector
 
 **parameter** · `s-95066f62e7a22a103b2cb418`
 
-<a href="../../../../../src/Ballpark.h#L1092">Original source, line 1092</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1092">Original source, line 1092</a>
 
 Enclosing declaration: [Ballpark::GetOrbitalNormal](Ballpark.h.md#s-9b3c9224e9b4be099efddb2d)
 
@@ -20534,7 +20534,7 @@ double& dist
 
 **method** · `s-627cd37a569b5a1f11782dda`
 
-<a href="../../../../../src/Ballpark.h#L1093">Original source, line 1093</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1093">Original source, line 1093</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20571,7 +20571,7 @@ Vector3d DefaultOrbitalNormal( Ball* ball );
 
 **parameter** · `s-fec0d1111489f145ae70a464`
 
-<a href="../../../../../src/Ballpark.h#L1093">Original source, line 1093</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1093">Original source, line 1093</a>
 
 Enclosing declaration: [Ballpark::DefaultOrbitalNormal](Ballpark.h.md#s-627cd37a569b5a1f11782dda)
 
@@ -20599,7 +20599,7 @@ Ball* ball
 
 **method** · `s-68024d58fac8a9fee15e6a03`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20676,7 +20676,7 @@ void Integrate(Vector3d& p, Vector3d& v, const Vector3d& a, double mass, double 
 
 **parameter** · `s-acd9d806cd53adf4c47516a4`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20704,7 +20704,7 @@ Vector3d& p
 
 **parameter** · `s-c5b551c4f5a073dbf69f9737`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20732,7 +20732,7 @@ Vector3d& v
 
 **parameter** · `s-1a6d98dc839a125ec2da8a36`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20760,7 +20760,7 @@ const Vector3d& a
 
 **parameter** · `s-dee63d1fc0bbbfd7d9975804`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20788,7 +20788,7 @@ double mass
 
 **parameter** · `s-35e6927bce3bf1b541785b81`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20816,7 +20816,7 @@ double k
 
 **parameter** · `s-3ca1c6fdc37a2be1a9457e3d`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20844,7 +20844,7 @@ double timefactor
 
 **parameter** · `s-3835d71f125e67f4f43b6fcb`
 
-<a href="../../../../../src/Ballpark.h#L1096">Original source, line 1096</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1096">Original source, line 1096</a>
 
 Enclosing declaration: [Ballpark::Integrate](Ballpark.h.md#s-68024d58fac8a9fee15e6a03)
 
@@ -20872,7 +20872,7 @@ double step
 
 **method** · `s-65814e4693059219d3b171b3`
 
-<a href="../../../../../src/Ballpark.h#L1100">Original source, line 1100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1100">Original source, line 1100</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -20929,7 +20929,7 @@ Vector3d GotoThrust(const Ball *b,const Vector3d& target,bool missile = false);
 
 **parameter** · `s-a55fd14d15310eb77a77f250`
 
-<a href="../../../../../src/Ballpark.h#L1100">Original source, line 1100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1100">Original source, line 1100</a>
 
 Enclosing declaration: [Ballpark::GotoThrust](Ballpark.h.md#s-65814e4693059219d3b171b3)
 
@@ -20957,7 +20957,7 @@ const Ball *b
 
 **parameter** · `s-e5fdbdb1da5508746a1f9c67`
 
-<a href="../../../../../src/Ballpark.h#L1100">Original source, line 1100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1100">Original source, line 1100</a>
 
 Enclosing declaration: [Ballpark::GotoThrust](Ballpark.h.md#s-65814e4693059219d3b171b3)
 
@@ -20985,7 +20985,7 @@ const Vector3d& target
 
 **parameter** · `s-199c57ac3d9c4842289bab27`
 
-<a href="../../../../../src/Ballpark.h#L1100">Original source, line 1100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1100">Original source, line 1100</a>
 
 Enclosing declaration: [Ballpark::GotoThrust](Ballpark.h.md#s-65814e4693059219d3b171b3)
 
@@ -21014,7 +21014,7 @@ bool missile = false
 
 **method** · `s-0898f2b4f31d57807e4d48fe`
 
-<a href="../../../../../src/Ballpark.h#L1103">Original source, line 1103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1103">Original source, line 1103</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21061,7 +21061,7 @@ Vector3d OrbitThrust( const Ball* b, const Vector3d& target );
 
 **parameter** · `s-1ae3e97c0a754476132d63f6`
 
-<a href="../../../../../src/Ballpark.h#L1103">Original source, line 1103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1103">Original source, line 1103</a>
 
 Enclosing declaration: [Ballpark::OrbitThrust](Ballpark.h.md#s-0898f2b4f31d57807e4d48fe)
 
@@ -21089,7 +21089,7 @@ const Ball* b
 
 **parameter** · `s-498f6b2a53d4181d8d66b1ae`
 
-<a href="../../../../../src/Ballpark.h#L1103">Original source, line 1103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1103">Original source, line 1103</a>
 
 Enclosing declaration: [Ballpark::OrbitThrust](Ballpark.h.md#s-0898f2b4f31d57807e4d48fe)
 
@@ -21117,7 +21117,7 @@ const Vector3d& target
 
 **method** · `s-29b1c36a8d18db24bcce7474`
 
-<a href="../../../../../src/Ballpark.h#L1109">Original source, line 1109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1109">Original source, line 1109</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21188,7 +21188,7 @@ Vector3d GotoThrustFollow( const Ball* b, const Vector3d& target, const Vector3d
 
 **parameter** · `s-95c960f88d60fdf376d102c7`
 
-<a href="../../../../../src/Ballpark.h#L1109">Original source, line 1109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1109">Original source, line 1109</a>
 
 Enclosing declaration: [Ballpark::GotoThrustFollow](Ballpark.h.md#s-29b1c36a8d18db24bcce7474)
 
@@ -21216,7 +21216,7 @@ const Ball* b
 
 **parameter** · `s-46273bd16ecaaa05e569f953`
 
-<a href="../../../../../src/Ballpark.h#L1109">Original source, line 1109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1109">Original source, line 1109</a>
 
 Enclosing declaration: [Ballpark::GotoThrustFollow](Ballpark.h.md#s-29b1c36a8d18db24bcce7474)
 
@@ -21244,7 +21244,7 @@ const Vector3d& target
 
 **parameter** · `s-e2a6430c27be33aa0af908d1`
 
-<a href="../../../../../src/Ballpark.h#L1109">Original source, line 1109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1109">Original source, line 1109</a>
 
 Enclosing declaration: [Ballpark::GotoThrustFollow](Ballpark.h.md#s-29b1c36a8d18db24bcce7474)
 
@@ -21272,7 +21272,7 @@ const Vector3d& targetVelocity
 
 **parameter** · `s-bad41b284f7d9f712119ddf2`
 
-<a href="../../../../../src/Ballpark.h#L1109">Original source, line 1109</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1109">Original source, line 1109</a>
 
 Enclosing declaration: [Ballpark::GotoThrustFollow](Ballpark.h.md#s-29b1c36a8d18db24bcce7474)
 
@@ -21300,7 +21300,7 @@ double weight
 
 **method** · `s-2c07ad21d3463210392a7b69`
 
-<a href="../../../../../src/Ballpark.h#L1112">Original source, line 1112</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1112">Original source, line 1112</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21347,7 +21347,7 @@ Vector3 GotoTorque( const Ball* b, const Vector3& direction );
 
 **parameter** · `s-86d27833f5059e8bb0712e30`
 
-<a href="../../../../../src/Ballpark.h#L1112">Original source, line 1112</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1112">Original source, line 1112</a>
 
 Enclosing declaration: [Ballpark::GotoTorque](Ballpark.h.md#s-2c07ad21d3463210392a7b69)
 
@@ -21375,7 +21375,7 @@ const Ball* b
 
 **parameter** · `s-7f77a5310a40547d954beb7b`
 
-<a href="../../../../../src/Ballpark.h#L1112">Original source, line 1112</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1112">Original source, line 1112</a>
 
 Enclosing declaration: [Ballpark::GotoTorque](Ballpark.h.md#s-2c07ad21d3463210392a7b69)
 
@@ -21403,7 +21403,7 @@ const Vector3& direction
 
 **method** · `s-7547dac6715274247ad08427`
 
-<a href="../../../../../src/Ballpark.h#L1115">Original source, line 1115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1115">Original source, line 1115</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21454,7 +21454,7 @@ Vector3 GotoTorqueBreaks( const Ball* b, const Vector3& direction );
 
 **parameter** · `s-be0b5b9065e3c5024a528b01`
 
-<a href="../../../../../src/Ballpark.h#L1115">Original source, line 1115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1115">Original source, line 1115</a>
 
 Enclosing declaration: [Ballpark::GotoTorqueBreaks](Ballpark.h.md#s-7547dac6715274247ad08427)
 
@@ -21482,7 +21482,7 @@ const Ball* b
 
 **parameter** · `s-30691260fb59cb3bcfb60e31`
 
-<a href="../../../../../src/Ballpark.h#L1115">Original source, line 1115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1115">Original source, line 1115</a>
 
 Enclosing declaration: [Ballpark::GotoTorqueBreaks](Ballpark.h.md#s-7547dac6715274247ad08427)
 
@@ -21510,7 +21510,7 @@ const Vector3& direction
 
 **method** · `s-7edfe677324a613c10d39e88`
 
-<a href="../../../../../src/Ballpark.h#L1118">Original source, line 1118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1118">Original source, line 1118</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21561,7 +21561,7 @@ float GotoRoll( const Ball* b, const Vector3& heading_torque );
 
 **parameter** · `s-a4045b317cc537ae94bcb8e4`
 
-<a href="../../../../../src/Ballpark.h#L1118">Original source, line 1118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1118">Original source, line 1118</a>
 
 Enclosing declaration: [Ballpark::GotoRoll](Ballpark.h.md#s-7edfe677324a613c10d39e88)
 
@@ -21589,7 +21589,7 @@ const Ball* b
 
 **parameter** · `s-00e7b1fe19c67b529f0bed2b`
 
-<a href="../../../../../src/Ballpark.h#L1118">Original source, line 1118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1118">Original source, line 1118</a>
 
 Enclosing declaration: [Ballpark::GotoRoll](Ballpark.h.md#s-7edfe677324a613c10d39e88)
 
@@ -21617,7 +21617,7 @@ const Vector3& heading_torque
 
 **method** · `s-db2dc135a9f3057c613493be`
 
-<a href="../../../../../src/Ballpark.h#L1119">Original source, line 1119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1119">Original source, line 1119</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21660,7 +21660,7 @@ float GotoRollBreaks( const Ball* b, const Vector3& heading_torque );
 
 **parameter** · `s-65fb0d06c7c5a7c6d2d1ece5`
 
-<a href="../../../../../src/Ballpark.h#L1119">Original source, line 1119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1119">Original source, line 1119</a>
 
 Enclosing declaration: [Ballpark::GotoRollBreaks](Ballpark.h.md#s-db2dc135a9f3057c613493be)
 
@@ -21688,7 +21688,7 @@ const Ball* b
 
 **parameter** · `s-2a8afaa0bb393694a6d8e266`
 
-<a href="../../../../../src/Ballpark.h#L1119">Original source, line 1119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1119">Original source, line 1119</a>
 
 Enclosing declaration: [Ballpark::GotoRollBreaks](Ballpark.h.md#s-db2dc135a9f3057c613493be)
 
@@ -21716,7 +21716,7 @@ const Vector3& heading_torque
 
 **method** · `s-e342eb64b25fb04305b35ac1`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -21795,7 +21795,7 @@ void ApplyTorque( Quaternion& rotation, Vector3& angvel, const Vector3& torque, 
 
 **parameter** · `s-1680680239c8d772ca8c7a71`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21823,7 +21823,7 @@ Quaternion& rotation
 
 **parameter** · `s-529b37c4e20760d25af10ee6`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21851,7 +21851,7 @@ Vector3& angvel
 
 **parameter** · `s-428a933155ff5f4086f756a9`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21879,7 +21879,7 @@ const Vector3& torque
 
 **parameter** · `s-46a451211017cd9bb02438be`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21907,7 +21907,7 @@ const float roll
 
 **parameter** · `s-f9a854414c505dc095f1cc05`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21935,7 +21935,7 @@ const float tau
 
 **parameter** · `s-67b9551ca1a8f759e0e71dcf`
 
-<a href="../../../../../src/Ballpark.h#L1123">Original source, line 1123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1123">Original source, line 1123</a>
 
 Enclosing declaration: [Ballpark::ApplyTorque](Ballpark.h.md#s-e342eb64b25fb04305b35ac1)
 
@@ -21963,7 +21963,7 @@ const float fraction
 
 **method** · `s-3014b2311bed5cb474cc8183`
 
-<a href="../../../../../src/Ballpark.h#L1134">Original source, line 1134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1134">Original source, line 1134</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22054,7 +22054,7 @@ void CalculateBallRotationVelocity( Ball* ball, double t, Quaternion& rotation, 
 
 **parameter** · `s-c8737ef82185e0c0ef0bd72a`
 
-<a href="../../../../../src/Ballpark.h#L1134">Original source, line 1134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1134">Original source, line 1134</a>
 
 Enclosing declaration: [Ballpark::CalculateBallRotationVelocity](Ballpark.h.md#s-3014b2311bed5cb474cc8183)
 
@@ -22082,7 +22082,7 @@ Ball* ball
 
 **parameter** · `s-747b83acee42551a6afdfa67`
 
-<a href="../../../../../src/Ballpark.h#L1134">Original source, line 1134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1134">Original source, line 1134</a>
 
 Enclosing declaration: [Ballpark::CalculateBallRotationVelocity](Ballpark.h.md#s-3014b2311bed5cb474cc8183)
 
@@ -22110,7 +22110,7 @@ double t
 
 **parameter** · `s-08e3255f10930a539ecd904a`
 
-<a href="../../../../../src/Ballpark.h#L1134">Original source, line 1134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1134">Original source, line 1134</a>
 
 Enclosing declaration: [Ballpark::CalculateBallRotationVelocity](Ballpark.h.md#s-3014b2311bed5cb474cc8183)
 
@@ -22138,7 +22138,7 @@ Quaternion& rotation
 
 **parameter** · `s-5c03b08b7c480a11c422ad79`
 
-<a href="../../../../../src/Ballpark.h#L1134">Original source, line 1134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1134">Original source, line 1134</a>
 
 Enclosing declaration: [Ballpark::CalculateBallRotationVelocity](Ballpark.h.md#s-3014b2311bed5cb474cc8183)
 
@@ -22166,7 +22166,7 @@ Vector3& omega
 
 **method** · `s-5e4fd583493cfc6d7bd9ee32`
 
-<a href="../../../../../src/Ballpark.h#L1137">Original source, line 1137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1137">Original source, line 1137</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22209,7 +22209,7 @@ bool ReadFullStateFromStream(IBlueStreamPtr, int);
 
 **parameter** · `s-654a9cca0d9328d18fd5b083`
 
-<a href="../../../../../src/Ballpark.h#L1137">Original source, line 1137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1137">Original source, line 1137</a>
 
 Enclosing declaration: [Ballpark::ReadFullStateFromStream](Ballpark.h.md#s-5e4fd583493cfc6d7bd9ee32)
 
@@ -22237,7 +22237,7 @@ IBlueStreamPtr
 
 **parameter** · `s-bd1529235b1de9ec356ab65c`
 
-<a href="../../../../../src/Ballpark.h#L1137">Original source, line 1137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1137">Original source, line 1137</a>
 
 Enclosing declaration: [Ballpark::ReadFullStateFromStream](Ballpark.h.md#s-5e4fd583493cfc6d7bd9ee32)
 
@@ -22265,7 +22265,7 @@ int
 
 **method** · `s-857573d9800e81ce80b8e2ce`
 
-<a href="../../../../../src/Ballpark.h#L1138">Original source, line 1138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1138">Original source, line 1138</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22308,7 +22308,7 @@ Ball* ReadBallFromStream(IBlueStreamPtr, int);
 
 **parameter** · `s-2e5ebee06d8dd6fc6b510802`
 
-<a href="../../../../../src/Ballpark.h#L1138">Original source, line 1138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1138">Original source, line 1138</a>
 
 Enclosing declaration: [Ballpark::ReadBallFromStream](Ballpark.h.md#s-857573d9800e81ce80b8e2ce)
 
@@ -22336,7 +22336,7 @@ IBlueStreamPtr
 
 **parameter** · `s-7ec785857e10eca742e1bbb8`
 
-<a href="../../../../../src/Ballpark.h#L1138">Original source, line 1138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1138">Original source, line 1138</a>
 
 Enclosing declaration: [Ballpark::ReadBallFromStream](Ballpark.h.md#s-857573d9800e81ce80b8e2ce)
 
@@ -22364,7 +22364,7 @@ int
 
 **method** · `s-3a2b85b79e9763ad2d5783f7`
 
-<a href="../../../../../src/Ballpark.h#L1139">Original source, line 1139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1139">Original source, line 1139</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22407,7 +22407,7 @@ void WriteBallToStream(Ball*, IBlueStreamPtr);
 
 **parameter** · `s-c60dbe0fd06a03f0a3196142`
 
-<a href="../../../../../src/Ballpark.h#L1139">Original source, line 1139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1139">Original source, line 1139</a>
 
 Enclosing declaration: [Ballpark::WriteBallToStream](Ballpark.h.md#s-3a2b85b79e9763ad2d5783f7)
 
@@ -22435,7 +22435,7 @@ Ball*
 
 **parameter** · `s-e935625d0e8f9da8d63767bc`
 
-<a href="../../../../../src/Ballpark.h#L1139">Original source, line 1139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1139">Original source, line 1139</a>
 
 Enclosing declaration: [Ballpark::WriteBallToStream](Ballpark.h.md#s-3a2b85b79e9763ad2d5783f7)
 
@@ -22463,7 +22463,7 @@ IBlueStreamPtr
 
 **method** · `s-26632f9b543c28fb684ba3ca`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22530,7 +22530,7 @@ int GetIntersection(Vector3d &origin, Vector3d &ray, Vector3d &sphere, double ra
 
 **parameter** · `s-4e1faef9b72935ec3a3176fc`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22558,7 +22558,7 @@ Vector3d &origin
 
 **parameter** · `s-90224292677f8c1636c37c85`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22586,7 +22586,7 @@ Vector3d &ray
 
 **parameter** · `s-efe7c729ae5a8af3585bcbf4`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22614,7 +22614,7 @@ Vector3d &sphere
 
 **parameter** · `s-20a32668a9a5577814dfcca8`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22642,7 +22642,7 @@ double radius
 
 **parameter** · `s-486ac36a6226738011d82e94`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22671,7 +22671,7 @@ double *first=0
 
 **parameter** · `s-66dca3d60b59050130e1a1a8`
 
-<a href="../../../../../src/Ballpark.h#L1141">Original source, line 1141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1141">Original source, line 1141</a>
 
 Enclosing declaration: [Ballpark::GetIntersection](Ballpark.h.md#s-26632f9b543c28fb684ba3ca)
 
@@ -22700,7 +22700,7 @@ double *second=0
 
 **method** · `s-24b11b66ea0dc0dceba6fb99`
 
-<a href="../../../../../src/Ballpark.h#L1142">Original source, line 1142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1142">Original source, line 1142</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22737,7 +22737,7 @@ void ShiftFromPlanets(Vector3d& p);
 
 **parameter** · `s-185304e84dcb4b7108285d74`
 
-<a href="../../../../../src/Ballpark.h#L1142">Original source, line 1142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1142">Original source, line 1142</a>
 
 Enclosing declaration: [Ballpark::ShiftFromPlanets](Ballpark.h.md#s-24b11b66ea0dc0dceba6fb99)
 
@@ -22765,7 +22765,7 @@ Vector3d& p
 
 **method** · `s-af08bfb8b2427541193b39fc`
 
-<a href="../../../../../src/Ballpark.h#L1144">Original source, line 1144</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1144">Original source, line 1144</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22802,7 +22802,7 @@ Ball *BallExists(const ID& id);
 
 **parameter** · `s-a538434130ed9669b8684ddc`
 
-<a href="../../../../../src/Ballpark.h#L1144">Original source, line 1144</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1144">Original source, line 1144</a>
 
 Enclosing declaration: [Ballpark::BallExists](Ballpark.h.md#s-af08bfb8b2427541193b39fc)
 
@@ -22830,7 +22830,7 @@ const ID& id
 
 **method** · `s-db181e852119b688be4f6515`
 
-<a href="../../../../../src/Ballpark.h#L1145">Original source, line 1145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1145">Original source, line 1145</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -22879,7 +22879,7 @@ void PopulateAddDelForBubble(PyObject *bubble, PyObject *bubbleAddList, PyObject
 
 **parameter** · `s-d85aae6f5a97e96448cfb235`
 
-<a href="../../../../../src/Ballpark.h#L1145">Original source, line 1145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1145">Original source, line 1145</a>
 
 Enclosing declaration: [Ballpark::PopulateAddDelForBubble](Ballpark.h.md#s-db181e852119b688be4f6515)
 
@@ -22907,7 +22907,7 @@ PyObject *bubble
 
 **parameter** · `s-b00aee4525b483a25f81f6fb`
 
-<a href="../../../../../src/Ballpark.h#L1145">Original source, line 1145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1145">Original source, line 1145</a>
 
 Enclosing declaration: [Ballpark::PopulateAddDelForBubble](Ballpark.h.md#s-db181e852119b688be4f6515)
 
@@ -22935,7 +22935,7 @@ PyObject *bubbleAddList
 
 **parameter** · `s-0ffec57e718ff65dffe00259`
 
-<a href="../../../../../src/Ballpark.h#L1145">Original source, line 1145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1145">Original source, line 1145</a>
 
 Enclosing declaration: [Ballpark::PopulateAddDelForBubble](Ballpark.h.md#s-db181e852119b688be4f6515)
 
@@ -22963,7 +22963,7 @@ PyObject *bubbleDelList
 
 **method** · `s-c43b3f29476b6953e0bf0b1e`
 
-<a href="../../../../../src/Ballpark.h#L1151">Original source, line 1151</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1151">Original source, line 1151</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23008,7 +23008,7 @@ PyObject* Py__init__ ( PyObject* args );
 
 **parameter** · `s-5e3e936dd1bd8831fb813e50`
 
-<a href="../../../../../src/Ballpark.h#L1151">Original source, line 1151</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1151">Original source, line 1151</a>
 
 Enclosing declaration: [Ballpark::Py\_\_init\_\_](Ballpark.h.md#s-c43b3f29476b6953e0bf0b1e)
 
@@ -23036,7 +23036,7 @@ PyObject* args
 
 **method** · `s-ad06af97fbd043550ced67f9`
 
-<a href="../../../../../src/Ballpark.h#L1152">Original source, line 1152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1152">Original source, line 1152</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23073,7 +23073,7 @@ PyObject* PyAddBall ( PyObject* args );
 
 **parameter** · `s-c39ec4a618605d89ee5c8322`
 
-<a href="../../../../../src/Ballpark.h#L1152">Original source, line 1152</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1152">Original source, line 1152</a>
 
 Enclosing declaration: [Ballpark::PyAddBall](Ballpark.h.md#s-ad06af97fbd043550ced67f9)
 
@@ -23101,7 +23101,7 @@ PyObject* args
 
 **method** · `s-ab00fe0671e2d3cb161d7ef9`
 
-<a href="../../../../../src/Ballpark.h#L1153">Original source, line 1153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1153">Original source, line 1153</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23138,7 +23138,7 @@ PyObject* PyAddDynamicallyOrientedBall( PyObject* args );
 
 **parameter** · `s-685f6a7ae232c5700bd71c4b`
 
-<a href="../../../../../src/Ballpark.h#L1153">Original source, line 1153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1153">Original source, line 1153</a>
 
 Enclosing declaration: [Ballpark::PyAddDynamicallyOrientedBall](Ballpark.h.md#s-ab00fe0671e2d3cb161d7ef9)
 
@@ -23166,7 +23166,7 @@ PyObject* args
 
 **method** · `s-9709df94d9ee5be5975ab110`
 
-<a href="../../../../../src/Ballpark.h#L1154">Original source, line 1154</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1154">Original source, line 1154</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23203,7 +23203,7 @@ PyObject* PyAddOldStyleOrientedBall( PyObject* args );
 
 **parameter** · `s-c797c996cb999637f67e5a63`
 
-<a href="../../../../../src/Ballpark.h#L1154">Original source, line 1154</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1154">Original source, line 1154</a>
 
 Enclosing declaration: [Ballpark::PyAddOldStyleOrientedBall](Ballpark.h.md#s-9709df94d9ee5be5975ab110)
 
@@ -23231,7 +23231,7 @@ PyObject* args
 
 **method** · `s-024f6329c56d80c39c2ff398`
 
-<a href="../../../../../src/Ballpark.h#L1155">Original source, line 1155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1155">Original source, line 1155</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23268,7 +23268,7 @@ PyObject* PyAddCapsule( PyObject* args);
 
 **parameter** · `s-927dbfe089b6b073c7356265`
 
-<a href="../../../../../src/Ballpark.h#L1155">Original source, line 1155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1155">Original source, line 1155</a>
 
 Enclosing declaration: [Ballpark::PyAddCapsule](Ballpark.h.md#s-024f6329c56d80c39c2ff398)
 
@@ -23296,7 +23296,7 @@ PyObject* args
 
 **method** · `s-400e3c69a4f314faecd74656`
 
-<a href="../../../../../src/Ballpark.h#L1156">Original source, line 1156</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1156">Original source, line 1156</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23333,7 +23333,7 @@ PyObject* PyAddOrientedBox( PyObject* args);
 
 **parameter** · `s-ae6fd2e860c64e7a12a1e911`
 
-<a href="../../../../../src/Ballpark.h#L1156">Original source, line 1156</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1156">Original source, line 1156</a>
 
 Enclosing declaration: [Ballpark::PyAddOrientedBox](Ballpark.h.md#s-400e3c69a4f314faecd74656)
 
@@ -23361,7 +23361,7 @@ PyObject* args
 
 **method** · `s-1b0d31107a9e6a9e49b5a821`
 
-<a href="../../../../../src/Ballpark.h#L1157">Original source, line 1157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1157">Original source, line 1157</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23398,7 +23398,7 @@ PyObject* PyFollowBall ( PyObject* args );
 
 **parameter** · `s-16a271f1983dfd058a13643d`
 
-<a href="../../../../../src/Ballpark.h#L1157">Original source, line 1157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1157">Original source, line 1157</a>
 
 Enclosing declaration: [Ballpark::PyFollowBall](Ballpark.h.md#s-1b0d31107a9e6a9e49b5a821)
 
@@ -23426,7 +23426,7 @@ PyObject* args
 
 **method** · `s-2803e141d084611d0b512e4c`
 
-<a href="../../../../../src/Ballpark.h#L1158">Original source, line 1158</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1158">Original source, line 1158</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23463,7 +23463,7 @@ PyObject* PyMissileFollow ( PyObject* args );
 
 **parameter** · `s-b9490b8ef26b168e7498b765`
 
-<a href="../../../../../src/Ballpark.h#L1158">Original source, line 1158</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1158">Original source, line 1158</a>
 
 Enclosing declaration: [Ballpark::PyMissileFollow](Ballpark.h.md#s-2803e141d084611d0b512e4c)
 
@@ -23491,7 +23491,7 @@ PyObject* args
 
 **method** · `s-decaba0618ce82f7168c402c`
 
-<a href="../../../../../src/Ballpark.h#L1159">Original source, line 1159</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1159">Original source, line 1159</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23528,7 +23528,7 @@ PyObject* PyWarpTo ( PyObject* args );
 
 **parameter** · `s-c600e8f46b972ca4a92d9cb4`
 
-<a href="../../../../../src/Ballpark.h#L1159">Original source, line 1159</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1159">Original source, line 1159</a>
 
 Enclosing declaration: [Ballpark::PyWarpTo](Ballpark.h.md#s-decaba0618ce82f7168c402c)
 
@@ -23556,7 +23556,7 @@ PyObject* args
 
 **method** · `s-7dd6fb224487866d01ccbdf7`
 
-<a href="../../../../../src/Ballpark.h#L1160">Original source, line 1160</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1160">Original source, line 1160</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23593,7 +23593,7 @@ PyObject* PyGotoPoint ( PyObject* args );
 
 **parameter** · `s-9486d58ad9fd65f3a8d11619`
 
-<a href="../../../../../src/Ballpark.h#L1160">Original source, line 1160</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1160">Original source, line 1160</a>
 
 Enclosing declaration: [Ballpark::PyGotoPoint](Ballpark.h.md#s-7dd6fb224487866d01ccbdf7)
 
@@ -23621,7 +23621,7 @@ PyObject* args
 
 **method** · `s-88a32219e72f99ad7f0b3836`
 
-<a href="../../../../../src/Ballpark.h#L1161">Original source, line 1161</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1161">Original source, line 1161</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23658,7 +23658,7 @@ PyObject* PyGotoDirection ( PyObject* args );
 
 **parameter** · `s-a4d3ccf593f9f1b23690f98c`
 
-<a href="../../../../../src/Ballpark.h#L1161">Original source, line 1161</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1161">Original source, line 1161</a>
 
 Enclosing declaration: [Ballpark::PyGotoDirection](Ballpark.h.md#s-88a32219e72f99ad7f0b3836)
 
@@ -23686,7 +23686,7 @@ PyObject* args
 
 **method** · `s-863e6eb9d4f3584e36950319`
 
-<a href="../../../../../src/Ballpark.h#L1162">Original source, line 1162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1162">Original source, line 1162</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23723,7 +23723,7 @@ PyObject* PyOrbit ( PyObject* args );
 
 **parameter** · `s-312bf6dc6959b9fa3bce4bf5`
 
-<a href="../../../../../src/Ballpark.h#L1162">Original source, line 1162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1162">Original source, line 1162</a>
 
 Enclosing declaration: [Ballpark::PyOrbit](Ballpark.h.md#s-863e6eb9d4f3584e36950319)
 
@@ -23751,7 +23751,7 @@ PyObject* args
 
 **method** · `s-da5947d7aa1a4b4b7f30a008`
 
-<a href="../../../../../src/Ballpark.h#L1163">Original source, line 1163</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1163">Original source, line 1163</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23788,7 +23788,7 @@ PyObject* PyStop ( PyObject* args );
 
 **parameter** · `s-fe491944b829b296c896fc4e`
 
-<a href="../../../../../src/Ballpark.h#L1163">Original source, line 1163</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1163">Original source, line 1163</a>
 
 Enclosing declaration: [Ballpark::PyStop](Ballpark.h.md#s-da5947d7aa1a4b4b7f30a008)
 
@@ -23816,7 +23816,7 @@ PyObject* args
 
 **method** · `s-9983c544bcfec63759253d95`
 
-<a href="../../../../../src/Ballpark.h#L1164">Original source, line 1164</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1164">Original source, line 1164</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23853,7 +23853,7 @@ PyObject* PyClearAll ( PyObject* args );
 
 **parameter** · `s-8ee93640cc676a6ddbdefa1b`
 
-<a href="../../../../../src/Ballpark.h#L1164">Original source, line 1164</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1164">Original source, line 1164</a>
 
 Enclosing declaration: [Ballpark::PyClearAll](Ballpark.h.md#s-9983c544bcfec63759253d95)
 
@@ -23881,7 +23881,7 @@ PyObject* args
 
 **method** · `s-468588a0d484f6bf7fe47fab`
 
-<a href="../../../../../src/Ballpark.h#L1165">Original source, line 1165</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1165">Original source, line 1165</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23918,7 +23918,7 @@ PyObject* PySetBallMass ( PyObject* args );
 
 **parameter** · `s-7ad970e536b8d145598b9c3e`
 
-<a href="../../../../../src/Ballpark.h#L1165">Original source, line 1165</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1165">Original source, line 1165</a>
 
 Enclosing declaration: [Ballpark::PySetBallMass](Ballpark.h.md#s-468588a0d484f6bf7fe47fab)
 
@@ -23946,7 +23946,7 @@ PyObject* args
 
 **method** · `s-c6565b017fb8c211b3662b16`
 
-<a href="../../../../../src/Ballpark.h#L1166">Original source, line 1166</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1166">Original source, line 1166</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -23983,7 +23983,7 @@ PyObject* PySetBallRadius ( PyObject* args );
 
 **parameter** · `s-5b8a5a9ff09864fc5c09a38a`
 
-<a href="../../../../../src/Ballpark.h#L1166">Original source, line 1166</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1166">Original source, line 1166</a>
 
 Enclosing declaration: [Ballpark::PySetBallRadius](Ballpark.h.md#s-c6565b017fb8c211b3662b16)
 
@@ -24011,7 +24011,7 @@ PyObject* args
 
 **method** · `s-a8c754b34c882e7d3139c330`
 
-<a href="../../../../../src/Ballpark.h#L1167">Original source, line 1167</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1167">Original source, line 1167</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24048,7 +24048,7 @@ PyObject* PySetMaxSpeed ( PyObject* args );
 
 **parameter** · `s-a99e9f5334af7d3c918ebef1`
 
-<a href="../../../../../src/Ballpark.h#L1167">Original source, line 1167</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1167">Original source, line 1167</a>
 
 Enclosing declaration: [Ballpark::PySetMaxSpeed](Ballpark.h.md#s-a8c754b34c882e7d3139c330)
 
@@ -24076,7 +24076,7 @@ PyObject* args
 
 **method** · `s-c27a8ee203bafebcf89c9908`
 
-<a href="../../../../../src/Ballpark.h#L1168">Original source, line 1168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1168">Original source, line 1168</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24113,7 +24113,7 @@ PyObject* PySetBallPosition ( PyObject* args );
 
 **parameter** · `s-51880d46d1dccb3a503b421e`
 
-<a href="../../../../../src/Ballpark.h#L1168">Original source, line 1168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1168">Original source, line 1168</a>
 
 Enclosing declaration: [Ballpark::PySetBallPosition](Ballpark.h.md#s-c27a8ee203bafebcf89c9908)
 
@@ -24141,7 +24141,7 @@ PyObject* args
 
 **method** · `s-c7256a59373e8d19cb3f763b`
 
-<a href="../../../../../src/Ballpark.h#L1169">Original source, line 1169</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1169">Original source, line 1169</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24178,7 +24178,7 @@ PyObject* PySetBallVelocity ( PyObject* args );
 
 **parameter** · `s-7d02650b9407c61074335399`
 
-<a href="../../../../../src/Ballpark.h#L1169">Original source, line 1169</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1169">Original source, line 1169</a>
 
 Enclosing declaration: [Ballpark::PySetBallVelocity](Ballpark.h.md#s-c7256a59373e8d19cb3f763b)
 
@@ -24206,7 +24206,7 @@ PyObject* args
 
 **method** · `s-2fc45c69f64eb4ed90f4c4fd`
 
-<a href="../../../../../src/Ballpark.h#L1170">Original source, line 1170</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1170">Original source, line 1170</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24243,7 +24243,7 @@ PyObject* PySetMaxAngularSpeed( PyObject* args );
 
 **parameter** · `s-8d8ddd7ee52b5ef5a1ccea17`
 
-<a href="../../../../../src/Ballpark.h#L1170">Original source, line 1170</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1170">Original source, line 1170</a>
 
 Enclosing declaration: [Ballpark::PySetMaxAngularSpeed](Ballpark.h.md#s-2fc45c69f64eb4ed90f4c4fd)
 
@@ -24271,7 +24271,7 @@ PyObject* args
 
 **method** · `s-0e56b8d00e7ecc9178680182`
 
-<a href="../../../../../src/Ballpark.h#L1171">Original source, line 1171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1171">Original source, line 1171</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24308,7 +24308,7 @@ PyObject* PySetBallAngularVelocity( PyObject* args );
 
 **parameter** · `s-38effe144d87ff324208b2d1`
 
-<a href="../../../../../src/Ballpark.h#L1171">Original source, line 1171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1171">Original source, line 1171</a>
 
 Enclosing declaration: [Ballpark::PySetBallAngularVelocity](Ballpark.h.md#s-0e56b8d00e7ecc9178680182)
 
@@ -24336,7 +24336,7 @@ PyObject* args
 
 **method** · `s-b54ad924a6e45b615bbc9d8e`
 
-<a href="../../../../../src/Ballpark.h#L1172">Original source, line 1172</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1172">Original source, line 1172</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24373,7 +24373,7 @@ PyObject* PySetBallRotation( PyObject* args );
 
 **parameter** · `s-3b8e2793d35f00a2c2dd72c3`
 
-<a href="../../../../../src/Ballpark.h#L1172">Original source, line 1172</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1172">Original source, line 1172</a>
 
 Enclosing declaration: [Ballpark::PySetBallRotation](Ballpark.h.md#s-b54ad924a6e45b615bbc9d8e)
 
@@ -24401,7 +24401,7 @@ PyObject* args
 
 **method** · `s-7d84b9b1f093efc64f614628`
 
-<a href="../../../../../src/Ballpark.h#L1173">Original source, line 1173</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1173">Original source, line 1173</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24438,7 +24438,7 @@ PyObject* PySetBallAngularAgility( PyObject* args );
 
 **parameter** · `s-084bc05bf86267b44da2fc0a`
 
-<a href="../../../../../src/Ballpark.h#L1173">Original source, line 1173</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1173">Original source, line 1173</a>
 
 Enclosing declaration: [Ballpark::PySetBallAngularAgility](Ballpark.h.md#s-7d84b9b1f093efc64f614628)
 
@@ -24466,7 +24466,7 @@ PyObject* args
 
 **method** · `s-ac3b3872462ec7e03dc688f2`
 
-<a href="../../../../../src/Ballpark.h#L1174">Original source, line 1174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1174">Original source, line 1174</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24503,7 +24503,7 @@ PyObject* PySetSpeedFraction ( PyObject* args );
 
 **parameter** · `s-00deaa01c4ea64da68d0c817`
 
-<a href="../../../../../src/Ballpark.h#L1174">Original source, line 1174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1174">Original source, line 1174</a>
 
 Enclosing declaration: [Ballpark::PySetSpeedFraction](Ballpark.h.md#s-ac3b3872462ec7e03dc688f2)
 
@@ -24531,7 +24531,7 @@ PyObject* args
 
 **method** · `s-d57895510472473c42ca19d0`
 
-<a href="../../../../../src/Ballpark.h#L1175">Original source, line 1175</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1175">Original source, line 1175</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24568,7 +24568,7 @@ PyObject* PySetNotificationRange ( PyObject* args );
 
 **parameter** · `s-df93bc8a987f4422ac3e1283`
 
-<a href="../../../../../src/Ballpark.h#L1175">Original source, line 1175</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1175">Original source, line 1175</a>
 
 Enclosing declaration: [Ballpark::PySetNotificationRange](Ballpark.h.md#s-d57895510472473c42ca19d0)
 
@@ -24596,7 +24596,7 @@ PyObject* args
 
 **method** · `s-b737df5e8ad59ea59b14fcfa`
 
-<a href="../../../../../src/Ballpark.h#L1176">Original source, line 1176</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1176">Original source, line 1176</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24633,7 +24633,7 @@ PyObject* PySetTargetTracking ( PyObject* args );
 
 **parameter** · `s-972d61cd79ed38f6c19f11fe`
 
-<a href="../../../../../src/Ballpark.h#L1176">Original source, line 1176</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1176">Original source, line 1176</a>
 
 Enclosing declaration: [Ballpark::PySetTargetTracking](Ballpark.h.md#s-b737df5e8ad59ea59b14fcfa)
 
@@ -24661,7 +24661,7 @@ PyObject* args
 
 **method** · `s-068c164bdb59d4602b27a3e4`
 
-<a href="../../../../../src/Ballpark.h#L1177">Original source, line 1177</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1177">Original source, line 1177</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24698,7 +24698,7 @@ PyObject* PySetBallFree ( PyObject* args );
 
 **parameter** · `s-026bdde5f2a482babc361ee2`
 
-<a href="../../../../../src/Ballpark.h#L1177">Original source, line 1177</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1177">Original source, line 1177</a>
 
 Enclosing declaration: [Ballpark::PySetBallFree](Ballpark.h.md#s-068c164bdb59d4602b27a3e4)
 
@@ -24726,7 +24726,7 @@ PyObject* args
 
 **method** · `s-efd52b28cbaa966f1f911864`
 
-<a href="../../../../../src/Ballpark.h#L1178">Original source, line 1178</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1178">Original source, line 1178</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24763,7 +24763,7 @@ PyObject* PySetBallMassive ( PyObject* args );
 
 **parameter** · `s-3b6a7453ce12fe46e847d3cc`
 
-<a href="../../../../../src/Ballpark.h#L1178">Original source, line 1178</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1178">Original source, line 1178</a>
 
 Enclosing declaration: [Ballpark::PySetBallMassive](Ballpark.h.md#s-efd52b28cbaa966f1f911864)
 
@@ -24791,7 +24791,7 @@ PyObject* args
 
 **method** · `s-833abc4bdd9236efeed91a43`
 
-<a href="../../../../../src/Ballpark.h#L1179">Original source, line 1179</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1179">Original source, line 1179</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24828,7 +24828,7 @@ PyObject* PySetBallGlobal ( PyObject* args );
 
 **parameter** · `s-7f7ec9f06448660da8c83510`
 
-<a href="../../../../../src/Ballpark.h#L1179">Original source, line 1179</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1179">Original source, line 1179</a>
 
 Enclosing declaration: [Ballpark::PySetBallGlobal](Ballpark.h.md#s-833abc4bdd9236efeed91a43)
 
@@ -24856,7 +24856,7 @@ PyObject* args
 
 **method** · `s-fd32a22fe19dea7dc94c407f`
 
-<a href="../../../../../src/Ballpark.h#L1180">Original source, line 1180</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1180">Original source, line 1180</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24893,7 +24893,7 @@ PyObject* PySetBallAgility ( PyObject* args );
 
 **parameter** · `s-ffa0e667fc513bc44289ad26`
 
-<a href="../../../../../src/Ballpark.h#L1180">Original source, line 1180</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1180">Original source, line 1180</a>
 
 Enclosing declaration: [Ballpark::PySetBallAgility](Ballpark.h.md#s-fd32a22fe19dea7dc94c407f)
 
@@ -24921,7 +24921,7 @@ PyObject* args
 
 **method** · `s-f2daf87b1c6dfcba3d847c1d`
 
-<a href="../../../../../src/Ballpark.h#L1181">Original source, line 1181</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1181">Original source, line 1181</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -24958,7 +24958,7 @@ PyObject* PySetBallInteractive ( PyObject* args );
 
 **parameter** · `s-0986292ce6cd0f7a7a54d368`
 
-<a href="../../../../../src/Ballpark.h#L1181">Original source, line 1181</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1181">Original source, line 1181</a>
 
 Enclosing declaration: [Ballpark::PySetBallInteractive](Ballpark.h.md#s-f2daf87b1c6dfcba3d847c1d)
 
@@ -24986,7 +24986,7 @@ PyObject* args
 
 **method** · `s-a5993609977c4d78da955006`
 
-<a href="../../../../../src/Ballpark.h#L1182">Original source, line 1182</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1182">Original source, line 1182</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25023,7 +25023,7 @@ PyObject* PyAddMushroom ( PyObject* args );
 
 **parameter** · `s-dda6c6291c7da23e5cfad235`
 
-<a href="../../../../../src/Ballpark.h#L1182">Original source, line 1182</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1182">Original source, line 1182</a>
 
 Enclosing declaration: [Ballpark::PyAddMushroom](Ballpark.h.md#s-a5993609977c4d78da955006)
 
@@ -25051,7 +25051,7 @@ PyObject* args
 
 **method** · `s-58f624df8aefbb202209d397`
 
-<a href="../../../../../src/Ballpark.h#L1183">Original source, line 1183</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1183">Original source, line 1183</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25088,7 +25088,7 @@ PyObject* PyInitializeBubbles ( PyObject* args );
 
 **parameter** · `s-62d404577983e04e8c2b4fb8`
 
-<a href="../../../../../src/Ballpark.h#L1183">Original source, line 1183</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1183">Original source, line 1183</a>
 
 Enclosing declaration: [Ballpark::PyInitializeBubbles](Ballpark.h.md#s-58f624df8aefbb202209d397)
 
@@ -25116,7 +25116,7 @@ PyObject* args
 
 **method** · `s-dd9a84d503a28ce310edc04e`
 
-<a href="../../../../../src/Ballpark.h#L1184">Original source, line 1184</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1184">Original source, line 1184</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25153,7 +25153,7 @@ PyObject* PyGetAccuracy ( PyObject* args );
 
 **parameter** · `s-ea9d89f2b244cf32c583c49a`
 
-<a href="../../../../../src/Ballpark.h#L1184">Original source, line 1184</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1184">Original source, line 1184</a>
 
 Enclosing declaration: [Ballpark::PyGetAccuracy](Ballpark.h.md#s-dd9a84d503a28ce310edc04e)
 
@@ -25181,7 +25181,7 @@ PyObject* args
 
 **method** · `s-4415d4840541c7c9920598df`
 
-<a href="../../../../../src/Ballpark.h#L1185">Original source, line 1185</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1185">Original source, line 1185</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25218,7 +25218,7 @@ PyObject* PyAddProximitySensor ( PyObject* args );
 
 **parameter** · `s-bfc642da655e193b6e6f15df`
 
-<a href="../../../../../src/Ballpark.h#L1185">Original source, line 1185</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1185">Original source, line 1185</a>
 
 Enclosing declaration: [Ballpark::PyAddProximitySensor](Ballpark.h.md#s-4415d4840541c7c9920598df)
 
@@ -25246,7 +25246,7 @@ PyObject* args
 
 **method** · `s-d9583d1182ac37f9f2f7303f`
 
-<a href="../../../../../src/Ballpark.h#L1186">Original source, line 1186</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1186">Original source, line 1186</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25283,7 +25283,7 @@ PyObject* PyRemoveProximitySensor ( PyObject* args );
 
 **parameter** · `s-4c4f178ed58de5148902b18c`
 
-<a href="../../../../../src/Ballpark.h#L1186">Original source, line 1186</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1186">Original source, line 1186</a>
 
 Enclosing declaration: [Ballpark::PyRemoveProximitySensor](Ballpark.h.md#s-d9583d1182ac37f9f2f7303f)
 
@@ -25311,7 +25311,7 @@ PyObject* args
 
 **method** · `s-6771d5438422d4041da4bd19`
 
-<a href="../../../../../src/Ballpark.h#L1187">Original source, line 1187</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1187">Original source, line 1187</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25348,7 +25348,7 @@ PyObject* PyCheckVisibility ( PyObject* args );
 
 **parameter** · `s-286bfdc93ae6b4edf30f3acd`
 
-<a href="../../../../../src/Ballpark.h#L1187">Original source, line 1187</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1187">Original source, line 1187</a>
 
 Enclosing declaration: [Ballpark::PyCheckVisibility](Ballpark.h.md#s-6771d5438422d4041da4bd19)
 
@@ -25376,7 +25376,7 @@ PyObject* args
 
 **method** · `s-d4c19a7e6a87f602992e6a26`
 
-<a href="../../../../../src/Ballpark.h#L1188">Original source, line 1188</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1188">Original source, line 1188</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25413,7 +25413,7 @@ PyObject* PyCloakBall ( PyObject* args );
 
 **parameter** · `s-4107c9603d8854ad83979cde`
 
-<a href="../../../../../src/Ballpark.h#L1188">Original source, line 1188</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1188">Original source, line 1188</a>
 
 Enclosing declaration: [Ballpark::PyCloakBall](Ballpark.h.md#s-d4c19a7e6a87f602992e6a26)
 
@@ -25441,7 +25441,7 @@ PyObject* args
 
 **method** · `s-7892ed8dc0c139842563d402`
 
-<a href="../../../../../src/Ballpark.h#L1189">Original source, line 1189</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1189">Original source, line 1189</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25478,7 +25478,7 @@ PyObject* PyUncloakBall ( PyObject* args );
 
 **parameter** · `s-6097a3ea769096e3ef847939`
 
-<a href="../../../../../src/Ballpark.h#L1189">Original source, line 1189</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1189">Original source, line 1189</a>
 
 Enclosing declaration: [Ballpark::PyUncloakBall](Ballpark.h.md#s-7892ed8dc0c139842563d402)
 
@@ -25506,7 +25506,7 @@ PyObject* args
 
 **method** · `s-80dacf567575c5e6f4c9782c`
 
-<a href="../../../../../src/Ballpark.h#L1190">Original source, line 1190</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1190">Original source, line 1190</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25543,7 +25543,7 @@ PyObject* PyGetBallIdsInRange ( PyObject* args );
 
 **parameter** · `s-12c96665281f5f9a90804b7e`
 
-<a href="../../../../../src/Ballpark.h#L1190">Original source, line 1190</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1190">Original source, line 1190</a>
 
 Enclosing declaration: [Ballpark::PyGetBallIdsInRange](Ballpark.h.md#s-80dacf567575c5e6f4c9782c)
 
@@ -25571,7 +25571,7 @@ PyObject* args
 
 **method** · `s-f9948fe3502e12b3c71f95d7`
 
-<a href="../../../../../src/Ballpark.h#L1191">Original source, line 1191</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1191">Original source, line 1191</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25608,7 +25608,7 @@ PyObject* PyGetBallIdsAndDistInRange ( PyObject* args );
 
 **parameter** · `s-a978f6839f9ebe69480e2997`
 
-<a href="../../../../../src/Ballpark.h#L1191">Original source, line 1191</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1191">Original source, line 1191</a>
 
 Enclosing declaration: [Ballpark::PyGetBallIdsAndDistInRange](Ballpark.h.md#s-f9948fe3502e12b3c71f95d7)
 
@@ -25636,7 +25636,7 @@ PyObject* args
 
 **method** · `s-f3a2e4cf87c4ac0df44105e2`
 
-<a href="../../../../../src/Ballpark.h#L1192">Original source, line 1192</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1192">Original source, line 1192</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25673,7 +25673,7 @@ PyObject* PyGetSurfaceDist ( PyObject* args );
 
 **parameter** · `s-a5ec7060a4291ad977befcb2`
 
-<a href="../../../../../src/Ballpark.h#L1192">Original source, line 1192</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1192">Original source, line 1192</a>
 
 Enclosing declaration: [Ballpark::PyGetSurfaceDist](Ballpark.h.md#s-f3a2e4cf87c4ac0df44105e2)
 
@@ -25701,7 +25701,7 @@ PyObject* args
 
 **method** · `s-fa58666f8e95e36dd400954e`
 
-<a href="../../../../../src/Ballpark.h#L1193">Original source, line 1193</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1193">Original source, line 1193</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25738,7 +25738,7 @@ PyObject* PyGetCenterDist ( PyObject* args );
 
 **parameter** · `s-7086507f7bf2046883f281c6`
 
-<a href="../../../../../src/Ballpark.h#L1193">Original source, line 1193</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1193">Original source, line 1193</a>
 
 Enclosing declaration: [Ballpark::PyGetCenterDist](Ballpark.h.md#s-fa58666f8e95e36dd400954e)
 
@@ -25766,7 +25766,7 @@ PyObject* args
 
 **method** · `s-665dff72f061414cc674863b`
 
-<a href="../../../../../src/Ballpark.h#L1194">Original source, line 1194</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1194">Original source, line 1194</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25803,7 +25803,7 @@ PyObject* PyScanCone ( PyObject* args );
 
 **parameter** · `s-7d66ab7bae5b01a688e9894e`
 
-<a href="../../../../../src/Ballpark.h#L1194">Original source, line 1194</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1194">Original source, line 1194</a>
 
 Enclosing declaration: [Ballpark::PyScanCone](Ballpark.h.md#s-665dff72f061414cc674863b)
 
@@ -25831,7 +25831,7 @@ PyObject* args
 
 **method** · `s-0ed925d699c67944eb13bcc1`
 
-<a href="../../../../../src/Ballpark.h#L1195">Original source, line 1195</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1195">Original source, line 1195</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25868,7 +25868,7 @@ PyObject* PyGetBallBox ( PyObject* args );
 
 **parameter** · `s-d1b436bd1cb4b63934c8e067`
 
-<a href="../../../../../src/Ballpark.h#L1195">Original source, line 1195</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1195">Original source, line 1195</a>
 
 Enclosing declaration: [Ballpark::PyGetBallBox](Ballpark.h.md#s-0ed925d699c67944eb13bcc1)
 
@@ -25896,7 +25896,7 @@ PyObject* args
 
 **method** · `s-b2b3308bf2005b5438db8626`
 
-<a href="../../../../../src/Ballpark.h#L1196">Original source, line 1196</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1196">Original source, line 1196</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25933,7 +25933,7 @@ PyObject* PyGetStaticCollidableBox ( PyObject* args );
 
 **parameter** · `s-20d0e2605bd417984687fad3`
 
-<a href="../../../../../src/Ballpark.h#L1196">Original source, line 1196</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1196">Original source, line 1196</a>
 
 Enclosing declaration: [Ballpark::PyGetStaticCollidableBox](Ballpark.h.md#s-b2b3308bf2005b5438db8626)
 
@@ -25961,7 +25961,7 @@ PyObject* args
 
 **method** · `s-d0c8066f0717f754187a2ef8`
 
-<a href="../../../../../src/Ballpark.h#L1197">Original source, line 1197</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1197">Original source, line 1197</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -25998,7 +25998,7 @@ PyObject* PyEvolve ( PyObject* args );
 
 **parameter** · `s-06451f2d522406b0241e6fa2`
 
-<a href="../../../../../src/Ballpark.h#L1197">Original source, line 1197</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1197">Original source, line 1197</a>
 
 Enclosing declaration: [Ballpark::PyEvolve](Ballpark.h.md#s-d0c8066f0717f754187a2ef8)
 
@@ -26026,7 +26026,7 @@ PyObject* args
 
 **method** · `s-fd5f06eb4f59cf8fdc909b43`
 
-<a href="../../../../../src/Ballpark.h#L1198">Original source, line 1198</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1198">Original source, line 1198</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26063,7 +26063,7 @@ PyObject* PyPause ( PyObject* args );
 
 **parameter** · `s-ac76b81b95b0c8501d2062c2`
 
-<a href="../../../../../src/Ballpark.h#L1198">Original source, line 1198</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1198">Original source, line 1198</a>
 
 Enclosing declaration: [Ballpark::PyPause](Ballpark.h.md#s-fd5f06eb4f59cf8fdc909b43)
 
@@ -26091,7 +26091,7 @@ PyObject* args
 
 **method** · `s-af36c1ea98a983afe9334eb8`
 
-<a href="../../../../../src/Ballpark.h#L1199">Original source, line 1199</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1199">Original source, line 1199</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26128,7 +26128,7 @@ PyObject* PyStart ( PyObject* args );
 
 **parameter** · `s-82b982aebfe7f1b8f61881eb`
 
-<a href="../../../../../src/Ballpark.h#L1199">Original source, line 1199</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1199">Original source, line 1199</a>
 
 Enclosing declaration: [Ballpark::PyStart](Ballpark.h.md#s-af36c1ea98a983afe9334eb8)
 
@@ -26156,7 +26156,7 @@ PyObject* args
 
 **method** · `s-30655de3473f64c48a6b592e`
 
-<a href="../../../../../src/Ballpark.h#L1200">Original source, line 1200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1200">Original source, line 1200</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26193,7 +26193,7 @@ PyObject* PyReadFullStateFromStream ( PyObject* args );
 
 **parameter** · `s-acff793a6ba4028cb0037b8e`
 
-<a href="../../../../../src/Ballpark.h#L1200">Original source, line 1200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1200">Original source, line 1200</a>
 
 Enclosing declaration: [Ballpark::PyReadFullStateFromStream](Ballpark.h.md#s-30655de3473f64c48a6b592e)
 
@@ -26221,7 +26221,7 @@ PyObject* args
 
 **method** · `s-37f7168471c96a0b66ca3756`
 
-<a href="../../../../../src/Ballpark.h#L1201">Original source, line 1201</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1201">Original source, line 1201</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26258,7 +26258,7 @@ PyObject* PyWriteFullStateToStream ( PyObject* args );
 
 **parameter** · `s-7ae3bad81e0c4419495c1dd9`
 
-<a href="../../../../../src/Ballpark.h#L1201">Original source, line 1201</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1201">Original source, line 1201</a>
 
 Enclosing declaration: [Ballpark::PyWriteFullStateToStream](Ballpark.h.md#s-37f7168471c96a0b66ca3756)
 
@@ -26286,7 +26286,7 @@ PyObject* args
 
 **method** · `s-e175b95a57383244d45d419f`
 
-<a href="../../../../../src/Ballpark.h#L1202">Original source, line 1202</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1202">Original source, line 1202</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26323,7 +26323,7 @@ PyObject* PyWriteBallsToStream ( PyObject* args );
 
 **parameter** · `s-e4dda80be5e665bd7b01e84a`
 
-<a href="../../../../../src/Ballpark.h#L1202">Original source, line 1202</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1202">Original source, line 1202</a>
 
 Enclosing declaration: [Ballpark::PyWriteBallsToStream](Ballpark.h.md#s-e175b95a57383244d45d419f)
 
@@ -26351,7 +26351,7 @@ PyObject* args
 
 **method** · `s-f4afbd65e48f8d6afda1bab2`
 
-<a href="../../../../../src/Ballpark.h#L1203">Original source, line 1203</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1203">Original source, line 1203</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26388,7 +26388,7 @@ PyObject* PyCopyBubbles ( PyObject* args );
 
 **parameter** · `s-996e3cfefc82c61eadae77ac`
 
-<a href="../../../../../src/Ballpark.h#L1203">Original source, line 1203</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1203">Original source, line 1203</a>
 
 Enclosing declaration: [Ballpark::PyCopyBubbles](Ballpark.h.md#s-f4afbd65e48f8d6afda1bab2)
 
@@ -26416,7 +26416,7 @@ PyObject* args
 
 **method** · `s-e953fa839f78aa64d5351ec4`
 
-<a href="../../../../../src/Ballpark.h#L1204">Original source, line 1204</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1204">Original source, line 1204</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26453,7 +26453,7 @@ PyObject* PyAdditionsAndDeletions ( PyObject* args );
 
 **parameter** · `s-a533246fd0116afb2616286a`
 
-<a href="../../../../../src/Ballpark.h#L1204">Original source, line 1204</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1204">Original source, line 1204</a>
 
 Enclosing declaration: [Ballpark::PyAdditionsAndDeletions](Ballpark.h.md#s-e953fa839f78aa64d5351ec4)
 
@@ -26481,7 +26481,7 @@ PyObject* args
 
 **method** · `s-f6925b43d42e45bbddb182f5`
 
-<a href="../../../../../src/Ballpark.h#L1205">Original source, line 1205</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1205">Original source, line 1205</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26518,7 +26518,7 @@ PyObject* PySetBoid ( PyObject* args );
 
 **parameter** · `s-34d8ca95f9028f882d71d0b4`
 
-<a href="../../../../../src/Ballpark.h#L1205">Original source, line 1205</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1205">Original source, line 1205</a>
 
 Enclosing declaration: [Ballpark::PySetBoid](Ballpark.h.md#s-f6925b43d42e45bbddb182f5)
 
@@ -26546,7 +26546,7 @@ PyObject* args
 
 **method** · `s-6ae659a0bef69e85e1e1024f`
 
-<a href="../../../../../src/Ballpark.h#L1206">Original source, line 1206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1206">Original source, line 1206</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26583,7 +26583,7 @@ PyObject* PyGetRemoteFollowers ( PyObject* args );
 
 **parameter** · `s-54673a571a651ac2ba4c7894`
 
-<a href="../../../../../src/Ballpark.h#L1206">Original source, line 1206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1206">Original source, line 1206</a>
 
 Enclosing declaration: [Ballpark::PyGetRemoteFollowers](Ballpark.h.md#s-6ae659a0bef69e85e1e1024f)
 
@@ -26611,7 +26611,7 @@ PyObject* args
 
 **method** · `s-9bb0dc8ec4041ffee840fbc6`
 
-<a href="../../../../../src/Ballpark.h#L1207">Original source, line 1207</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1207">Original source, line 1207</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26648,7 +26648,7 @@ PyObject* PyGetFollowers ( PyObject* args );
 
 **parameter** · `s-e99936652f4fdb136ed81c9f`
 
-<a href="../../../../../src/Ballpark.h#L1207">Original source, line 1207</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1207">Original source, line 1207</a>
 
 Enclosing declaration: [Ballpark::PyGetFollowers](Ballpark.h.md#s-9bb0dc8ec4041ffee840fbc6)
 
@@ -26676,7 +26676,7 @@ PyObject* args
 
 **method** · `s-86b8a6480c6fe0bd9ac91c3e`
 
-<a href="../../../../../src/Ballpark.h#L1208">Original source, line 1208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1208">Original source, line 1208</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26713,7 +26713,7 @@ PyObject* PyGetActiveBoxes ( PyObject* args );
 
 **parameter** · `s-ae81d420a75b7e7d7fbfcb38`
 
-<a href="../../../../../src/Ballpark.h#L1208">Original source, line 1208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1208">Original source, line 1208</a>
 
 Enclosing declaration: [Ballpark::PyGetActiveBoxes](Ballpark.h.md#s-86b8a6480c6fe0bd9ac91c3e)
 
@@ -26741,7 +26741,7 @@ PyObject* args
 
 **method** · `s-a548e835da7fa9eb018c6ad2`
 
-<a href="../../../../../src/Ballpark.h#L1209">Original source, line 1209</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1209">Original source, line 1209</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26778,7 +26778,7 @@ PyObject* PySetBoxObject ( PyObject* args );
 
 **parameter** · `s-b7cbea792599863df888e545`
 
-<a href="../../../../../src/Ballpark.h#L1209">Original source, line 1209</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1209">Original source, line 1209</a>
 
 Enclosing declaration: [Ballpark::PySetBoxObject](Ballpark.h.md#s-a548e835da7fa9eb018c6ad2)
 
@@ -26806,7 +26806,7 @@ PyObject* args
 
 **method** · `s-bbcec86b52b858a7d3268089`
 
-<a href="../../../../../src/Ballpark.h#L1210">Original source, line 1210</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1210">Original source, line 1210</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26843,7 +26843,7 @@ PyObject* PyGetBoxObject ( PyObject* args );
 
 **parameter** · `s-eee2ebd8011ac490ed94e98b`
 
-<a href="../../../../../src/Ballpark.h#L1210">Original source, line 1210</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1210">Original source, line 1210</a>
 
 Enclosing declaration: [Ballpark::PyGetBoxObject](Ballpark.h.md#s-bbcec86b52b858a7d3268089)
 
@@ -26871,7 +26871,7 @@ PyObject* args
 
 **method** · `s-1cd80471ac82732a2b22c714`
 
-<a href="../../../../../src/Ballpark.h#L1211">Original source, line 1211</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1211">Original source, line 1211</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26908,7 +26908,7 @@ PyObject* PySetBallTroll ( PyObject* args );
 
 **parameter** · `s-4453580d28f9674a46df4c03`
 
-<a href="../../../../../src/Ballpark.h#L1211">Original source, line 1211</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1211">Original source, line 1211</a>
 
 Enclosing declaration: [Ballpark::PySetBallTroll](Ballpark.h.md#s-1cd80471ac82732a2b22c714)
 
@@ -26936,7 +26936,7 @@ PyObject* args
 
 **method** · `s-1819a983139f258bb69658ee`
 
-<a href="../../../../../src/Ballpark.h#L1212">Original source, line 1212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1212">Original source, line 1212</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -26973,7 +26973,7 @@ PyObject* PySetBallRigid ( PyObject* args );
 
 **parameter** · `s-8cff2f0dce0d62c7b489682a`
 
-<a href="../../../../../src/Ballpark.h#L1212">Original source, line 1212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1212">Original source, line 1212</a>
 
 Enclosing declaration: [Ballpark::PySetBallRigid](Ballpark.h.md#s-1819a983139f258bb69658ee)
 
@@ -27001,7 +27001,7 @@ PyObject* args
 
 **method** · `s-d7f853ef74a52a45e200d6a3`
 
-<a href="../../../../../src/Ballpark.h#L1213">Original source, line 1213</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1213">Original source, line 1213</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27038,7 +27038,7 @@ PyObject* PySetBallHarmonic ( PyObject* args );
 
 **parameter** · `s-40c6013f1e2fc23feaa9302a`
 
-<a href="../../../../../src/Ballpark.h#L1213">Original source, line 1213</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1213">Original source, line 1213</a>
 
 Enclosing declaration: [Ballpark::PySetBallHarmonic](Ballpark.h.md#s-d7f853ef74a52a45e200d6a3)
 
@@ -27066,7 +27066,7 @@ PyObject* args
 
 **method** · `s-4941388a76d379c9d62b98c2`
 
-<a href="../../../../../src/Ballpark.h#L1214">Original source, line 1214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1214">Original source, line 1214</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27103,7 +27103,7 @@ PyObject* PyGetBoxCenter ( PyObject* args );
 
 **parameter** · `s-6db3756aa4ac6da9dfa4fe3f`
 
-<a href="../../../../../src/Ballpark.h#L1214">Original source, line 1214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1214">Original source, line 1214</a>
 
 Enclosing declaration: [Ballpark::PyGetBoxCenter](Ballpark.h.md#s-4941388a76d379c9d62b98c2)
 
@@ -27131,7 +27131,7 @@ PyObject* args
 
 **method** · `s-c4e83a5709df38635847f6f3`
 
-<a href="../../../../../src/Ballpark.h#L1215">Original source, line 1215</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1215">Original source, line 1215</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27168,7 +27168,7 @@ PyObject* PyGetBubbleAtCoordinates ( PyObject* args );
 
 **parameter** · `s-7fef423c40ea26ed04dbf6ac`
 
-<a href="../../../../../src/Ballpark.h#L1215">Original source, line 1215</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1215">Original source, line 1215</a>
 
 Enclosing declaration: [Ballpark::PyGetBubbleAtCoordinates](Ballpark.h.md#s-c4e83a5709df38635847f6f3)
 
@@ -27196,7 +27196,7 @@ PyObject* args
 
 **method** · `s-0a598f077d5d5b8ebef1891c`
 
-<a href="../../../../../src/Ballpark.h#L1216">Original source, line 1216</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1216">Original source, line 1216</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27233,7 +27233,7 @@ PyObject* PyGetCurrentEgoPos ( PyObject* args );
 
 **parameter** · `s-edecd7d1b2956782cba1f703`
 
-<a href="../../../../../src/Ballpark.h#L1216">Original source, line 1216</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1216">Original source, line 1216</a>
 
 Enclosing declaration: [Ballpark::PyGetCurrentEgoPos](Ballpark.h.md#s-0a598f077d5d5b8ebef1891c)
 
@@ -27261,7 +27261,7 @@ PyObject* args
 
 **method** · `s-4f706c5498533e0e543dc4f0`
 
-<a href="../../../../../src/Ballpark.h#L1217">Original source, line 1217</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1217">Original source, line 1217</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27298,7 +27298,7 @@ PyObject* PyLaunchMissile ( PyObject* args );
 
 **parameter** · `s-16e7f8496d00edac10aaf789`
 
-<a href="../../../../../src/Ballpark.h#L1217">Original source, line 1217</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1217">Original source, line 1217</a>
 
 Enclosing declaration: [Ballpark::PyLaunchMissile](Ballpark.h.md#s-4f706c5498533e0e543dc4f0)
 
@@ -27326,7 +27326,7 @@ PyObject* args
 
 **method** · `s-1c489e5566b23f8bf55e84a7`
 
-<a href="../../../../../src/Ballpark.h#L1218">Original source, line 1218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1218">Original source, line 1218</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27363,7 +27363,7 @@ PyObject* PySetBallFormation ( PyObject* args );
 
 **parameter** · `s-fafc19ce98e8abb76c1bd9f9`
 
-<a href="../../../../../src/Ballpark.h#L1218">Original source, line 1218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1218">Original source, line 1218</a>
 
 Enclosing declaration: [Ballpark::PySetBallFormation](Ballpark.h.md#s-1c489e5566b23f8bf55e84a7)
 
@@ -27391,7 +27391,7 @@ PyObject* args
 
 **method** · `s-bcb8888a482a8a3cad0c8eb3`
 
-<a href="../../../../../src/Ballpark.h#L1219">Original source, line 1219</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1219">Original source, line 1219</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27428,7 +27428,7 @@ PyObject* PyFormationFollow ( PyObject* args );
 
 **parameter** · `s-3ee99cdd6a8d85396f9fe32b`
 
-<a href="../../../../../src/Ballpark.h#L1219">Original source, line 1219</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1219">Original source, line 1219</a>
 
 Enclosing declaration: [Ballpark::PyFormationFollow](Ballpark.h.md#s-bcb8888a482a8a3cad0c8eb3)
 
@@ -27456,7 +27456,7 @@ PyObject* args
 
 **method** · `s-8df065d0c06cf3d7a28cf063`
 
-<a href="../../../../../src/Ballpark.h#L1220">Original source, line 1220</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1220">Original source, line 1220</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27493,7 +27493,7 @@ PyObject* PyLoadFormations ( PyObject* args );
 
 **parameter** · `s-ec4b5b3a79df57aa665bbbd1`
 
-<a href="../../../../../src/Ballpark.h#L1220">Original source, line 1220</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1220">Original source, line 1220</a>
 
 Enclosing declaration: [Ballpark::PyLoadFormations](Ballpark.h.md#s-8df065d0c06cf3d7a28cf063)
 
@@ -27521,7 +27521,7 @@ PyObject* args
 
 **method** · `s-988af3feecace6127513e763`
 
-<a href="../../../../../src/Ballpark.h#L1221">Original source, line 1221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1221">Original source, line 1221</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27558,7 +27558,7 @@ PyObject* PySetBallNotInParkCallback ( PyObject* args );
 
 **parameter** · `s-82ea042f56b2fbe052088337`
 
-<a href="../../../../../src/Ballpark.h#L1221">Original source, line 1221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1221">Original source, line 1221</a>
 
 Enclosing declaration: [Ballpark::PySetBallNotInParkCallback](Ballpark.h.md#s-988af3feecace6127513e763)
 
@@ -27586,7 +27586,7 @@ PyObject* args
 
 **method** · `s-5e9c13803251b5270c816c7a`
 
-<a href="../../../../../src/Ballpark.h#L1222">Original source, line 1222</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1222">Original source, line 1222</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27623,7 +27623,7 @@ PyObject* PyEntityWarpIn ( PyObject* args );
 
 **parameter** · `s-1c77413a62b55200b844f8ac`
 
-<a href="../../../../../src/Ballpark.h#L1222">Original source, line 1222</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1222">Original source, line 1222</a>
 
 Enclosing declaration: [Ballpark::PyEntityWarpIn](Ballpark.h.md#s-5e9c13803251b5270c816c7a)
 
@@ -27651,7 +27651,7 @@ PyObject* args
 
 **method** · `s-122d39ef0b2ccc59732aeb83`
 
-<a href="../../../../../src/Ballpark.h#L1223">Original source, line 1223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1223">Original source, line 1223</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27688,7 +27688,7 @@ PyObject* PyAdjustTimes ( PyObject* args );
 
 **parameter** · `s-1b0ee8d13e05b645f49ee34d`
 
-<a href="../../../../../src/Ballpark.h#L1223">Original source, line 1223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1223">Original source, line 1223</a>
 
 Enclosing declaration: [Ballpark::PyAdjustTimes](Ballpark.h.md#s-122d39ef0b2ccc59732aeb83)
 
@@ -27716,7 +27716,7 @@ PyObject* args
 
 **method** · `s-6a0971ec6fb78921cfb35a76`
 
-<a href="../../../../../src/Ballpark.h#L1224">Original source, line 1224</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1224">Original source, line 1224</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27753,7 +27753,7 @@ PyObject* PyGetBallBoxKeys(PyObject* args);
 
 **parameter** · `s-8952fd094ddb41978ee20a2d`
 
-<a href="../../../../../src/Ballpark.h#L1224">Original source, line 1224</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1224">Original source, line 1224</a>
 
 Enclosing declaration: [Ballpark::PyGetBallBoxKeys](Ballpark.h.md#s-6a0971ec6fb78921cfb35a76)
 
@@ -27781,7 +27781,7 @@ PyObject* args
 
 **method** · `s-112bab95871c78d45b0f1d0a`
 
-<a href="../../../../../src/Ballpark.h#L1225">Original source, line 1225</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1225">Original source, line 1225</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27818,7 +27818,7 @@ PyObject* PyGetBoxChildren(PyObject* args);
 
 **parameter** · `s-0fe97bba4ed0b0338ea7d5ad`
 
-<a href="../../../../../src/Ballpark.h#L1225">Original source, line 1225</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1225">Original source, line 1225</a>
 
 Enclosing declaration: [Ballpark::PyGetBoxChildren](Ballpark.h.md#s-112bab95871c78d45b0f1d0a)
 
@@ -27846,7 +27846,7 @@ PyObject* args
 
 **method** · `s-bc18f3c8db42ad526359d581`
 
-<a href="../../../../../src/Ballpark.h#L1226">Original source, line 1226</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1226">Original source, line 1226</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27883,7 +27883,7 @@ PyObject* PyGetBoxKey(PyObject* args);
 
 **parameter** · `s-c28f5978380e5ddeae639eda`
 
-<a href="../../../../../src/Ballpark.h#L1226">Original source, line 1226</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1226">Original source, line 1226</a>
 
 Enclosing declaration: [Ballpark::PyGetBoxKey](Ballpark.h.md#s-bc18f3c8db42ad526359d581)
 
@@ -27911,7 +27911,7 @@ PyObject* args
 
 **method** · `s-bb0588c0eae7364ad625a4c7`
 
-<a href="../../../../../src/Ballpark.h#L1227">Original source, line 1227</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1227">Original source, line 1227</a>
 
 Enclosing declaration: [Ballpark](Ballpark.h.md#s-a4d1785e380e570b0729642b)
 
@@ -27948,7 +27948,7 @@ PyObject* PyEnableIterativeCollision( PyObject* args );
 
 **parameter** · `s-fb15eaa606790217a8eb2bb1`
 
-<a href="../../../../../src/Ballpark.h#L1227">Original source, line 1227</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1227">Original source, line 1227</a>
 
 Enclosing declaration: [Ballpark::PyEnableIterativeCollision](Ballpark.h.md#s-bb0588c0eae7364ad625a4c7)
 
@@ -27976,7 +27976,7 @@ PyObject* args
 
 **macro\_use** · `s-b14dda53cb6afd6f58feaf59`
 
-<a href="../../../../../src/Ballpark.h#L1230">Original source, line 1230</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ballpark.h#L1230">Original source, line 1230</a>
 
 ```cpp
 TYPEDEF_BLUECLASS(Ballpark)

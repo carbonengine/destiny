@@ -10,7 +10,7 @@ Source SHA-256: `0eac9f7c1cf6d715f40116674910c7730ce37e5e87fd64b11aa77e5304523ec
 
 **macro\_definition** · `s-051f51a12e75bde286fe7d56`
 
-<a href="../../../../../src/IBall.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IBall.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _IBall_H_
@@ -34,7 +34,7 @@ Source SHA-256: `0eac9f7c1cf6d715f40116674910c7730ce37e5e87fd64b11aa77e5304523ec
 
 **include** · `s-f0c3d86c3df8f11cfb55ddd9`
 
-<a href="../../../../../src/IBall.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IBall.h#L6">Original source, line 6</a>
 
 ```cpp
 #include <ITriFunction.h>
@@ -58,7 +58,7 @@ Source SHA-256: `0eac9f7c1cf6d715f40116674910c7730ce37e5e87fd64b11aa77e5304523ec
 
 **macro\_use** · `s-c4b1fb1232eb819c502ea242`
 
-<a href="../../../../../src/IBall.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IBall.h#L8">Original source, line 8</a>
 
 Enclosing declaration: [IBall](IBall.h.md#s-39b3c1822c12f10b31080c1b)
 
@@ -88,7 +88,7 @@ BLUE_INTERFACE(IBall)
 
 **struct** · `s-39b3c1822c12f10b31080c1b`
 
-<a href="../../../../../src/IBall.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IBall.h#L8">Original source, line 8</a>
 
 ```cpp
 BLUE_INTERFACE(IBall) : IRoot

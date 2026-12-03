@@ -10,7 +10,7 @@ Source SHA-256: `e95856942d0a01b145e638ce6a0b95de455a504e1d9ff601f46a48c0665890e
 
 **include** · `s-c81795428ced1e4122eb39a2`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `e95856942d0a01b145e638ce6a0b95de455a504e1d9ff601f46a48c0665890e
 
 **include** · `s-81e7ce1380a9c8b155e5d61c`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "MiniBox.h"
@@ -38,7 +38,7 @@ Source SHA-256: `e95856942d0a01b145e638ce6a0b95de455a504e1d9ff601f46a48c0665890e
 
 **method** · `s-e3e79c4f7dc63e41de3ed52d`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 const Be::ClassInfo* MiniBox::ExposeToBlue()
@@ -60,7 +60,7 @@ const Be::ClassInfo* MiniBox::ExposeToBlue()
 
 **macro\_use** · `s-98d7453c55b9eef4203d1960`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -84,7 +84,7 @@ EXPOSURE_BEGIN(MiniBox, "")
 
 **macro\_use** · `s-4da9aa62015ca947a34afb01`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L10">Original source, line 10</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -107,7 +107,7 @@ MAP_INTERFACE(IRoot)
 
 **macro\_use** · `s-067a35dfc13486db2d367d17`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -130,7 +130,7 @@ MAP_INTERFACE(MiniBox)
 
 **macro\_use** · `s-bd173b1777492f590ccbc976`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -162,7 +162,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-ade464d7e37cb3ac343d2d26`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L25">Original source, line 25</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -194,7 +194,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-aebda258825fc0c85f444ca3`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L33">Original source, line 33</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -226,7 +226,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-01affe65c1cca30585a1b8bd`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L41">Original source, line 41</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -258,7 +258,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-d3ecadee13b049485711d9c6`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L51">Original source, line 51</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -290,7 +290,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-80847ffedbd75ee1801ece73`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L59">Original source, line 59</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L59">Original source, line 59</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -322,7 +322,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-9f60f4d74a1d81e2692fdd83`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -354,7 +354,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-2c2ee936a9371134ce7332ca`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L77">Original source, line 77</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -386,7 +386,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-a7261103244a0cb140a0423f`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L85">Original source, line 85</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L85">Original source, line 85</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -418,7 +418,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-78f98d7f7673f0bc72d4bf33`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L93">Original source, line 93</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L93">Original source, line 93</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -450,7 +450,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-430ac63a2b6180123654c8c5`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L103">Original source, line 103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L103">Original source, line 103</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -482,7 +482,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-8a0b7bbb9344a7fd7f81720a`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L111">Original source, line 111</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -514,7 +514,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-4e91a3f8ff0ffd0a7e9289f2`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L119">Original source, line 119</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -546,7 +546,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-590c868fbca09e3fbdc7bdf3`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L129">Original source, line 129</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L129">Original source, line 129</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 
@@ -576,7 +576,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-c27e8d49d9a8c6eb42612f8e`
 
-<a href="../../../../../src/MiniBox_Blue.cpp#L135">Original source, line 135</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox_Blue.cpp#L135">Original source, line 135</a>
 
 Enclosing declaration: [MiniBox::ExposeToBlue](MiniBox_Blue.cpp.md#s-e3e79c4f7dc63e41de3ed52d)
 

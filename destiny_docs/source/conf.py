@@ -8,10 +8,10 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Original Destiny C++ Reference'
+project = 'Destiny Architecture and Source Reference'
 copyright = '2026, CCP Games'
 author = 'CCP Games'
-release = '114e89f'
+release = ''
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration

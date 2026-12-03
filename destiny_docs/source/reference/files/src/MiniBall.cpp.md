@@ -10,7 +10,7 @@ Source SHA-256: `c8f961b90b1e96c2129e714727a77caf1f7056e221f44d16cbb66d07e3a4ed1
 
 **include** · `s-1bc0029c8c6e0ba46c3325c1`
 
-<a href="../../../../../src/MiniBall.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `c8f961b90b1e96c2129e714727a77caf1f7056e221f44d16cbb66d07e3a4ed1
 
 **include** · `s-fa10a7d315c6feebc1c4b367`
 
-<a href="../../../../../src/MiniBall.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "MiniBall.h"
@@ -38,7 +38,7 @@ Source SHA-256: `c8f961b90b1e96c2129e714727a77caf1f7056e221f44d16cbb66d07e3a4ed1
 
 **constructor** · `s-1c8856b69cc10b6033de0ddb`
 
-<a href="../../../../../src/MiniBall.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L13">Original source, line 13</a>
 
 ```cpp
 MiniBall::MiniBall(IRoot* lockobj) :
@@ -86,7 +86,7 @@ MiniBall::MiniBall(IRoot* lockobj) :
 
 **parameter** · `s-97869a49e0c659367b087173`
 
-<a href="../../../../../src/MiniBall.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [MiniBall::MiniBall](MiniBall.cpp.md#s-1c8856b69cc10b6033de0ddb)
 
@@ -106,7 +106,7 @@ IRoot* lockobj
 
 **destructor** · `s-ab50ab31ff823a8371e135b4`
 
-<a href="../../../../../src/MiniBall.cpp#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L23">Original source, line 23</a>
 
 ```cpp
 MiniBall::~MiniBall()
@@ -136,7 +136,7 @@ MiniBall::~MiniBall()
 
 **method** · `s-02ae3808f7f136ac05e5f299`
 
-<a href="../../../../../src/MiniBall.cpp#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L34">Original source, line 34</a>
 
 ```cpp
 PyObject* MiniBall::Py__init__(
@@ -185,7 +185,7 @@ PyObject* MiniBall::Py__init__(
 
 **parameter** · `s-37a2373edd218f92b15a3cab`
 
-<a href="../../../../../src/MiniBall.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [MiniBall::Py\_\_init\_\_](MiniBall.cpp.md#s-02ae3808f7f136ac05e5f299)
 
@@ -205,7 +205,7 @@ PyObject* args
 
 **macro\_use** · `s-0d33a209b7d0cb133eae8d80`
 
-<a href="../../../../../src/MiniBall.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L41">Original source, line 41</a>
 
 Enclosing declaration: [MiniBall::Py\_\_init\_\_](MiniBall.cpp.md#s-02ae3808f7f136ac05e5f299)
 
@@ -228,7 +228,7 @@ Py_INCREF(Py_None)
 
 **macro\_use** · `s-0f8a180c36aef485a22e0219`
 
-<a href="../../../../../src/MiniBall.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L41">Original source, line 41</a>
 
 Enclosing declaration: [Py\_INCREF](MiniBall.cpp.md#s-0d33a209b7d0cb133eae8d80)
 
@@ -248,7 +248,7 @@ Py_None
 
 **macro\_use** · `s-73073a8233db5b9092d6bb3a`
 
-<a href="../../../../../src/MiniBall.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBall.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [MiniBall::Py\_\_init\_\_](MiniBall.cpp.md#s-02ae3808f7f136ac05e5f299)
 

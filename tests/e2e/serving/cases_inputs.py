@@ -134,6 +134,8 @@ def agility(s, field):
     p = s.place("invalid")
     for v in (0, -1):
         expect("INVALID_ARGUMENT", s.spawn, p, 1, "invalid", **{field: v})
+    assert not s.snapshot(p).records
+    s.retire(p)
     action = {"gotoDirection": {"y": 1}}
     flags = {"maxAngularSpeedRadS": 2}
     a = path(s, "absent", flags, action)

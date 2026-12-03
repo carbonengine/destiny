@@ -10,7 +10,7 @@ Source SHA-256: `a0311a2fbef3d973f6675fcebe718c7be6978aa0a15927a51fc4cf0aa40c64d
 
 **macro\_definition** · `s-c1762ca2119014204eacc5cd`
 
-<a href="../../../../../src/Quaternion.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L4">Original source, line 4</a>
 
 ```cpp
 #define DESTINY_QUATERNION
@@ -34,7 +34,7 @@ Source SHA-256: `a0311a2fbef3d973f6675fcebe718c7be6978aa0a15927a51fc4cf0aa40c64d
 
 **struct** · `s-bc6222305d13dc25ef68c69c`
 
-<a href="../../../../../src/Quaternion.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L6">Original source, line 6</a>
 
 ```cpp
 struct QuaternionD
@@ -60,7 +60,7 @@ struct QuaternionD
 
 **constructor** · `s-d0e60bdbf9fad7d0eee2941c`
 
-<a href="../../../../../src/Quaternion.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L9">Original source, line 9</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -88,7 +88,7 @@ QuaternionD() : w(1.0)
 
 **constructor** · `s-690f4b86656100de4cfc158b`
 
-<a href="../../../../../src/Quaternion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -142,7 +142,7 @@ QuaternionD( double _w, double _x, double _y, double _z )
 
 **parameter** · `s-3692241742cb7ddc14f081c3`
 
-<a href="../../../../../src/Quaternion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-690f4b86656100de4cfc158b)
 
@@ -170,7 +170,7 @@ double _w
 
 **parameter** · `s-383726571e1b2c0426e464f8`
 
-<a href="../../../../../src/Quaternion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-690f4b86656100de4cfc158b)
 
@@ -198,7 +198,7 @@ double _x
 
 **parameter** · `s-90accbdb4b71c3c214cbde9b`
 
-<a href="../../../../../src/Quaternion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-690f4b86656100de4cfc158b)
 
@@ -226,7 +226,7 @@ double _y
 
 **parameter** · `s-61bb50e49f2dc2610f0a0fdf`
 
-<a href="../../../../../src/Quaternion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-690f4b86656100de4cfc158b)
 
@@ -254,7 +254,7 @@ double _z
 
 **constructor** · `s-245da2693e9b85cd55f88712`
 
-<a href="../../../../../src/Quaternion.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -296,7 +296,7 @@ QuaternionD(  Vector3d axis, double angle)
 
 **parameter** · `s-df37520da4478cd21a70eab2`
 
-<a href="../../../../../src/Quaternion.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-245da2693e9b85cd55f88712)
 
@@ -324,7 +324,7 @@ Vector3d axis
 
 **parameter** · `s-710830f851043c2ffbcaf679`
 
-<a href="../../../../../src/Quaternion.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-245da2693e9b85cd55f88712)
 
@@ -352,7 +352,7 @@ double angle
 
 **constructor** · `s-6b41fbd4d9ee9a7b43cf4460`
 
-<a href="../../../../../src/Quaternion.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -394,7 +394,7 @@ QuaternionD(  double _w, const Vector3d& _v)
 
 **parameter** · `s-cdb4eee4470e703a0af6e203`
 
-<a href="../../../../../src/Quaternion.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-6b41fbd4d9ee9a7b43cf4460)
 
@@ -422,7 +422,7 @@ double _w
 
 **parameter** · `s-10ab6ad277b390edb54e05a4`
 
-<a href="../../../../../src/Quaternion.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [QuaternionD::QuaternionD](Quaternion.h.md#s-6b41fbd4d9ee9a7b43cf4460)
 
@@ -450,7 +450,7 @@ const Vector3d& _v
 
 **operator** · `s-49ff9d5c5f4183703ee453ae`
 
-<a href="../../../../../src/Quaternion.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -483,7 +483,7 @@ QuaternionD& operator += ( const QuaternionD& q)
 
 **parameter** · `s-b5507ff3ed422ac695bc9063`
 
-<a href="../../../../../src/Quaternion.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [QuaternionD::operator +=](Quaternion.h.md#s-49ff9d5c5f4183703ee453ae)
 
@@ -511,7 +511,7 @@ const QuaternionD& q
 
 **operator** · `s-ced9e664d5efe8474828110e`
 
-<a href="../../../../../src/Quaternion.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -540,7 +540,7 @@ QuaternionD& operator -= ( const QuaternionD& q)
 
 **parameter** · `s-5a94f02800c2be5612d80729`
 
-<a href="../../../../../src/Quaternion.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [QuaternionD::operator -=](Quaternion.h.md#s-ced9e664d5efe8474828110e)
 
@@ -568,7 +568,7 @@ const QuaternionD& q
 
 **operator** · `s-bde19fa395c381d7a397680d`
 
-<a href="../../../../../src/Quaternion.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L23">Original source, line 23</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -605,7 +605,7 @@ QuaternionD operator - () const
 
 **operator** · `s-8ab7ff9a7b61b8442bfc9ec9`
 
-<a href="../../../../../src/Quaternion.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -646,7 +646,7 @@ QuaternionD operator / (double c) const
 
 **parameter** · `s-9e34ca374fa0f4085feb978b`
 
-<a href="../../../../../src/Quaternion.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [QuaternionD::operator /](Quaternion.h.md#s-8ab7ff9a7b61b8442bfc9ec9)
 
@@ -674,7 +674,7 @@ double c
 
 **operator** · `s-a2dae0a10021dad281c8a4aa`
 
-<a href="../../../../../src/Quaternion.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L33">Original source, line 33</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -719,7 +719,7 @@ QuaternionD operator * (const QuaternionD& q) const
 
 **parameter** · `s-3f1c300203fe75794a82566c`
 
-<a href="../../../../../src/Quaternion.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L33">Original source, line 33</a>
 
 Enclosing declaration: [QuaternionD::operator \*](Quaternion.h.md#s-a2dae0a10021dad281c8a4aa)
 
@@ -747,7 +747,7 @@ const QuaternionD& q
 
 **operator** · `s-80dfa5910135c893f1aeeedb`
 
-<a href="../../../../../src/Quaternion.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -788,7 +788,7 @@ QuaternionD operator + ( const QuaternionD& q) const
 
 **parameter** · `s-7c911f65a9eb5f6dd3064c2e`
 
-<a href="../../../../../src/Quaternion.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [QuaternionD::operator +](Quaternion.h.md#s-80dfa5910135c893f1aeeedb)
 
@@ -816,7 +816,7 @@ const QuaternionD& q
 
 **operator** · `s-b72bec50640f919773a6a30f`
 
-<a href="../../../../../src/Quaternion.h#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L43">Original source, line 43</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -857,7 +857,7 @@ QuaternionD operator - ( const QuaternionD& q) const
 
 **parameter** · `s-31f09ea3b8815df6f75e9de1`
 
-<a href="../../../../../src/Quaternion.h#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L43">Original source, line 43</a>
 
 Enclosing declaration: [QuaternionD::operator -](Quaternion.h.md#s-b72bec50640f919773a6a30f)
 
@@ -885,7 +885,7 @@ const QuaternionD& q
 
 **operator** · `s-4b25917050b1ae8f69ef1c3e`
 
-<a href="../../../../../src/Quaternion.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L45">Original source, line 45</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -926,7 +926,7 @@ bool operator == ( const QuaternionD& q) const
 
 **parameter** · `s-f2d4df48eb38feef3b48207a`
 
-<a href="../../../../../src/Quaternion.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L45">Original source, line 45</a>
 
 Enclosing declaration: [QuaternionD::operator ==](Quaternion.h.md#s-4b25917050b1ae8f69ef1c3e)
 
@@ -954,7 +954,7 @@ const QuaternionD& q
 
 **operator** · `s-c79d6532b9264030370a7e0e`
 
-<a href="../../../../../src/Quaternion.h#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L46">Original source, line 46</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -995,7 +995,7 @@ bool operator != ( const QuaternionD& q) const
 
 **parameter** · `s-b1887520ff541aca21c8693c`
 
-<a href="../../../../../src/Quaternion.h#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L46">Original source, line 46</a>
 
 Enclosing declaration: [QuaternionD::operator \!=](Quaternion.h.md#s-c79d6532b9264030370a7e0e)
 
@@ -1023,7 +1023,7 @@ const QuaternionD& q
 
 **method** · `s-1e4ab08153d5c77ad4275a4f`
 
-<a href="../../../../../src/Quaternion.h#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L48">Original source, line 48</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -1056,7 +1056,7 @@ double LengthSq() const
 
 **method** · `s-30d076055b774bfe94d34700`
 
-<a href="../../../../../src/Quaternion.h#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L50">Original source, line 50</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -1097,7 +1097,7 @@ Vector3d RotateVector(const Vector3d &v) const
 
 **parameter** · `s-3e950ee870a0b0738a9c77d3`
 
-<a href="../../../../../src/Quaternion.h#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L50">Original source, line 50</a>
 
 Enclosing declaration: [QuaternionD::RotateVector](Quaternion.h.md#s-30d076055b774bfe94d34700)
 
@@ -1125,7 +1125,7 @@ const Vector3d &v
 
 **local** · `s-09dfb4b04c296f3a8d7c00e1`
 
-<a href="../../../../../src/Quaternion.h#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L51">Original source, line 51</a>
 
 Enclosing declaration: [QuaternionD::RotateVector](Quaternion.h.md#s-30d076055b774bfe94d34700)
 
@@ -1154,7 +1154,7 @@ QuaternionD q = (*this)*QuaternionD(0.0,v)*(-*this);
 
 **field** · `s-091c20107788c064f062c27d`
 
-<a href="../../../../../src/Quaternion.h#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L55">Original source, line 55</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -1183,7 +1183,7 @@ double w;
 
 **field** · `s-5ac9c600ecb3993ff0ff19d7`
 
-<a href="../../../../../src/Quaternion.h#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L56">Original source, line 56</a>
 
 Enclosing declaration: [QuaternionD](Quaternion.h.md#s-bc6222305d13dc25ef68c69c)
 
@@ -1212,7 +1212,7 @@ Vector3d v;
 
 **typedef** · `s-471d5e16e221dd5eec75a39f`
 
-<a href="../../../../../src/Quaternion.h#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Quaternion.h#L57">Original source, line 57</a>
 
 ```cpp
 typedef struct QuaternionD

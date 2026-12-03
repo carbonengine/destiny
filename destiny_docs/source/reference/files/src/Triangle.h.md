@@ -10,7 +10,7 @@ Source SHA-256: `db9d44e7efbe630b717414e02197331e9a6eebf115d96bea867736f1eda395a
 
 **macro\_definition** · `s-de0d1d20ce40814dbf664346`
 
-<a href="../../../../../src/Triangle.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _TRIANGLE_H_
@@ -34,7 +34,7 @@ Source SHA-256: `db9d44e7efbe630b717414e02197331e9a6eebf115d96bea867736f1eda395a
 
 **include** · `s-b5585092a6e08e5f39878238`
 
-<a href="../../../../../src/Triangle.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L5">Original source, line 5</a>
 
 ```cpp
 #include "Vector3d.h"
@@ -58,7 +58,7 @@ Source SHA-256: `db9d44e7efbe630b717414e02197331e9a6eebf115d96bea867736f1eda395a
 
 **class** · `s-b30dfdda3b64826c0256ce37`
 
-<a href="../../../../../src/Triangle.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L8">Original source, line 8</a>
 
 ```cpp
 class Triangle
@@ -84,7 +84,7 @@ class Triangle
 
 **field** · `s-103f4607d16c60b2090f2803`
 
-<a href="../../../../../src/Triangle.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -113,7 +113,7 @@ Vector3d a;
 
 **field** · `s-64e87f00929596c9e5a525cc`
 
-<a href="../../../../../src/Triangle.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -142,7 +142,7 @@ Vector3d b;
 
 **field** · `s-6677de444b5c3fbe362d5591`
 
-<a href="../../../../../src/Triangle.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -171,7 +171,7 @@ Vector3d c;
 
 **constructor** · `s-9051bb4f44aae5fcbf156a19`
 
-<a href="../../../../../src/Triangle.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -219,7 +219,7 @@ Triangle(Vector3d a, Vector3d b, Vector3d c);
 
 **parameter** · `s-04589e4b13b836fd1353bec2`
 
-<a href="../../../../../src/Triangle.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Triangle::Triangle](Triangle.h.md#s-9051bb4f44aae5fcbf156a19)
 
@@ -247,7 +247,7 @@ Vector3d a
 
 **parameter** · `s-b39296d54500f81e5d954767`
 
-<a href="../../../../../src/Triangle.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Triangle::Triangle](Triangle.h.md#s-9051bb4f44aae5fcbf156a19)
 
@@ -275,7 +275,7 @@ Vector3d b
 
 **parameter** · `s-f0f4c1e02ed6e3637aade307`
 
-<a href="../../../../../src/Triangle.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Triangle::Triangle](Triangle.h.md#s-9051bb4f44aae5fcbf156a19)
 
@@ -303,7 +303,7 @@ Vector3d c
 
 **method** · `s-edd0f0f76c9e1103b8f4329e`
 
-<a href="../../../../../src/Triangle.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -332,7 +332,7 @@ Vector3d GetNormal();
 
 **method** · `s-4cd483a160c915d33f95a152`
 
-<a href="../../../../../src/Triangle.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -369,7 +369,7 @@ Vector3d GetClosestPoint(Vector3d p);
 
 **parameter** · `s-d2f413423a4583f10584cb37`
 
-<a href="../../../../../src/Triangle.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [Triangle::GetClosestPoint](Triangle.h.md#s-4cd483a160c915d33f95a152)
 
@@ -397,7 +397,7 @@ Vector3d p
 
 **method** · `s-4441c15e9bcd11e23dd9d6b7`
 
-<a href="../../../../../src/Triangle.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [Triangle](Triangle.h.md#s-b30dfdda3b64826c0256ce37)
 
@@ -434,7 +434,7 @@ bool ContainsPoint(Vector3d p);
 
 **parameter** · `s-56c466ab3cc9f06ff3e6784c`
 
-<a href="../../../../../src/Triangle.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Triangle.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [Triangle::ContainsPoint](Triangle.h.md#s-4441c15e9bcd11e23dd9d6b7)
 

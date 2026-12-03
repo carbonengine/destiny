@@ -77,6 +77,18 @@ class PublicFixtures:
                 }[op],
                 **args,
             )
+        if op == "expire_history":
+            window = self.s.profile.get("objectives", {}).get("history_window_ticks")
+            if not isinstance(window, int) or isinstance(window, bool) or window <= 0:
+                raise Unavailable("configure the deployment's history_window_ticks or its retention fixture")
+            authority = args["authority"]
+            place = self.s.placements[authority["matchId"]]
+            assert place["authority"] == authority
+            end = int(args["through_tick"]) + window + 1
+            with self.s.watch(place) as live:
+                if live.frame().tick < end:
+                    live.through(end)
+            return None
         if op in {"populate", "depopulate"}:
             authority = args["authority"]
             place = self.s.placements[authority["matchId"]]

@@ -10,7 +10,7 @@ Source SHA-256: `39190aeb458e8bea2aae4ea09d53b9f251338bbf738b116d0538ae6c4dc93fe
 
 **include** · `s-aad5c7fcbf2b76d72b56baa7`
 
-<a href="../../../../../src/Partitionable.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partitionable.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `39190aeb458e8bea2aae4ea09d53b9f251338bbf738b116d0538ae6c4dc93fe
 
 **include** · `s-520aa992e57e0564293c1330`
 
-<a href="../../../../../src/Partitionable.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partitionable.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Partitionable.h"
@@ -38,7 +38,7 @@ Source SHA-256: `39190aeb458e8bea2aae4ea09d53b9f251338bbf738b116d0538ae6c4dc93fe
 
 **constructor** · `s-661e773a13ebbe4cd5e5ec44`
 
-<a href="../../../../../src/Partitionable.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Partitionable.cpp#L6">Original source, line 6</a>
 
 ```cpp
 Partitionable::Partitionable():

@@ -1,9 +1,6 @@
-# Original Destiny C++ reference
+# Destiny architecture and source reference
 
-This package generates one source-derived reference as hierarchical JSON,
-Markdown and searchable HTML. The snapshot covers the 77 original C++ files
-at `114e89fa584f0e1a81eb0a679aabf41af8870072`. It includes implementation
-locals, parameters, private members, tests, macro forms and inactive branches.
+The published guide covers the original monolith, the distributed services, the changes between them, and both test suites. The original C++ catalog describes 77 files at revision `114e89fa584f0e1a81eb0a679aabf41af8870072`. The migration guide and test inventories describe the checkout used to build the site.
 
 - [Browse the Markdown reference](source/reference/index.md)
 - [Hierarchical JSON catalog](catalog.json) and [JSON Schema](catalog.schema.json)
@@ -14,20 +11,16 @@ locals, parameters, private members, tests, macro forms and inactive branches.
 
 ## Build and verify
 
-Run from the repository root on Linux x86_64:
+Run the same documentation gate as CI from the repository root on Linux x86_64. The checkout needs the pinned original Git commit. A full checkout includes it.
 
 ```sh
-uv venv --python 3.12 build/destiny-docs/venv
-uv pip sync --python build/destiny-docs/venv/bin/python destiny_docs/requirements.lock
-build/destiny-docs/venv/bin/python -m destiny_docs.bootstrap
-build/destiny-docs/venv/bin/python -m unittest discover -s destiny_docs/tests -v
-build/destiny-docs/venv/bin/python -m destiny_docs build
-build/destiny-docs/venv/bin/python -m destiny_docs check
-build/destiny-docs/venv/bin/python -m destiny_docs validate
+./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-docs
 ```
 
+The runner installs hash-locked dependencies into a private Python 3.12 environment. It verifies the Doxygen archive, runs the documentation tests, checks the tracked catalog, builds the site and validates the delivered bundle.
+
 Open `build/destiny-docs/html/index.html` after building. The entire HTML
-directory can be copied elsewhere: it includes source listings, original
+directory can be copied elsewhere. It includes source listings, original
 source files and downloadable catalog artifacts. Intermediate Doxygen XML
 and its XSDs are in `build/destiny-docs/extraction/doxygen/xml`.
 
@@ -37,8 +30,14 @@ artifacts, and validates a relocated HTML bundle. `validate` checks the saved
 catalog and every saved evidence file against fresh source/XML extraction,
 generator/toolchain hashes, schema, hierarchy and Markdown. It also checks HTML
 links, bundle content hashes, downloadable artifacts and exact original source
-bytes. A missing tool, source
-drift, unexplained parse error, omitted declarator or broken link fails.
+bytes. Regeneration of the migration guide and test inventories from the current
+checkout verifies the published Markdown, downloads, navigation and search coverage.
+The complete review is available offline after the build.
+
+Follow **Review the Destiny migration** on the home page to compare the architecture,
+inspect source changes and find runnable test commands. The source-change and
+test-suite inventories are available under `html/downloads/migration/`. The
+validation report records the number of searchable review pages and verified downloads.
 
 `--output DIRECTORY` changes the build artifact location. `--doxygen PATH`
 selects an existing official Doxygen 1.18.0 executable. Automated binary
@@ -71,8 +70,8 @@ parameters. Direct initializers with visible value arguments record the source
 declarations supporting that classification. Python C API macro spellings in
 C++ are recorded as external candidates, without importing dependency headers.
 
-Checked-in Markdown uses explicit HTML anchors and links to the original files
-in the repository's `include/`, `src/`, and `tests/` directories. The Sphinx
+Checked-in Markdown uses explicit HTML anchors and immutable GitHub links
+to the pinned revision of each file in `include/`, `src/`, and `tests/`. The Sphinx
 staging copy converts those anchors to MyST labels and links to bundled source
 listings. `bundle-manifest.json` detects changes to the portable HTML files.
 Sphinx intermediate doctrees stay outside that bundle.

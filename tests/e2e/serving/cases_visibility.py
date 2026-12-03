@@ -39,16 +39,16 @@ def changes(s, feed, find):
 
 def crossing(s, move_eye):
     p = s.place("public")
-    fast = {"massKg": 1000, "maxSpeedMps": 800000, "speedFraction": 1}
+    fast = {"massKg": 1000, "maxSpeedMps": 8e8, "speedFraction": 1}
     ego = ship(s, p, 1, **(fast if move_eye else {}))
     neighbor = ship(s, p, 2, 100, **({} if move_eye else fast))
     mover = ego if move_eye else neighbor
     with s.watch(p, ego) as feed:
         assert refkey(neighbor) in feed.frame().records
-        s.control(p, mover, gotoPointM={"x": 1e7})
+        s.control(p, mover, gotoDirection={"x": 1})
         vanished = changes(s, feed, lambda f: neighbor in f.removals)
         assert vanished.removals.count(neighbor) == 1
-        s.control(p, mover, gotoPointM={"x": 20})
+        s.control(p, mover, gotoDirection={"x": -1})
 
         def reentered(f):
             assert neighbor not in f.removals

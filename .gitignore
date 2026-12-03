@@ -37,3 +37,14 @@ cmake-build*
 ### Project ###
 # Ignore folder where we copy dependencies to run benchmarks
 /tools/benchmark/bin
+# Keep just the five deployable CI binaries from the Cargo target directory.
+/.github/workflows/target/*
+!/.github/workflows/target/x86_64-unknown-linux-musl/
+/.github/workflows/target/x86_64-unknown-linux-musl/*
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/
+/.github/workflows/target/x86_64-unknown-linux-musl/release/*
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-docs
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-cluster
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-acceptance
+!/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-package

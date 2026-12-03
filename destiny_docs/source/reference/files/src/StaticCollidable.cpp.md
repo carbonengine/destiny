@@ -10,7 +10,7 @@ Source SHA-256: `752a22a1adbdca6f60bd2607e4442eb4469729549f9dc8a8612012ab363d374
 
 **include** · `s-8c81545a501266f338dba8ef`
 
-<a href="../../../../../src/StaticCollidable.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `752a22a1adbdca6f60bd2607e4442eb4469729549f9dc8a8612012ab363d374
 
 **include** · `s-f19157668d9a36f0fc6674cc`
 
-<a href="../../../../../src/StaticCollidable.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "StaticCollidable.h"
@@ -38,7 +38,7 @@ Source SHA-256: `752a22a1adbdca6f60bd2607e4442eb4469729549f9dc8a8612012ab363d374
 
 **constructor** · `s-6ccd1681feb82d89227c36dd`
 
-<a href="../../../../../src/StaticCollidable.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L7">Original source, line 7</a>
 
 ```cpp
 StaticCollidable::StaticCollidable():
@@ -57,7 +57,7 @@ StaticCollidable::StaticCollidable():
 
 **method** · `s-8203874825a359451eaf94f2`
 
-<a href="../../../../../src/StaticCollidable.cpp#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L16">Original source, line 16</a>
 
 ```cpp
 void StaticCollidable::ClearBoxes()
@@ -88,7 +88,7 @@ void StaticCollidable::ClearBoxes()
 
 **method** · `s-1498eb941f7bd633ab8bd675`
 
-<a href="../../../../../src/StaticCollidable.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L25">Original source, line 25</a>
 
 ```cpp
 void StaticCollidable::DeleteFromBoxes()
@@ -119,7 +119,7 @@ void StaticCollidable::DeleteFromBoxes()
 
 **local** · `s-f9dc7a4803139c3cdb7cb4ec`
 
-<a href="../../../../../src/StaticCollidable.cpp#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L27">Original source, line 27</a>
 
 Enclosing declaration: [StaticCollidable::DeleteFromBoxes](StaticCollidable.cpp.md#s-1498eb941f7bd633ab8bd675)
 
@@ -140,7 +140,7 @@ SortedSetOfBoxes::iterator it;
 
 **local** · `s-fc762c9a8e2127c5430aacc9`
 
-<a href="../../../../../src/StaticCollidable.cpp#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::DeleteFromBoxes](StaticCollidable.cpp.md#s-1498eb941f7bd633ab8bd675)
 
@@ -161,7 +161,7 @@ Box* box;
 
 **method** · `s-01a15ab3b0d195ec08e8ce5d`
 
-<a href="../../../../../src/StaticCollidable.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L41">Original source, line 41</a>
 
 ```cpp
 void StaticCollidable::InsertInBox(Box *box)
@@ -188,7 +188,7 @@ void StaticCollidable::InsertInBox(Box *box)
 
 **parameter** · `s-0b6575ee0586f6181fa83088`
 
-<a href="../../../../../src/StaticCollidable.cpp#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L41">Original source, line 41</a>
 
 Enclosing declaration: [StaticCollidable::InsertInBox](StaticCollidable.cpp.md#s-01a15ab3b0d195ec08e8ce5d)
 
@@ -208,7 +208,7 @@ Box *box
 
 **method** · `s-106b59cd9a170fb474411ca6`
 
-<a href="../../../../../src/StaticCollidable.cpp#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L50">Original source, line 50</a>
 
 ```cpp
 double StaticCollidable::GetInflatedRadius(double dt)
@@ -235,7 +235,7 @@ double StaticCollidable::GetInflatedRadius(double dt)
 
 **parameter** · `s-73f4ff6d616aa779105b699e`
 
-<a href="../../../../../src/StaticCollidable.cpp#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L50">Original source, line 50</a>
 
 Enclosing declaration: [StaticCollidable::GetInflatedRadius](StaticCollidable.cpp.md#s-106b59cd9a170fb474411ca6)
 
@@ -255,7 +255,7 @@ double dt
 
 **operator** · `s-708ec62ca66ccbaa36de38e2`
 
-<a href="../../../../../src/StaticCollidable.cpp#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L55">Original source, line 55</a>
 
 ```cpp
 bool StaticCollidableSortComparer::operator () (const StaticCollidable* x, const StaticCollidable* y) const
@@ -292,7 +292,7 @@ bool StaticCollidableSortComparer::operator () (const StaticCollidable* x, const
 
 **parameter** · `s-afcba2887056b1012d5365bb`
 
-<a href="../../../../../src/StaticCollidable.cpp#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L55">Original source, line 55</a>
 
 Enclosing declaration: [StaticCollidableSortComparer::operator \(\)](StaticCollidable.cpp.md#s-708ec62ca66ccbaa36de38e2)
 
@@ -312,7 +312,7 @@ const StaticCollidable* x
 
 **parameter** · `s-3ddbc9fd626747101b7c0438`
 
-<a href="../../../../../src/StaticCollidable.cpp#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.cpp#L55">Original source, line 55</a>
 
 Enclosing declaration: [StaticCollidableSortComparer::operator \(\)](StaticCollidable.cpp.md#s-708ec62ca66ccbaa36de38e2)
 

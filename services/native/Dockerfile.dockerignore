@@ -1,4 +1,12 @@
 *
+!.github/
+!.github/workflows/
+!.github/workflows/Cargo.toml
+!.github/workflows/binary-provenance.json
+!.github/workflows/target/
+!.github/workflows/target/x86_64-unknown-linux-musl/
+!.github/workflows/target/x86_64-unknown-linux-musl/release/
+!.github/workflows/target/x86_64-unknown-linux-musl/release/ci-package
 !.gitmodules
 !CMakeLists.txt
 !CMakePresets.json

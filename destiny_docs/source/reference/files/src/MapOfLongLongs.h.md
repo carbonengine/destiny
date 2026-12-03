@@ -10,7 +10,7 @@ Source SHA-256: `dcdb36c2741f6b11dddb7b7fcd6c263b00c351c12fb33fdbfe339db208efc08
 
 **macro\_definition** · `s-91b4127eb13acea0ada37eea`
 
-<a href="../../../../../src/MapOfLongLongs.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L4">Original source, line 4</a>
 
 ```cpp
 #define DST_MAPOFLONGLONGS
@@ -34,7 +34,7 @@ Source SHA-256: `dcdb36c2741f6b11dddb7b7fcd6c263b00c351c12fb33fdbfe339db208efc08
 
 **include** · `s-c6a9c49ae947df4b68b7c632`
 
-<a href="../../../../../src/MapOfLongLongs.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L6">Original source, line 6</a>
 
 ```cpp
 #include <unordered_map>
@@ -58,7 +58,7 @@ Source SHA-256: `dcdb36c2741f6b11dddb7b7fcd6c263b00c351c12fb33fdbfe339db208efc08
 
 **class** · `s-5f576b6fa34ed9a9a61b63b6`
 
-<a href="../../../../../src/MapOfLongLongs.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L7">Original source, line 7</a>
 
 ```cpp
 class MapOfLongLongs : public std::unordered_map<int64_t, int64_t>
@@ -87,7 +87,7 @@ class MapOfLongLongs : public std::unordered_map<int64_t, int64_t>
 
 **typedef** · `s-0c0b28437609c5647b9dcf52`
 
-<a href="../../../../../src/MapOfLongLongs.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L9">Original source, line 9</a>
 
 Enclosing declaration: [MapOfLongLongs](MapOfLongLongs.h.md#s-5f576b6fa34ed9a9a61b63b6)
 
@@ -116,7 +116,7 @@ typedef std::unordered_map<int64_t, int64_t> parent_t;
 
 **method** · `s-7ce70ec4ae1507df324e7950`
 
-<a href="../../../../../src/MapOfLongLongs.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [MapOfLongLongs](MapOfLongLongs.h.md#s-5f576b6fa34ed9a9a61b63b6)
 
@@ -163,7 +163,7 @@ void insert(int64_t key, int64_t val)
 
 **parameter** · `s-cea03b09fd261de609bd0c3b`
 
-<a href="../../../../../src/MapOfLongLongs.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [MapOfLongLongs::insert](MapOfLongLongs.h.md#s-7ce70ec4ae1507df324e7950)
 
@@ -191,7 +191,7 @@ int64_t key
 
 **parameter** · `s-1ec7468892ab2e34c3c6aae7`
 
-<a href="../../../../../src/MapOfLongLongs.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [MapOfLongLongs::insert](MapOfLongLongs.h.md#s-7ce70ec4ae1507df324e7950)
 
@@ -219,7 +219,7 @@ int64_t val
 
 **operator** · `s-adcfbc1c7fadd6cd8ca4c2df`
 
-<a href="../../../../../src/MapOfLongLongs.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [MapOfLongLongs](MapOfLongLongs.h.md#s-5f576b6fa34ed9a9a61b63b6)
 
@@ -260,7 +260,7 @@ int64_t operator [] (int64_t id)
 
 **parameter** · `s-1c8ad3ed22c0903c9be2cfc4`
 
-<a href="../../../../../src/MapOfLongLongs.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [MapOfLongLongs::operator \[\]](MapOfLongLongs.h.md#s-adcfbc1c7fadd6cd8ca4c2df)
 
@@ -288,7 +288,7 @@ int64_t id
 
 **local** · `s-34fbcf7994659a94a0ec059d`
 
-<a href="../../../../../src/MapOfLongLongs.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfLongLongs.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [MapOfLongLongs::operator \[\]](MapOfLongLongs.h.md#s-adcfbc1c7fadd6cd8ca4c2df)
 

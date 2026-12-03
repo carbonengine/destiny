@@ -10,7 +10,7 @@ Source SHA-256: `a295866dc809a2237f41de304b270ab79d78f733ba4ca498735616d8c9ee7e8
 
 **macro\_definition** · `s-ce01ee084c35fa45a328a0df`
 
-<a href="../../../../../src/StaticCollidable.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _STATIC_COLLIDABLE_H_
@@ -34,7 +34,7 @@ Source SHA-256: `a295866dc809a2237f41de304b270ab79d78f733ba4ca498735616d8c9ee7e8
 
 **include** · `s-3fe0608d8b385a92ea25c2a5`
 
-<a href="../../../../../src/StaticCollidable.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "Box.h"
@@ -58,7 +58,7 @@ Source SHA-256: `a295866dc809a2237f41de304b270ab79d78f733ba4ca498735616d8c9ee7e8
 
 **include** · `s-6b1ab7431d98ceb16a8bbe65`
 
-<a href="../../../../../src/StaticCollidable.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "Partitionable.h"
@@ -82,7 +82,7 @@ Source SHA-256: `a295866dc809a2237f41de304b270ab79d78f733ba4ca498735616d8c9ee7e8
 
 **class** · `s-03afe1301ab74cbab5c720df`
 
-<a href="../../../../../src/StaticCollidable.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L10">Original source, line 10</a>
 
 ```cpp
 class StaticCollidable : public Partitionable
@@ -111,7 +111,7 @@ class StaticCollidable : public Partitionable
 
 **constructor** · `s-01da8062825f0377b690c0a9`
 
-<a href="../../../../../src/StaticCollidable.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -139,7 +139,7 @@ StaticCollidable();
 
 **method** · `s-7a4e5ef30ddf09fd5e770181`
 
-<a href="../../../../../src/StaticCollidable.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L14">Original source, line 14</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -172,7 +172,7 @@ virtual Vector3d GetCenter() = 0;
 
 **method** · `s-6f57e68d6743026211447233`
 
-<a href="../../../../../src/StaticCollidable.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -213,7 +213,7 @@ virtual void CollideWithBall(Ball* ball) = 0;
 
 **parameter** · `s-abdafed5e840f0426504e072`
 
-<a href="../../../../../src/StaticCollidable.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [StaticCollidable::CollideWithBall](StaticCollidable.h.md#s-6f57e68d6743026211447233)
 
@@ -241,7 +241,7 @@ Ball* ball
 
 **method** · `s-4925f37df9fb38e4ce7b448d`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -354,7 +354,7 @@ virtual bool CheckCollision(const Vector3d &p0, const Vector3d &p1, float radius
 
 **parameter** · `s-6b97222c672acd656a660a57`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::CheckCollision](StaticCollidable.h.md#s-4925f37df9fb38e4ce7b448d)
 
@@ -382,7 +382,7 @@ const Vector3d &p0
 
 **parameter** · `s-ffd35160429625144b3b852e`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::CheckCollision](StaticCollidable.h.md#s-4925f37df9fb38e4ce7b448d)
 
@@ -410,7 +410,7 @@ const Vector3d &p1
 
 **parameter** · `s-471e5c8753bd4b5c96407ed5`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::CheckCollision](StaticCollidable.h.md#s-4925f37df9fb38e4ce7b448d)
 
@@ -438,7 +438,7 @@ float radius
 
 **parameter** · `s-6e2682abf4ece659c384562c`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::CheckCollision](StaticCollidable.h.md#s-4925f37df9fb38e4ce7b448d)
 
@@ -466,7 +466,7 @@ Vector3d& normal
 
 **parameter** · `s-6c69bcd70ce4a4b0a99246a2`
 
-<a href="../../../../../src/StaticCollidable.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [StaticCollidable::CheckCollision](StaticCollidable.h.md#s-4925f37df9fb38e4ce7b448d)
 
@@ -494,7 +494,7 @@ double& timeOfImpact
 
 **method** · `s-f929cfb8a0fe6b416d5d53db`
 
-<a href="../../../../../src/StaticCollidable.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -523,7 +523,7 @@ void ClearBoxes();
 
 **method** · `s-91c3b3c427b24a941b620cd4`
 
-<a href="../../../../../src/StaticCollidable.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -552,7 +552,7 @@ void DeleteFromBoxes();
 
 **method** · `s-af4adc8368466e90d8f6fdf1`
 
-<a href="../../../../../src/StaticCollidable.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -589,7 +589,7 @@ void InsertInBox(Box *box);
 
 **parameter** · `s-892a5bf1c1f514de04e45a6e`
 
-<a href="../../../../../src/StaticCollidable.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [StaticCollidable::InsertInBox](StaticCollidable.h.md#s-af4adc8368466e90d8f6fdf1)
 
@@ -617,7 +617,7 @@ Box *box
 
 **method** · `s-2a593ba3821e574c3bca8f74`
 
-<a href="../../../../../src/StaticCollidable.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L34">Original source, line 34</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -650,7 +650,7 @@ virtual float GetBoundingRadius() = 0;
 
 **method** · `s-8c89e846b217ca782b96349c`
 
-<a href="../../../../../src/StaticCollidable.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -697,7 +697,7 @@ void SetBoxActive(int boxId, bool isActive){};
 
 **parameter** · `s-2a0a2ea3d1a1b89e79e732b3`
 
-<a href="../../../../../src/StaticCollidable.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [StaticCollidable::SetBoxActive](StaticCollidable.h.md#s-8c89e846b217ca782b96349c)
 
@@ -725,7 +725,7 @@ int boxId
 
 **parameter** · `s-101dc57da50101f05ebbc8a0`
 
-<a href="../../../../../src/StaticCollidable.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [StaticCollidable::SetBoxActive](StaticCollidable.h.md#s-8c89e846b217ca782b96349c)
 
@@ -753,7 +753,7 @@ bool isActive
 
 **method** · `s-ae923e29d756de871125952c`
 
-<a href="../../../../../src/StaticCollidable.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L37">Original source, line 37</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 
@@ -790,7 +790,7 @@ double GetInflatedRadius(double dt);
 
 **parameter** · `s-a777bfc41321e48000bd9292`
 
-<a href="../../../../../src/StaticCollidable.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L37">Original source, line 37</a>
 
 Enclosing declaration: [StaticCollidable::GetInflatedRadius](StaticCollidable.h.md#s-ae923e29d756de871125952c)
 
@@ -818,7 +818,7 @@ double dt
 
 **field** · `s-32a1e758f9b9698b4c5c2028`
 
-<a href="../../../../../src/StaticCollidable.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StaticCollidable.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [StaticCollidable](StaticCollidable.h.md#s-03afe1301ab74cbab5c720df)
 

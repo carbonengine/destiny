@@ -189,18 +189,23 @@ def protobuf(name, data, root=None):
     return json_format.ParseDict(data, cls())
 
 
-def grpc_call(uri, method, body, metadata, timeout, *, cafile=None, root=None):
+def grpc_channel(uri, cafile):
     try:
         import grpc
-        from google.protobuf import json_format
     except ImportError as error:
-        raise Unavailable("Install grpcio and protobuf for gRPC coverage") from error
+        raise Unavailable("Install grpcio for binary RPC coverage") from error
     target = urlsplit(uri if "://" in uri else "//" + uri)
     if target.scheme in {"https", "grpcs"} or cafile is not None:
         certs = Path(cafile).read_bytes() if cafile else None
-        channel = grpc.secure_channel(target.netloc, grpc.ssl_channel_credentials(certs))
-    else:
-        channel = grpc.insecure_channel(target.netloc)
+        return grpc.secure_channel(target.netloc, grpc.ssl_channel_credentials(certs))
+    return grpc.insecure_channel(target.netloc)
+
+
+def grpc_call(uri, method, body, metadata, timeout, *, cafile=None, root=None):
+    channel = grpc_channel(uri, cafile)
+    import grpc
+    from google.protobuf import json_format
+
     path = f"/{PACKAGE}{SERVICES[method]}/{method}"
     try:
         data = protobuf(method + "Request", body, root).SerializeToString()

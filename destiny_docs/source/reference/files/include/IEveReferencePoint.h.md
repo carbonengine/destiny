@@ -10,7 +10,7 @@ Source SHA-256: `04a1ee635807fd0dfdd5f0e5439cebef4e41bbe46155b935fd39446143b023e
 
 **macro\_definition** · `s-088b307601c129b16b28ffe1`
 
-<a href="../../../../../include/IEveReferencePoint.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L4">Original source, line 4</a>
 
 ```cpp
 #define IEveReferencePoint_H
@@ -34,7 +34,7 @@ Source SHA-256: `04a1ee635807fd0dfdd5f0e5439cebef4e41bbe46155b935fd39446143b023e
 
 **struct** · `s-5ad785694592c6fc5197a746`
 
-<a href="../../../../../include/IEveReferencePoint.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L8">Original source, line 8</a>
 
 ```cpp
 struct Vector3d
@@ -68,7 +68,7 @@ struct Vector3d
 
 **macro\_use** · `s-f56f7020893bb86d975889fd`
 
-<a href="../../../../../include/IEveReferencePoint.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L10">Original source, line 10</a>
 
 Enclosing declaration: [IEveReferencePoint](IEveReferencePoint.h.md#s-399cfd20a909c9a43162b6ed)
 
@@ -98,7 +98,7 @@ BLUE_INTERFACE(IEveReferencePoint)
 
 **struct** · `s-399cfd20a909c9a43162b6ed`
 
-<a href="../../../../../include/IEveReferencePoint.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L10">Original source, line 10</a>
 
 ```cpp
 BLUE_INTERFACE(IEveReferencePoint) : IRoot
@@ -127,7 +127,7 @@ BLUE_INTERFACE(IEveReferencePoint) : IRoot
 
 **method** · `s-589bdaa51ae197ae766b9bd5`
 
-<a href="../../../../../include/IEveReferencePoint.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [IEveReferencePoint](IEveReferencePoint.h.md#s-399cfd20a909c9a43162b6ed)
 
@@ -174,7 +174,7 @@ virtual	Vector3d* GetReferencePoint(Vector3d* out, Be::Time time) = 0;
 
 **parameter** · `s-237de723faf7cf86ab002258`
 
-<a href="../../../../../include/IEveReferencePoint.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [IEveReferencePoint::GetReferencePoint](IEveReferencePoint.h.md#s-589bdaa51ae197ae766b9bd5)
 
@@ -202,7 +202,7 @@ Vector3d* out
 
 **parameter** · `s-8e4d0561570916f7ed58f59b`
 
-<a href="../../../../../include/IEveReferencePoint.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveReferencePoint.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [IEveReferencePoint::GetReferencePoint](IEveReferencePoint.h.md#s-589bdaa51ae197ae766b9bd5)
 

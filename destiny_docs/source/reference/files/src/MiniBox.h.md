@@ -10,7 +10,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **macro\_definition** · `s-b2b1e21ac18f4004266f3a9d`
 
-<a href="../../../../../src/MiniBox.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _MINIBox_H_
@@ -34,7 +34,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **include** · `s-209dd93f4804b9b8a49c1a2e`
 
-<a href="../../../../../src/MiniBox.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L6">Original source, line 6</a>
 
 ```cpp
 #include <Blue.h>
@@ -58,7 +58,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **include** · `s-a3e9539c60aaf73cd93cc4b0`
 
-<a href="../../../../../src/MiniBox.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "IBall.h"
@@ -82,7 +82,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **include** · `s-4e14e5cf1b07310dc0d2175d`
 
-<a href="../../../../../src/MiniBox.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L8">Original source, line 8</a>
 
 ```cpp
 #include "IDstConstants.h"
@@ -106,7 +106,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **include** · `s-dadbbd32cb5b14e26d3b8ccd`
 
-<a href="../../../../../src/MiniBox.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L9">Original source, line 9</a>
 
 ```cpp
 #include "Vector3d.h"
@@ -130,7 +130,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **include** · `s-2be1db4bbb12fefec301ec93`
 
-<a href="../../../../../src/MiniBox.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L10">Original source, line 10</a>
 
 ```cpp
 #include "DstConstants.h"
@@ -154,7 +154,7 @@ Source SHA-256: `8a73c3b12527376ff55fc016f294956a5917708101adaa6fb962d39077586f6
 
 **typedef** · `s-293e91a550c39b5ab54cbfd2`
 
-<a href="../../../../../src/MiniBox.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L12">Original source, line 12</a>
 
 ```cpp
 typedef int64_t ID;
@@ -180,7 +180,7 @@ typedef int64_t ID;
 
 **class** · `s-4a32d50ff30b531af7fb18a4`
 
-<a href="../../../../../src/MiniBox.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L14">Original source, line 14</a>
 
 ```cpp
 class MiniBox :
@@ -210,7 +210,7 @@ class MiniBox :
 
 **macro\_use** · `s-fed2c787e9832da7db2148fb`
 
-<a href="../../../../../src/MiniBox.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -240,7 +240,7 @@ EXPOSE_TO_BLUE()
 
 **constructor** · `s-6605ddbf843461669e0bbbfa`
 
-<a href="../../../../../src/MiniBox.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -276,7 +276,7 @@ MiniBox(IRoot* lockobj = NULL);
 
 **parameter** · `s-d081b386dc0d2c496f8014b3`
 
-<a href="../../../../../src/MiniBox.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [MiniBox::MiniBox](MiniBox.h.md#s-6605ddbf843461669e0bbbfa)
 
@@ -305,7 +305,7 @@ IRoot* lockobj = NULL
 
 **destructor** · `s-2d34edcf3c9f458c68111297`
 
-<a href="../../../../../src/MiniBox.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -333,7 +333,7 @@ Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
 **field** · `s-1042d33ca09108ba5d4216a9`
 
-<a href="../../../../../src/MiniBox.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L24">Original source, line 24</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -362,7 +362,7 @@ ID mId;
 
 **field** · `s-bc1fbc829750ee99eabd74c6`
 
-<a href="../../../../../src/MiniBox.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -391,7 +391,7 @@ ID mParentBallID;
 
 **field** · `s-42ba52894da6412c9b86528c`
 
-<a href="../../../../../src/MiniBox.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -420,7 +420,7 @@ Vector3d mCorner;
 
 **field** · `s-9bafc0815d3c00b0021141e9`
 
-<a href="../../../../../src/MiniBox.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -449,7 +449,7 @@ Vector3d mLocalX;
 
 **field** · `s-e322c98120dc1a68b6c3a581`
 
-<a href="../../../../../src/MiniBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -478,7 +478,7 @@ Vector3d mLocalY;
 
 **field** · `s-90fd655f442b458d8f9a73a7`
 
-<a href="../../../../../src/MiniBox.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -507,7 +507,7 @@ Vector3d mLocalZ;
 
 **method** · `s-4400b797f91c5348752abef8`
 
-<a href="../../../../../src/MiniBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [MiniBox](MiniBox.h.md#s-4a32d50ff30b531af7fb18a4)
 
@@ -544,7 +544,7 @@ PyObject* Py__init__ ( PyObject* args );
 
 **parameter** · `s-0f91fce766d0802286fae3cf`
 
-<a href="../../../../../src/MiniBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [MiniBox::Py\_\_init\_\_](MiniBox.h.md#s-4400b797f91c5348752abef8)
 
@@ -572,7 +572,7 @@ PyObject* args
 
 **macro\_use** · `s-40815e3cdd2b0a5903685b51`
 
-<a href="../../../../../src/MiniBox.h#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniBox.h#L36">Original source, line 36</a>
 
 ```cpp
 TYPEDEF_BLUECLASS(MiniBox)

@@ -10,7 +10,7 @@ Source SHA-256: `3393b69d26ba10ae1411d49739d3af02b4c92bccbc9a4cd2df7fe915dd84720
 
 **include** · `s-ad387c9d24afecde2168c04e`
 
-<a href="../../../../../src/CollisionStructures.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "CollisionStructures.h"
@@ -26,7 +26,7 @@ Source SHA-256: `3393b69d26ba10ae1411d49739d3af02b4c92bccbc9a4cd2df7fe915dd84720
 
 **constructor** · `s-4d7de68f9c38c89e8a36a364`
 
-<a href="../../../../../src/CollisionStructures.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.cpp#L6">Original source, line 6</a>
 
 ```cpp
 CollisionItem::CollisionItem() :
@@ -49,7 +49,7 @@ CollisionItem::CollisionItem() :
 
 **constructor** · `s-7edfa2b18af892562939e8ba`
 
-<a href="../../../../../src/CollisionStructures.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.cpp#L15">Original source, line 15</a>
 
 ```cpp
 BallLocation::BallLocation() :

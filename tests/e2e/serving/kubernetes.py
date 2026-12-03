@@ -69,7 +69,12 @@ class Kubernetes:
         gs = self.get("gameserver", name)
         labels = gs["metadata"]["labels"]
         assert labels["agones.dev/fleet"] == self.fleet
-        assert labels["destiny.carbon/solar-system"] == self.s.system and gs["status"]["state"] == "Allocated"
+        assert gs["status"]["state"] == "Allocated"
+        owners = items[0]["metadata"].get("ownerReferences", [])
+        assert any(
+            owner.get("kind") == "GameServer" and owner.get("uid") == gs["metadata"]["uid"]
+            for owner in owners
+        )
         return name
 
     def buffer(self, value):

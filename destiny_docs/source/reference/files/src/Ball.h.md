@@ -10,7 +10,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **macro\_definition** · `s-e8619b08c0b62b800a9279f9`
 
-<a href="../../../../../src/Ball.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _BALL_H_
@@ -34,7 +34,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-352762307cd5aae0b4e1b4ee`
 
-<a href="../../../../../src/Ball.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L5">Original source, line 5</a>
 
 ```cpp
 #include "Partitionable.h"
@@ -58,7 +58,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-c00457bf363a2357b67b9682`
 
-<a href="../../../../../src/Ball.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "IBall.h"
@@ -82,7 +82,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-c69fbb8f11061df514bfebad`
 
-<a href="../../../../../src/Ball.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L8">Original source, line 8</a>
 
 ```cpp
 #include "IDstConstants.h"
@@ -106,7 +106,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-1e94449af9d661a8843f2182`
 
-<a href="../../../../../src/Ball.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L10">Original source, line 10</a>
 
 ```cpp
 #include "DstConstants.h"
@@ -130,7 +130,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-0ceb06bf4b2a679db67111cd`
 
-<a href="../../../../../src/Ball.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L11">Original source, line 11</a>
 
 ```cpp
 #include "MiniBall.h"
@@ -154,7 +154,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-95ae3de2197e21d4409dec9a`
 
-<a href="../../../../../src/Ball.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L12">Original source, line 12</a>
 
 ```cpp
 #include "MiniCapsule.h"
@@ -178,7 +178,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **include** · `s-aefdf4503c5e1dd9e8fd67e2`
 
-<a href="../../../../../src/Ball.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L13">Original source, line 13</a>
 
 ```cpp
 #include "MiniBox.h"
@@ -202,7 +202,7 @@ Source SHA-256: `c8867329c07557a154438c0e9d32ac874e149afa1297f48f68b94fe3a07f28b
 
 **struct** · `s-4b7b2f380e9ddf04f3e35a9f`
 
-<a href="../../../../../src/Ball.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L15">Original source, line 15</a>
 
 ```cpp
 struct Vector3d
@@ -228,7 +228,7 @@ struct Vector3d
 
 **include** · `s-5cb4e7e166e58760f9a56279`
 
-<a href="../../../../../src/Ball.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L16">Original source, line 16</a>
 
 ```cpp
 #include "IEveReferencePoint.h"
@@ -252,7 +252,7 @@ struct Vector3d
 
 **include** · `s-ee82d2a7cf3953dbaa965136`
 
-<a href="../../../../../src/Ball.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L18">Original source, line 18</a>
 
 ```cpp
 #include <Blue.h>
@@ -276,7 +276,7 @@ struct Vector3d
 
 **include** · `s-32223af9ccc3495bb06809f3`
 
-<a href="../../../../../src/Ball.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L19">Original source, line 19</a>
 
 ```cpp
 #include <unordered_set>
@@ -300,7 +300,7 @@ struct Vector3d
 
 **include** · `s-6c583b2eafba67a2b501323c`
 
-<a href="../../../../../src/Ball.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L20">Original source, line 20</a>
 
 ```cpp
 #include <vector>
@@ -324,7 +324,7 @@ struct Vector3d
 
 **include** · `s-c9afc8e8deeaf3374258a549`
 
-<a href="../../../../../src/Ball.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L21">Original source, line 21</a>
 
 ```cpp
 #include <bitset>
@@ -348,7 +348,7 @@ struct Vector3d
 
 **macro\_definition** · `s-99aa121000e721d3375f9443`
 
-<a href="../../../../../src/Ball.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L23">Original source, line 23</a>
 
 ```cpp
 #define MAX_ALIGN_TICKS 180 // seconds with our current tick rate....
@@ -373,7 +373,7 @@ struct Vector3d
 
 **class** · `s-ff2797a19b12adf7cecd22c4`
 
-<a href="../../../../../src/Ball.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L25">Original source, line 25</a>
 
 ```cpp
 class Box
@@ -399,7 +399,7 @@ class Box
 
 **class** · `s-cde812dded21a0530a982dfe`
 
-<a href="../../../../../src/Ball.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L26">Original source, line 26</a>
 
 ```cpp
 class Ball
@@ -425,7 +425,7 @@ class Ball
 
 **include** · `s-4ba64ef98a1978da5d487625`
 
-<a href="../../../../../src/Ball.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L28">Original source, line 28</a>
 
 ```cpp
 #include "MapOfLongLongs.h"
@@ -449,7 +449,7 @@ class Ball
 
 **include** · `s-7e18fb6ffb2117bfd0d67e68`
 
-<a href="../../../../../src/Ball.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L29">Original source, line 29</a>
 
 ```cpp
 #include "SortedSets.h"
@@ -473,7 +473,7 @@ class Ball
 
 **class** · `s-e5b57916313c3d2c7d17ebfc`
 
-<a href="../../../../../src/Ball.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L31">Original source, line 31</a>
 
 ```cpp
 class ProximitySensor
@@ -499,7 +499,7 @@ class ProximitySensor
 
 **constructor** · `s-12e56f5a10769568a914f6f4`
 
-<a href="../../../../../src/Ball.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L33">Original source, line 33</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -527,7 +527,7 @@ ProximitySensor(): range(0.0),period(2.0),elapsed(0.0),active(false), onlyIntera
 
 **field** · `s-e19abb8e98b16d7da10e188f`
 
-<a href="../../../../../src/Ball.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L34">Original source, line 34</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -556,7 +556,7 @@ float range;
 
 **field** · `s-2b06b1befcfad4d99f5f44cc`
 
-<a href="../../../../../src/Ball.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -585,7 +585,7 @@ double period;
 
 **field** · `s-84dfe4e8b0b69e56947cae25`
 
-<a href="../../../../../src/Ball.h#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L36">Original source, line 36</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -614,7 +614,7 @@ double elapsed;
 
 **field** · `s-31b5b2d1908a7c29bf6b34c5`
 
-<a href="../../../../../src/Ball.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L37">Original source, line 37</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -643,7 +643,7 @@ bool active;
 
 **field** · `s-471d2e4eb40ebb27cdd81b80`
 
-<a href="../../../../../src/Ball.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -672,7 +672,7 @@ bool onlyInteractives;
 
 **field** · `s-5aae1208ca803c96be191ae0`
 
-<a href="../../../../../src/Ball.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [ProximitySensor](Ball.h.md#s-e5b57916313c3d2c7d17ebfc)
 
@@ -701,7 +701,7 @@ MapOfLongLongs balls;
 
 **typedef** · `s-33f69fe3400c61fc915b0df2`
 
-<a href="../../../../../src/Ball.h#L73">Original source, line 73</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L73">Original source, line 73</a>
 
 ```cpp
 typedef std::vector<Ball *> VectorOfBalls;
@@ -760,7 +760,7 @@ typedef std::vector<Ball *> VectorOfBalls;
 
 **typedef** · `s-afe5d226cd8a0856e1c6e39d`
 
-<a href="../../../../../src/Ball.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L74">Original source, line 74</a>
 
 ```cpp
 typedef int64_t ID;
@@ -786,7 +786,7 @@ typedef int64_t ID;
 
 **typedef** · `s-7a91795381c024f45708add4`
 
-<a href="../../../../../src/Ball.h#L75">Original source, line 75</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L75">Original source, line 75</a>
 
 ```cpp
 typedef std::vector<ID> VectorOfIDs;
@@ -812,7 +812,7 @@ typedef std::vector<ID> VectorOfIDs;
 
 **typedef** · `s-d5221ccc5697662c2aca35ad`
 
-<a href="../../../../../src/Ball.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L76">Original source, line 76</a>
 
 ```cpp
 typedef std::unordered_set<ID> SetOfIDs;
@@ -838,7 +838,7 @@ typedef std::unordered_set<ID> SetOfIDs;
 
 **class** · `s-3d082a0ce1fd965ec328cccc`
 
-<a href="../../../../../src/Ball.h#L79">Original source, line 79</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L79">Original source, line 79</a>
 
 ```cpp
 class Ball :
@@ -870,7 +870,7 @@ class Ball :
 
 **friend** · `s-28b1d7bad5d7cd1381100f89`
 
-<a href="../../../../../src/Ball.h#L84">Original source, line 84</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L84">Original source, line 84</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -897,7 +897,7 @@ friend class Ballpark;
 
 **friend** · `s-c4f186454b66bc9e113383ad`
 
-<a href="../../../../../src/Ball.h#L85">Original source, line 85</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L85">Original source, line 85</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -924,7 +924,7 @@ friend class Partition;
 
 **constructor** · `s-a89747963538948effe8805d`
 
-<a href="../../../../../src/Ball.h#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L87">Original source, line 87</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -960,7 +960,7 @@ Ball(IRoot* lockobj = NULL);
 
 **parameter** · `s-7b093029436c9c896dc2c1f6`
 
-<a href="../../../../../src/Ball.h#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L87">Original source, line 87</a>
 
 Enclosing declaration: [Ball::Ball](Ball.h.md#s-a89747963538948effe8805d)
 
@@ -989,7 +989,7 @@ IRoot* lockobj = NULL
 
 **destructor** · `s-c8df500ff5a4567154706ef2`
 
-<a href="../../../../../src/Ball.h#L88">Original source, line 88</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L88">Original source, line 88</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1017,7 +1017,7 @@ Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
 **using** · `s-987ace8732ca6ae0ad9adbc8`
 
-<a href="../../../../../src/Ball.h#L90">Original source, line 90</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L90">Original source, line 90</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1044,7 +1044,7 @@ using IBall::Unlock;
 
 **method** · `s-11b7c7b911a45bf5e53f4472`
 
-<a href="../../../../../src/Ball.h#L92">Original source, line 92</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L92">Original source, line 92</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1073,7 +1073,7 @@ void RegisterBallNotInPark();
 
 **field** · `s-806c2890aa829349f71030cc`
 
-<a href="../../../../../src/Ball.h#L99">Original source, line 99</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L99">Original source, line 99</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1122,7 +1122,7 @@ ID mFollowId;
 
 **field** · `s-d699050c7694cb50a9fbf01e`
 
-<a href="../../../../../src/Ball.h#L100">Original source, line 100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L100">Original source, line 100</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1155,7 +1155,7 @@ ID mOwnerId;
 
 **field** · `s-6cb963451ddde7adc5dd27c0`
 
-<a href="../../../../../src/Ball.h#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L101">Original source, line 101</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1188,7 +1188,7 @@ int64_t mHarmonic;
 
 **field** · `s-3c4fcf7563bb305a228e9911`
 
-<a href="../../../../../src/Ball.h#L103">Original source, line 103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L103">Original source, line 103</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1221,7 +1221,7 @@ Ballpark *mPark;
 
 **field** · `s-04939f05175e23459bcd76c9`
 
-<a href="../../../../../src/Ball.h#L104">Original source, line 104</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L104">Original source, line 104</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1254,7 +1254,7 @@ Ball *mTrackingPtr;
 
 **field** · `s-c5a51c0b3c8ece6933d01266`
 
-<a href="../../../../../src/Ball.h#L105">Original source, line 105</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L105">Original source, line 105</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1287,7 +1287,7 @@ Ball *mFollowPtr;
 
 **field** · `s-79f4e01a905c010634e1058d`
 
-<a href="../../../../../src/Ball.h#L107">Original source, line 107</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L107">Original source, line 107</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1316,7 +1316,7 @@ int32_t mAllianceID;
 
 **field** · `s-a3a370dc5fc6d819c4a88ffa`
 
-<a href="../../../../../src/Ball.h#L108">Original source, line 108</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L108">Original source, line 108</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1345,7 +1345,7 @@ int32_t mCorporationID;
 
 **field** · `s-6931a03cbd0561365f49eb35`
 
-<a href="../../../../../src/Ball.h#L110">Original source, line 110</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L110">Original source, line 110</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1374,7 +1374,7 @@ short mMod[3];
 
 **field** · `s-04654894a82b92cb67d21c73`
 
-<a href="../../../../../src/Ball.h#L112">Original source, line 112</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L112">Original source, line 112</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1403,7 +1403,7 @@ char mFormationID;
 
 **field** · `s-a9585c234a6245bac62bfb00`
 
-<a href="../../../../../src/Ball.h#L113">Original source, line 113</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L113">Original source, line 113</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1436,7 +1436,7 @@ uint8_t isCloaked;
 
 **field** · `s-7139e88e37b0baa1c62afbeb`
 
-<a href="../../../../../src/Ball.h#L115">Original source, line 115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L115">Original source, line 115</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1469,7 +1469,7 @@ bool isFree;
 
 **field** · `s-a23693b8a3181eba6515a35b`
 
-<a href="../../../../../src/Ball.h#L116">Original source, line 116</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L116">Original source, line 116</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1502,7 +1502,7 @@ bool isGlobal;
 
 **field** · `s-8e2edd626ca391badae7f0fe`
 
-<a href="../../../../../src/Ball.h#L117">Original source, line 117</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L117">Original source, line 117</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1535,7 +1535,7 @@ bool isMassive;
 
 **field** · `s-a0e70a2b243a032656baf72b`
 
-<a href="../../../../../src/Ball.h#L118">Original source, line 118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L118">Original source, line 118</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1568,7 +1568,7 @@ bool isSpaceJunk;
 
 **field** · `s-44fefe1891890ec3406d1c03`
 
-<a href="../../../../../src/Ball.h#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L119">Original source, line 119</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1597,7 +1597,7 @@ bool mWithinTrackingRange;
 
 **field** · `s-721bca88b254d01b30da4422`
 
-<a href="../../../../../src/Ball.h#L120">Original source, line 120</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L120">Original source, line 120</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1626,7 +1626,7 @@ bool mHasProximity;
 
 **field** · `s-53eb50e3c87dad9559f17767`
 
-<a href="../../../../../src/Ball.h#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L121">Original source, line 121</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1655,7 +1655,7 @@ bool mWithinRange;
 
 **field** · `s-be49b0cbd83a2cb26182f951`
 
-<a href="../../../../../src/Ball.h#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L122">Original source, line 122</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1688,7 +1688,7 @@ bool mHandled;
 
 **field** · `s-9d4da933e01602b06ece7425`
 
-<a href="../../../../../src/Ball.h#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L123">Original source, line 123</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1721,7 +1721,7 @@ bool mInDeadBubble;
 
 **field** · `s-80807b8769b5eeb5aaeb2676`
 
-<a href="../../../../../src/Ball.h#L125">Original source, line 125</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L125">Original source, line 125</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1754,7 +1754,7 @@ float mRadius;
 
 **field** · `s-53813a3b831a026a8dabbe9a`
 
-<a href="../../../../../src/Ball.h#L126">Original source, line 126</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L126">Original source, line 126</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1787,7 +1787,7 @@ float mMaxVel;
 
 **field** · `s-8af436ddf29879ee12baf926`
 
-<a href="../../../../../src/Ball.h#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L127">Original source, line 127</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1820,7 +1820,7 @@ float mAgility;
 
 **field** · `s-e9afaccefe00db4c9b54251f`
 
-<a href="../../../../../src/Ball.h#L129">Original source, line 129</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L129">Original source, line 129</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1853,7 +1853,7 @@ float mMaxAngVel;
 
 **field** · `s-43236a7549f1fd3a0337300b`
 
-<a href="../../../../../src/Ball.h#L130">Original source, line 130</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L130">Original source, line 130</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1886,7 +1886,7 @@ float mRoll;
 
 **field** · `s-2fff3fac5b0d4170d40e3f5e`
 
-<a href="../../../../../src/Ball.h#L131">Original source, line 131</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L131">Original source, line 131</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1919,7 +1919,7 @@ float mRotAgility;
 
 **field** · `s-99234b1404b2aee9742f4869`
 
-<a href="../../../../../src/Ball.h#L133">Original source, line 133</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L133">Original source, line 133</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1952,7 +1952,7 @@ float mSpeedFraction;
 
 **field** · `s-22683b8a0732e44f42b81654`
 
-<a href="../../../../../src/Ball.h#L134">Original source, line 134</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L134">Original source, line 134</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -1985,7 +1985,7 @@ float mFollowRange;
 
 **field** · `s-de041a5eb8d0cbf018b0cd7e`
 
-<a href="../../../../../src/Ball.h#L136">Original source, line 136</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L136">Original source, line 136</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2018,7 +2018,7 @@ double mMass;
 
 **field** · `s-1e7ef637520804b52ae3e5f5`
 
-<a href="../../../../../src/Ball.h#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L137">Original source, line 137</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2051,7 +2051,7 @@ double mTimeFactor;
 
 **field** · `s-4c495f6a6100be3e9d78a385`
 
-<a href="../../../../../src/Ball.h#L138">Original source, line 138</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L138">Original source, line 138</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2084,7 +2084,7 @@ double mLastCollision;
 
 **field** · `s-1cb9a663da8223b296ea5ada`
 
-<a href="../../../../../src/Ball.h#L139">Original source, line 139</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L139">Original source, line 139</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2113,7 +2113,7 @@ double mNotificationRange;
 
 **field** · `s-c92ee91d412da87f8742ff48`
 
-<a href="../../../../../src/Ball.h#L140">Original source, line 140</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L140">Original source, line 140</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2146,7 +2146,7 @@ double mNewYaw;
 
 **field** · `s-04b967d139b327f5c319f95f`
 
-<a href="../../../../../src/Ball.h#L141">Original source, line 141</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L141">Original source, line 141</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2179,7 +2179,7 @@ double mOldYaw;
 
 **field** · `s-592dad1430141f0982f8396f`
 
-<a href="../../../../../src/Ball.h#L142">Original source, line 142</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L142">Original source, line 142</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2212,7 +2212,7 @@ double mNewPitch;
 
 **field** · `s-fb35a8f16355376d269f6ba7`
 
-<a href="../../../../../src/Ball.h#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L143">Original source, line 143</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2245,7 +2245,7 @@ double mOldPitch;
 
 **field** · `s-881d47ee474c73124ce75095`
 
-<a href="../../../../../src/Ball.h#L144">Original source, line 144</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L144">Original source, line 144</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2278,7 +2278,7 @@ double mNewRoll;
 
 **field** · `s-cfe6e6bd6cde568de86d1eeb`
 
-<a href="../../../../../src/Ball.h#L145">Original source, line 145</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L145">Original source, line 145</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2311,7 +2311,7 @@ double mOldRoll;
 
 **field** · `s-4e06779772034a7e36a95b1d`
 
-<a href="../../../../../src/Ball.h#L146">Original source, line 146</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L146">Original source, line 146</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2344,7 +2344,7 @@ double mNewRollSpeed;
 
 **field** · `s-55643919be8f18f8eb25bbe1`
 
-<a href="../../../../../src/Ball.h#L147">Original source, line 147</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L147">Original source, line 147</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2377,7 +2377,7 @@ double mOldRollSpeed;
 
 **field** · `s-25db3c5971ec02dca71dfb3d`
 
-<a href="../../../../../src/Ball.h#L148">Original source, line 148</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L148">Original source, line 148</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2410,7 +2410,7 @@ double mYawDelta;
 
 **field** · `s-0faa67e54790863f9d9ea0b9`
 
-<a href="../../../../../src/Ball.h#L149">Original source, line 149</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L149">Original source, line 149</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2443,7 +2443,7 @@ double mTrackingRange;
 
 **field** · `s-b6e7a7755b60139726653ee1`
 
-<a href="../../../../../src/Ball.h#L151">Original source, line 151</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L151">Original source, line 151</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2472,7 +2472,7 @@ std::bitset<16> mFormationSlots;
 
 **field** · `s-32cfe3f34ce31ec04e26e6e9`
 
-<a href="../../../../../src/Ball.h#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L153">Original source, line 153</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2505,7 +2505,7 @@ Vector3d mNewVel;
 
 **field** · `s-aa7fbe916ee05710b0c4cc77`
 
-<a href="../../../../../src/Ball.h#L154">Original source, line 154</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L154">Original source, line 154</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2538,7 +2538,7 @@ Vector3d mOldVel;
 
 **field** · `s-f3b9fcdcdd1013b6dc3f6602`
 
-<a href="../../../../../src/Ball.h#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L155">Original source, line 155</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2571,7 +2571,7 @@ Vector3d mGoto;
 
 **field** · `s-65a1bb878eac873b42b82363`
 
-<a href="../../../../../src/Ball.h#L157">Original source, line 157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L157">Original source, line 157</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2604,7 +2604,7 @@ Vector3 mNewAngVel;
 
 **field** · `s-85865a36b4b24b4e12d3c24c`
 
-<a href="../../../../../src/Ball.h#L158">Original source, line 158</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L158">Original source, line 158</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2637,7 +2637,7 @@ Vector3 mOldAngVel;
 
 **field** · `s-6b3975534d4bc297d4b3bd20`
 
-<a href="../../../../../src/Ball.h#L159">Original source, line 159</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L159">Original source, line 159</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2670,7 +2670,7 @@ Vector3 mTorque;
 
 **field** · `s-238ffe5e5a371610e75aa3b5`
 
-<a href="../../../../../src/Ball.h#L162">Original source, line 162</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L162">Original source, line 162</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2703,7 +2703,7 @@ Vector3d mLastG;
 
 **field** · `s-17d97e7f06778ad2470f87fc`
 
-<a href="../../../../../src/Ball.h#L163">Original source, line 163</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L163">Original source, line 163</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2732,7 +2732,7 @@ Vector3d mLastC;
 
 **field** · `s-afa3384b62b9671f4a8b7a66`
 
-<a href="../../../../../src/Ball.h#L165">Original source, line 165</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L165">Original source, line 165</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2765,7 +2765,7 @@ Quaternion mNewRot;
 
 **field** · `s-595ab123fc9b204a5d8cf057`
 
-<a href="../../../../../src/Ball.h#L166">Original source, line 166</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L166">Original source, line 166</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2798,7 +2798,7 @@ Quaternion mOldRot;
 
 **field** · `s-1647c93a0fa26c57a7487954`
 
-<a href="../../../../../src/Ball.h#L168">Original source, line 168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L168">Original source, line 168</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2831,7 +2831,7 @@ DSTBALLMODE mMode;
 
 **typedef** · `s-06ece2f6d0632dc0aadabd13`
 
-<a href="../../../../../src/Ball.h#L170">Original source, line 170</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L170">Original source, line 170</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2860,7 +2860,7 @@ typedef RootParentLock<BlueList<MiniBall> > MiniBallList;
 
 **typedef** · `s-b2230371f9e994de881604f0`
 
-<a href="../../../../../src/Ball.h#L171">Original source, line 171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L171">Original source, line 171</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2889,7 +2889,7 @@ typedef RootParentLock<BlueList<MiniBox> > MiniBoxList;
 
 **typedef** · `s-5fcb25809a5a42b8f0db525a`
 
-<a href="../../../../../src/Ball.h#L172">Original source, line 172</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L172">Original source, line 172</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2918,7 +2918,7 @@ typedef RootParentLock<BlueList<MiniCapsule> > MiniCapsuleList;
 
 **field** · `s-aefaeef9f83e2e562afac1ce`
 
-<a href="../../../../../src/Ball.h#L173">Original source, line 173</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L173">Original source, line 173</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2947,7 +2947,7 @@ MiniBallList mMiniBalls;
 
 **field** · `s-5d7809cfb0821223a32b8cb6`
 
-<a href="../../../../../src/Ball.h#L174">Original source, line 174</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L174">Original source, line 174</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -2976,7 +2976,7 @@ MiniBoxList mMiniBoxes;
 
 **field** · `s-57ccec5ce09d2fff004de78e`
 
-<a href="../../../../../src/Ball.h#L175">Original source, line 175</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L175">Original source, line 175</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3005,7 +3005,7 @@ MiniCapsuleList mMiniCapsules;
 
 **field** · `s-c9ae52a4bdd19128e5118ba3`
 
-<a href="../../../../../src/Ball.h#L181">Original source, line 181</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L181">Original source, line 181</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3050,7 +3050,7 @@ Be::Time mNewTime;
 
 **field** · `s-7bbb912ea61cfff0dc24cabe`
 
-<a href="../../../../../src/Ball.h#L182">Original source, line 182</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L182">Original source, line 182</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3083,7 +3083,7 @@ Be::Time mOldTime;
 
 **field** · `s-c73e340937841c22bb2b9952`
 
-<a href="../../../../../src/Ball.h#L184">Original source, line 184</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L184">Original source, line 184</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3116,7 +3116,7 @@ SetOfIDs mFollowers;
 
 **field** · `s-5ca63dfdee6647ee73b6e29d`
 
-<a href="../../../../../src/Ball.h#L185">Original source, line 185</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L185">Original source, line 185</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3149,7 +3149,7 @@ VectorOfIDs mCollisions;
 
 **field** · `s-182f6546cf16d593bb23115f`
 
-<a href="../../../../../src/Ball.h#L187">Original source, line 187</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L187">Original source, line 187</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3178,7 +3178,7 @@ bool mActiveBoxes[27];
 
 **field** · `s-502163431babfb7a92c4bc60`
 
-<a href="../../../../../src/Ball.h#L189">Original source, line 189</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L189">Original source, line 189</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3211,7 +3211,7 @@ ProximitySensor mSensor;
 
 **method** · `s-4eb8db79a684a041e03a1e18`
 
-<a href="../../../../../src/Ball.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3298,7 +3298,7 @@ long AddProximitySensor(float range, double period, int shuffle, bool onlyIntera
 
 **parameter** · `s-90c60402208801b47b9cd365`
 
-<a href="../../../../../src/Ball.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball::AddProximitySensor](Ball.h.md#s-4eb8db79a684a041e03a1e18)
 
@@ -3326,7 +3326,7 @@ float range
 
 **parameter** · `s-407570353e55a620ea1363b2`
 
-<a href="../../../../../src/Ball.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball::AddProximitySensor](Ball.h.md#s-4eb8db79a684a041e03a1e18)
 
@@ -3354,7 +3354,7 @@ double period
 
 **parameter** · `s-23c02f0d1a676ca58b5c9b7b`
 
-<a href="../../../../../src/Ball.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball::AddProximitySensor](Ball.h.md#s-4eb8db79a684a041e03a1e18)
 
@@ -3382,7 +3382,7 @@ int shuffle
 
 **parameter** · `s-3544c08abb27f1622cad7ed9`
 
-<a href="../../../../../src/Ball.h#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball::AddProximitySensor](Ball.h.md#s-4eb8db79a684a041e03a1e18)
 
@@ -3411,7 +3411,7 @@ bool onlyInteractives=false
 
 **method** · `s-4a4ecfaa450357d661654a1b`
 
-<a href="../../../../../src/Ball.h#L207">Original source, line 207</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L207">Original source, line 207</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3460,7 +3460,7 @@ void RemoveProximitySensor();
 
 **method** · `s-e7574d7ba942c73a4f0e485c`
 
-<a href="../../../../../src/Ball.h#L217">Original source, line 217</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L217">Original source, line 217</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3521,7 +3521,7 @@ void CheckForProximity();
 
 **method** · `s-b60c4e857bdf05ecab8dcfb9`
 
-<a href="../../../../../src/Ball.h#L218">Original source, line 218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L218">Original source, line 218</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3550,7 +3550,7 @@ void CheckForProximity_NotificationRange();
 
 **method** · `s-3eb241f65886378e273c0688`
 
-<a href="../../../../../src/Ball.h#L219">Original source, line 219</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L219">Original source, line 219</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3579,7 +3579,7 @@ void CheckForProximity_TargetTracking();
 
 **method** · `s-55cfb1717a53128a68e8a1dd`
 
-<a href="../../../../../src/Ball.h#L220">Original source, line 220</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L220">Original source, line 220</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3608,7 +3608,7 @@ void CheckForProximity_Sensor();
 
 **method** · `s-f22991a1625ecd0216accbb5`
 
-<a href="../../../../../src/Ball.h#L227">Original source, line 227</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L227">Original source, line 227</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3661,7 +3661,7 @@ void DeleteFromBoxes() override;
 
 **method** · `s-2baf0a7787d7adeaebf7feac`
 
-<a href="../../../../../src/Ball.h#L234">Original source, line 234</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L234">Original source, line 234</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3714,7 +3714,7 @@ void ClearBoxes() override;
 
 **method** · `s-57cc83a072d70f47fd39f74e`
 
-<a href="../../../../../src/Ball.h#L241">Original source, line 241</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L241">Original source, line 241</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3775,7 +3775,7 @@ void InsertInBox(Box* box) override;
 
 **parameter** · `s-9e53578c2ca5acafe7ebb33d`
 
-<a href="../../../../../src/Ball.h#L241">Original source, line 241</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L241">Original source, line 241</a>
 
 Enclosing declaration: [Ball::InsertInBox](Ball.h.md#s-57cc83a072d70f47fd39f74e)
 
@@ -3803,7 +3803,7 @@ Box* box
 
 **method** · `s-9882faae5ca771d9a9798aaa`
 
-<a href="../../../../../src/Ball.h#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L249">Original source, line 249</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -3880,7 +3880,7 @@ void InsertInBoxes(Box* box1, Box* top, long newBubbleId) override;
 
 **parameter** · `s-2179170233004b3ec4e57066`
 
-<a href="../../../../../src/Ball.h#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L249">Original source, line 249</a>
 
 Enclosing declaration: [Ball::InsertInBoxes](Ball.h.md#s-9882faae5ca771d9a9798aaa)
 
@@ -3908,7 +3908,7 @@ Box* box1
 
 **parameter** · `s-72014c7ffcb8ea48f822ab1b`
 
-<a href="../../../../../src/Ball.h#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L249">Original source, line 249</a>
 
 Enclosing declaration: [Ball::InsertInBoxes](Ball.h.md#s-9882faae5ca771d9a9798aaa)
 
@@ -3936,7 +3936,7 @@ Box* top
 
 **parameter** · `s-7e6dfb99221969a5631cde86`
 
-<a href="../../../../../src/Ball.h#L249">Original source, line 249</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L249">Original source, line 249</a>
 
 Enclosing declaration: [Ball::InsertInBoxes](Ball.h.md#s-9882faae5ca771d9a9798aaa)
 
@@ -3964,7 +3964,7 @@ long newBubbleId
 
 **method** · `s-d5272424859bd8821bb6cd2a`
 
-<a href="../../../../../src/Ball.h#L255">Original source, line 255</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L255">Original source, line 255</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4021,7 +4021,7 @@ double GetInflatedRadius(double dt) override;
 
 **parameter** · `s-60660b5eb8c4170879e4c905`
 
-<a href="../../../../../src/Ball.h#L255">Original source, line 255</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L255">Original source, line 255</a>
 
 Enclosing declaration: [Ball::GetInflatedRadius](Ball.h.md#s-d5272424859bd8821bb6cd2a)
 
@@ -4049,7 +4049,7 @@ double dt
 
 **method** · `s-6bd6a998578ab2d5f1972578`
 
-<a href="../../../../../src/Ball.h#L261">Original source, line 261</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L261">Original source, line 261</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4098,7 +4098,7 @@ float GetBoundingRadius() override;
 
 **method** · `s-2fbea7ae156275a0b31cfc08`
 
-<a href="../../../../../src/Ball.h#L267">Original source, line 267</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L267">Original source, line 267</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4161,7 +4161,7 @@ void SetBoxActive(int boxId, bool isActive) override;
 
 **parameter** · `s-6817d639e62679e47709f77f`
 
-<a href="../../../../../src/Ball.h#L267">Original source, line 267</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L267">Original source, line 267</a>
 
 Enclosing declaration: [Ball::SetBoxActive](Ball.h.md#s-2fbea7ae156275a0b31cfc08)
 
@@ -4189,7 +4189,7 @@ int boxId
 
 **parameter** · `s-4a513d1874b2099b8ad21845`
 
-<a href="../../../../../src/Ball.h#L267">Original source, line 267</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L267">Original source, line 267</a>
 
 Enclosing declaration: [Ball::SetBoxActive](Ball.h.md#s-2fbea7ae156275a0b31cfc08)
 
@@ -4217,7 +4217,7 @@ bool isActive
 
 **method** · `s-5dcd3aaf10c879783085af27`
 
-<a href="../../../../../src/Ball.h#L276">Original source, line 276</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L276">Original source, line 276</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4270,7 +4270,7 @@ void SnapOrientation();
 
 **method** · `s-e0e981baab7cb9889838f86c`
 
-<a href="../../../../../src/Ball.h#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L283">Original source, line 283</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4330,7 +4330,7 @@ virtual void CalculateYawPitchRoll(bool snap=false);
 
 **parameter** · `s-0461a8a9570b9aa4d79c7d2a`
 
-<a href="../../../../../src/Ball.h#L283">Original source, line 283</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L283">Original source, line 283</a>
 
 Enclosing declaration: [Ball::CalculateYawPitchRoll](Ball.h.md#s-e0e981baab7cb9889838f86c)
 
@@ -4359,7 +4359,7 @@ bool snap=false
 
 **method** · `s-91e3b77c80c9ddb1d0197375`
 
-<a href="../../../../../src/Ball.h#L290">Original source, line 290</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L290">Original source, line 290</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4408,7 +4408,7 @@ void DispatchCollisions();
 
 **method** · `s-55b3a14b5afab58b41560c32`
 
-<a href="../../../../../src/Ball.h#L297">Original source, line 297</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L297">Original source, line 297</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4457,7 +4457,7 @@ void UpdateProximityStatus();
 
 **method** · `s-d9105819ac5e4b85f4e552fc`
 
-<a href="../../../../../src/Ball.h#L299">Original source, line 299</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L299">Original source, line 299</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4486,7 +4486,7 @@ char ReserveFormationSlot();
 
 **method** · `s-a8b356debe71fc625a7d225a`
 
-<a href="../../../../../src/Ball.h#L300">Original source, line 300</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L300">Original source, line 300</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4523,7 +4523,7 @@ void FreeFormationSlot(size_t slot);
 
 **parameter** · `s-617577e6bb1453af10ff3e59`
 
-<a href="../../../../../src/Ball.h#L300">Original source, line 300</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L300">Original source, line 300</a>
 
 Enclosing declaration: [Ball::FreeFormationSlot](Ball.h.md#s-a8b356debe71fc625a7d225a)
 
@@ -4551,7 +4551,7 @@ size_t slot
 
 **method** · `s-3450d74c69517b27f0c77a19`
 
-<a href="../../../../../src/Ball.h#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L302">Original source, line 302</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4588,7 +4588,7 @@ void SetMode(DSTBALLMODE mode);
 
 **parameter** · `s-4d4780055e968c667da2c26d`
 
-<a href="../../../../../src/Ball.h#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L302">Original source, line 302</a>
 
 Enclosing declaration: [Ball::SetMode](Ball.h.md#s-3450d74c69517b27f0c77a19)
 
@@ -4616,7 +4616,7 @@ DSTBALLMODE mode
 
 **method** · `s-67aa152864601a338a8abb62`
 
-<a href="../../../../../src/Ball.h#L307">Original source, line 307</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L307">Original source, line 307</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4649,7 +4649,7 @@ void AddMiniBalls();
 
 **method** · `s-c9abb544a2bf8763acdee592`
 
-<a href="../../../../../src/Ball.h#L308">Original source, line 308</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L308">Original source, line 308</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4678,7 +4678,7 @@ void RemoveMiniBalls();
 
 **method** · `s-ccd2a767527bc4ce1b8c6b2e`
 
-<a href="../../../../../src/Ball.h#L309">Original source, line 309</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L309">Original source, line 309</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4715,7 +4715,7 @@ void AddActualMiniball(MiniBall* b);
 
 **parameter** · `s-b0bdcc22a74647b1a1f93ba2`
 
-<a href="../../../../../src/Ball.h#L309">Original source, line 309</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L309">Original source, line 309</a>
 
 Enclosing declaration: [Ball::AddActualMiniball](Ball.h.md#s-ccd2a767527bc4ce1b8c6b2e)
 
@@ -4743,7 +4743,7 @@ MiniBall* b
 
 **method** · `s-97025e69ad6e778a2b691235`
 
-<a href="../../../../../src/Ball.h#L310">Original source, line 310</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L310">Original source, line 310</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4780,7 +4780,7 @@ void GetRotatedVector(Vector3&);
 
 **parameter** · `s-0d82ed8adc2fb23a13e78c2e`
 
-<a href="../../../../../src/Ball.h#L310">Original source, line 310</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L310">Original source, line 310</a>
 
 Enclosing declaration: [Ball::GetRotatedVector](Ball.h.md#s-97025e69ad6e778a2b691235)
 
@@ -4808,7 +4808,7 @@ Vector3&
 
 **method** · `s-4bc82f414f2ae413764f9745`
 
-<a href="../../../../../src/Ball.h#L312">Original source, line 312</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L312">Original source, line 312</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -4868,7 +4868,7 @@ void AddMiniBall(
 
 **parameter** · `s-4d28ab13291f25c1245be432`
 
-<a href="../../../../../src/Ball.h#L313">Original source, line 313</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L313">Original source, line 313</a>
 
 Enclosing declaration: [Ball::AddMiniBall](Ball.h.md#s-4bc82f414f2ae413764f9745)
 
@@ -4896,7 +4896,7 @@ double x
 
 **parameter** · `s-20eee7de57beff0a2dbe3e7d`
 
-<a href="../../../../../src/Ball.h#L314">Original source, line 314</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L314">Original source, line 314</a>
 
 Enclosing declaration: [Ball::AddMiniBall](Ball.h.md#s-4bc82f414f2ae413764f9745)
 
@@ -4924,7 +4924,7 @@ double y
 
 **parameter** · `s-3877553c63b535362cbab776`
 
-<a href="../../../../../src/Ball.h#L315">Original source, line 315</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L315">Original source, line 315</a>
 
 Enclosing declaration: [Ball::AddMiniBall](Ball.h.md#s-4bc82f414f2ae413764f9745)
 
@@ -4952,7 +4952,7 @@ double z
 
 **parameter** · `s-11ca1739567e278429acc6e0`
 
-<a href="../../../../../src/Ball.h#L316">Original source, line 316</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L316">Original source, line 316</a>
 
 Enclosing declaration: [Ball::AddMiniBall](Ball.h.md#s-4bc82f414f2ae413764f9745)
 
@@ -4980,7 +4980,7 @@ float r
 
 **method** · `s-821df1a536a4c3a39c8fd54d`
 
-<a href="../../../../../src/Ball.h#L319">Original source, line 319</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L319">Original source, line 319</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5009,7 +5009,7 @@ void AddMiniBoxes();
 
 **method** · `s-9425c8855b1ebb82bfe60c44`
 
-<a href="../../../../../src/Ball.h#L320">Original source, line 320</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L320">Original source, line 320</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5038,7 +5038,7 @@ void RemoveMiniBoxes();
 
 **method** · `s-2adf9218480bd0af24a9ef30`
 
-<a href="../../../../../src/Ball.h#L321">Original source, line 321</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L321">Original source, line 321</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5075,7 +5075,7 @@ void AddActualMiniBox(MiniBox* b);
 
 **parameter** · `s-2b81f6a01fabda8a031535ae`
 
-<a href="../../../../../src/Ball.h#L321">Original source, line 321</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L321">Original source, line 321</a>
 
 Enclosing declaration: [Ball::AddActualMiniBox](Ball.h.md#s-2adf9218480bd0af24a9ef30)
 
@@ -5103,7 +5103,7 @@ MiniBox* b
 
 **method** · `s-465ece643daf3ec10d6504c3`
 
-<a href="../../../../../src/Ball.h#L322">Original source, line 322</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L322">Original source, line 322</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5163,7 +5163,7 @@ void AddMiniBox(
 
 **parameter** · `s-a6ccf875707b1c1a16d86b1b`
 
-<a href="../../../../../src/Ball.h#L323">Original source, line 323</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L323">Original source, line 323</a>
 
 Enclosing declaration: [Ball::AddMiniBox](Ball.h.md#s-465ece643daf3ec10d6504c3)
 
@@ -5191,7 +5191,7 @@ Vector3d corner
 
 **parameter** · `s-86a33b7545996064b015e650`
 
-<a href="../../../../../src/Ball.h#L324">Original source, line 324</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L324">Original source, line 324</a>
 
 Enclosing declaration: [Ball::AddMiniBox](Ball.h.md#s-465ece643daf3ec10d6504c3)
 
@@ -5219,7 +5219,7 @@ Vector3d localX
 
 **parameter** · `s-182561b28869c326f350ef90`
 
-<a href="../../../../../src/Ball.h#L325">Original source, line 325</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L325">Original source, line 325</a>
 
 Enclosing declaration: [Ball::AddMiniBox](Ball.h.md#s-465ece643daf3ec10d6504c3)
 
@@ -5247,7 +5247,7 @@ Vector3d localY
 
 **parameter** · `s-fa2b584bfd49af1d092ee724`
 
-<a href="../../../../../src/Ball.h#L326">Original source, line 326</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L326">Original source, line 326</a>
 
 Enclosing declaration: [Ball::AddMiniBox](Ball.h.md#s-465ece643daf3ec10d6504c3)
 
@@ -5275,7 +5275,7 @@ Vector3d localZ
 
 **method** · `s-3078e1e6d93ed069ddc79a48`
 
-<a href="../../../../../src/Ball.h#L329">Original source, line 329</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L329">Original source, line 329</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5304,7 +5304,7 @@ void AddMiniCapsules();
 
 **method** · `s-0bbd1bf62b7766f6cce17c6a`
 
-<a href="../../../../../src/Ball.h#L330">Original source, line 330</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L330">Original source, line 330</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5333,7 +5333,7 @@ void RemoveMiniCapsules();
 
 **method** · `s-d68e8b9bb27b2d1b1df9d9e3`
 
-<a href="../../../../../src/Ball.h#L331">Original source, line 331</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L331">Original source, line 331</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5370,7 +5370,7 @@ void AddActualMinicapsule(MiniCapsule* c);
 
 **parameter** · `s-804b877d8137b7d62b9701b0`
 
-<a href="../../../../../src/Ball.h#L331">Original source, line 331</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L331">Original source, line 331</a>
 
 Enclosing declaration: [Ball::AddActualMinicapsule](Ball.h.md#s-d68e8b9bb27b2d1b1df9d9e3)
 
@@ -5398,7 +5398,7 @@ MiniCapsule* c
 
 **method** · `s-ff13becf846c0326072e8b72`
 
-<a href="../../../../../src/Ball.h#L333">Original source, line 333</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L333">Original source, line 333</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5479,7 +5479,7 @@ void AddMiniCapsule(
 
 **parameter** · `s-d168339a8a1040a27844f327`
 
-<a href="../../../../../src/Ball.h#L334">Original source, line 334</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L334">Original source, line 334</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5507,7 +5507,7 @@ double ax
 
 **parameter** · `s-e1cbba6b60274a3cb7f4db5d`
 
-<a href="../../../../../src/Ball.h#L335">Original source, line 335</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L335">Original source, line 335</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5535,7 +5535,7 @@ double ay
 
 **parameter** · `s-44831207c51df2c8c631865b`
 
-<a href="../../../../../src/Ball.h#L336">Original source, line 336</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L336">Original source, line 336</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5563,7 +5563,7 @@ double az
 
 **parameter** · `s-ac42086ccdd2e67451d299ba`
 
-<a href="../../../../../src/Ball.h#L337">Original source, line 337</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L337">Original source, line 337</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5591,7 +5591,7 @@ double bx
 
 **parameter** · `s-c0539e4599f9e083bd22a9ba`
 
-<a href="../../../../../src/Ball.h#L338">Original source, line 338</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L338">Original source, line 338</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5619,7 +5619,7 @@ double by
 
 **parameter** · `s-63a9cd89fc102e7860c283f7`
 
-<a href="../../../../../src/Ball.h#L339">Original source, line 339</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L339">Original source, line 339</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5647,7 +5647,7 @@ double bz
 
 **parameter** · `s-11d2268d33b497589cd6d5c9`
 
-<a href="../../../../../src/Ball.h#L340">Original source, line 340</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L340">Original source, line 340</a>
 
 Enclosing declaration: [Ball::AddMiniCapsule](Ball.h.md#s-ff13becf846c0326072e8b72)
 
@@ -5675,7 +5675,7 @@ float r
 
 **method** · `s-b0eaec606bd5b85cf4ae612a`
 
-<a href="../../../../../src/Ball.h#L345">Original source, line 345</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L345">Original source, line 345</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5712,7 +5712,7 @@ bool IsWarpish();
 
 **method** · `s-7c755bc7c153643845894c8e`
 
-<a href="../../../../../src/Ball.h#L346">Original source, line 346</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L346">Original source, line 346</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5745,7 +5745,7 @@ bool IsAligningForWarp();
 
 **method** · `s-cf16e9eb72685b723a203e49`
 
-<a href="../../../../../src/Ball.h#L347">Original source, line 347</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L347">Original source, line 347</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5778,7 +5778,7 @@ bool IsWarping();
 
 **method** · `s-bcc0ac585b1e2f1fbdc12e6f`
 
-<a href="../../../../../src/Ball.h#L348">Original source, line 348</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L348">Original source, line 348</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5811,7 +5811,7 @@ bool IsAlignedForWarp();
 
 **method** · `s-49984d5c5185a2315f4bea0f`
 
-<a href="../../../../../src/Ball.h#L353">Original source, line 353</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L353">Original source, line 353</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -5862,7 +5862,7 @@ bool OnModified(
 
 **parameter** · `s-9fcaae5b421e80fa11562a3c`
 
-<a href="../../../../../src/Ball.h#L354">Original source, line 354</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L354">Original source, line 354</a>
 
 Enclosing declaration: [Ball::OnModified](Ball.h.md#s-49984d5c5185a2315f4bea0f)
 
@@ -5890,7 +5890,7 @@ Be::Var* vBall
 
 **method** · `s-7ff8494c1151ce4f0a7282e3`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6053,7 +6053,7 @@ void CalculateRelativeVelocities( Ball* target, bool calcRelative, bool calcRadi
 
 **parameter** · `s-bc30aaa73872877c5013ed13`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6081,7 +6081,7 @@ Ball* target
 
 **parameter** · `s-de223409d1acfb6453129a67`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6109,7 +6109,7 @@ bool calcRelative
 
 **parameter** · `s-afda81a3ebcd906994f470b6`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6137,7 +6137,7 @@ bool calcRadial
 
 **parameter** · `s-6764e5206ce5f41959ebbcda`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6165,7 +6165,7 @@ bool calcTransversal
 
 **parameter** · `s-7cf88ea9d3cae185e26e1208`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6193,7 +6193,7 @@ bool calcAngular
 
 **parameter** · `s-b59292d8bda0fc163197c851`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6221,7 +6221,7 @@ Vector3d& relVel
 
 **parameter** · `s-61de7cceddb204f716995308`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6249,7 +6249,7 @@ double& radVel
 
 **parameter** · `s-92750c6057005725f0519fa1`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6277,7 +6277,7 @@ double& shortDist
 
 **parameter** · `s-cadc89d9b9d3ea19a579e152`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6305,7 +6305,7 @@ double& transVel
 
 **parameter** · `s-d477856beb9898ce9cd24131`
 
-<a href="../../../../../src/Ball.h#L375">Original source, line 375</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L375">Original source, line 375</a>
 
 Enclosing declaration: [Ball::CalculateRelativeVelocities](Ball.h.md#s-7ff8494c1151ce4f0a7282e3)
 
@@ -6333,7 +6333,7 @@ double& angVel
 
 **macro\_use** · `s-65acc2692b2cde62af2bdf5f`
 
-<a href="../../../../../src/Ball.h#L381">Original source, line 381</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L381">Original source, line 381</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6363,7 +6363,7 @@ EXPOSE_TO_BLUE()
 
 **method** · `s-053403600f54834bac2193d4`
 
-<a href="../../../../../src/Ball.h#L383">Original source, line 383</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L383">Original source, line 383</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6400,7 +6400,7 @@ PyObject* Py__init__( PyObject* args );
 
 **parameter** · `s-98e64c2063cb618cda9f872d`
 
-<a href="../../../../../src/Ball.h#L383">Original source, line 383</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L383">Original source, line 383</a>
 
 Enclosing declaration: [Ball::Py\_\_init\_\_](Ball.h.md#s-053403600f54834bac2193d4)
 
@@ -6428,7 +6428,7 @@ PyObject* args
 
 **method** · `s-02d93a4a86e6c9526b3f5503`
 
-<a href="../../../../../src/Ball.h#L384">Original source, line 384</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L384">Original source, line 384</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6465,7 +6465,7 @@ PyObject* PyAddMiniBall( PyObject* args );
 
 **parameter** · `s-f711ab2b87731c649fc10778`
 
-<a href="../../../../../src/Ball.h#L384">Original source, line 384</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L384">Original source, line 384</a>
 
 Enclosing declaration: [Ball::PyAddMiniBall](Ball.h.md#s-02d93a4a86e6c9526b3f5503)
 
@@ -6493,7 +6493,7 @@ PyObject* args
 
 **method** · `s-21e67a2bd7702c120e7aa798`
 
-<a href="../../../../../src/Ball.h#L385">Original source, line 385</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L385">Original source, line 385</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6530,7 +6530,7 @@ PyObject* PyAddMiniCapsule( PyObject* args );
 
 **parameter** · `s-cfb3f526f75d004fb9988722`
 
-<a href="../../../../../src/Ball.h#L385">Original source, line 385</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L385">Original source, line 385</a>
 
 Enclosing declaration: [Ball::PyAddMiniCapsule](Ball.h.md#s-21e67a2bd7702c120e7aa798)
 
@@ -6558,7 +6558,7 @@ PyObject* args
 
 **method** · `s-cd4f67708c16278552c1b1d3`
 
-<a href="../../../../../src/Ball.h#L386">Original source, line 386</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L386">Original source, line 386</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6595,7 +6595,7 @@ PyObject* PyAddMiniBox( PyObject* args );
 
 **parameter** · `s-515332d317a2fd01c3421c29`
 
-<a href="../../../../../src/Ball.h#L386">Original source, line 386</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L386">Original source, line 386</a>
 
 Enclosing declaration: [Ball::PyAddMiniBox](Ball.h.md#s-cd4f67708c16278552c1b1d3)
 
@@ -6623,7 +6623,7 @@ PyObject* args
 
 **method** · `s-0caf2effb35eb46dfbd41d21`
 
-<a href="../../../../../src/Ball.h#L387">Original source, line 387</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L387">Original source, line 387</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6660,7 +6660,7 @@ PyObject* PyGetRotatedVector( PyObject* args );
 
 **parameter** · `s-134ac9bde4ca71878d042c0d`
 
-<a href="../../../../../src/Ball.h#L387">Original source, line 387</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L387">Original source, line 387</a>
 
 Enclosing declaration: [Ball::PyGetRotatedVector](Ball.h.md#s-0caf2effb35eb46dfbd41d21)
 
@@ -6688,7 +6688,7 @@ PyObject* args
 
 **method** · `s-b5f430c3a9399ea0fa1560b4`
 
-<a href="../../../../../src/Ball.h#L388">Original source, line 388</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L388">Original source, line 388</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6725,7 +6725,7 @@ PyObject* PyAddProximitySensor( PyObject* args );
 
 **parameter** · `s-cffc5f08d950ceffe6759d3e`
 
-<a href="../../../../../src/Ball.h#L388">Original source, line 388</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L388">Original source, line 388</a>
 
 Enclosing declaration: [Ball::PyAddProximitySensor](Ball.h.md#s-b5f430c3a9399ea0fa1560b4)
 
@@ -6753,7 +6753,7 @@ PyObject* args
 
 **method** · `s-f9113ad1f156f1df242bf27b`
 
-<a href="../../../../../src/Ball.h#L389">Original source, line 389</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L389">Original source, line 389</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6790,7 +6790,7 @@ PyObject* PyReserveFormationSlot( PyObject* args );
 
 **parameter** · `s-dbf46adc8a12b9a9b9a5d28d`
 
-<a href="../../../../../src/Ball.h#L389">Original source, line 389</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L389">Original source, line 389</a>
 
 Enclosing declaration: [Ball::PyReserveFormationSlot](Ball.h.md#s-f9113ad1f156f1df242bf27b)
 
@@ -6818,7 +6818,7 @@ PyObject* args
 
 **method** · `s-a723e50d0380d48f6f57aa5a`
 
-<a href="../../../../../src/Ball.h#L390">Original source, line 390</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L390">Original source, line 390</a>
 
 Enclosing declaration: [Ball](Ball.h.md#s-3d082a0ce1fd965ec328cccc)
 
@@ -6855,7 +6855,7 @@ PyObject* PyFreeFormationSlot( PyObject* args );
 
 **parameter** · `s-7d871ceeb61cad2c099199e4`
 
-<a href="../../../../../src/Ball.h#L390">Original source, line 390</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L390">Original source, line 390</a>
 
 Enclosing declaration: [Ball::PyFreeFormationSlot](Ball.h.md#s-a723e50d0380d48f6f57aa5a)
 
@@ -6883,7 +6883,7 @@ PyObject* args
 
 **class** · `s-501aeef030a6bf32df862300`
 
-<a href="../../../../../src/Ball.h#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L395">Original source, line 395</a>
 
 ```cpp
 class ClientBall :
@@ -6916,7 +6916,7 @@ class ClientBall :
 
 **friend** · `s-88b2ef6e336d3a34cb894616`
 
-<a href="../../../../../src/Ball.h#L401">Original source, line 401</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L401">Original source, line 401</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -6943,7 +6943,7 @@ friend class Ballpark;
 
 **friend** · `s-cab2db547ee0bf6665f77e46`
 
-<a href="../../../../../src/Ball.h#L402">Original source, line 402</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L402">Original source, line 402</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -6970,7 +6970,7 @@ friend class Partition;
 
 **macro\_use** · `s-bf4ac282699563d5ceb80dd8`
 
-<a href="../../../../../src/Ball.h#L404">Original source, line 404</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L404">Original source, line 404</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7000,7 +7000,7 @@ EXPOSE_TO_BLUE()
 
 **constructor** · `s-b10e00b8b122f778fd8d8dea`
 
-<a href="../../../../../src/Ball.h#L406">Original source, line 406</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L406">Original source, line 406</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7036,7 +7036,7 @@ ClientBall(IRoot* lockobj = NULL);
 
 **parameter** · `s-218d7c9b8671aaeda721c011`
 
-<a href="../../../../../src/Ball.h#L406">Original source, line 406</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L406">Original source, line 406</a>
 
 Enclosing declaration: [ClientBall::ClientBall](Ball.h.md#s-b10e00b8b122f778fd8d8dea)
 
@@ -7065,7 +7065,7 @@ IRoot* lockobj = NULL
 
 **destructor** · `s-1c26d213fd05374520448fb7`
 
-<a href="../../../../../src/Ball.h#L407">Original source, line 407</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L407">Original source, line 407</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7093,7 +7093,7 @@ Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
 **using** · `s-d9a489c2f6fae54a49356277`
 
-<a href="../../../../../src/Ball.h#L409">Original source, line 409</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L409">Original source, line 409</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7120,7 +7120,7 @@ using IBall::Unlock;
 
 **field** · `s-6ea6ee4f469583dee5380082`
 
-<a href="../../../../../src/Ball.h#L411">Original source, line 411</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L411">Original source, line 411</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7149,7 +7149,7 @@ Quaternion mLastSpeed;
 
 **field** · `s-ee65689bfd3e0520e8ced294`
 
-<a href="../../../../../src/Ball.h#L412">Original source, line 412</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L412">Original source, line 412</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7178,7 +7178,7 @@ Vector3 mLastAngVel;
 
 **field** · `s-ef639485150f364c5ac1b0aa`
 
-<a href="../../../../../src/Ball.h#L414">Original source, line 414</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L414">Original source, line 414</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7207,7 +7207,7 @@ double mLastYaw;
 
 **field** · `s-afaa3700ad22b814f4d7f03f`
 
-<a href="../../../../../src/Ball.h#L415">Original source, line 415</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L415">Original source, line 415</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7236,7 +7236,7 @@ double mLastPitch;
 
 **field** · `s-0f7784e056866a74a3c32937`
 
-<a href="../../../../../src/Ball.h#L416">Original source, line 416</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L416">Original source, line 416</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7265,7 +7265,7 @@ double mLastRoll;
 
 **field** · `s-b7a6a1c9df25e713003ac5be`
 
-<a href="../../../../../src/Ball.h#L417">Original source, line 417</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L417">Original source, line 417</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7294,7 +7294,7 @@ double mYawSpeed;
 
 **field** · `s-710b3f9612c6bab6f94e8db2`
 
-<a href="../../../../../src/Ball.h#L418">Original source, line 418</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L418">Original source, line 418</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7323,7 +7323,7 @@ double mPitchSpeed;
 
 **field** · `s-4a0fdb7dfaef094e77ee3af7`
 
-<a href="../../../../../src/Ball.h#L420">Original source, line 420</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L420">Original source, line 420</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7352,7 +7352,7 @@ double mCenterDist;
 
 **method** · `s-1c113cadaf67cd342a134797`
 
-<a href="../../../../../src/Ball.h#L421">Original source, line 421</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L421">Original source, line 421</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7385,7 +7385,7 @@ double GetCenterDistance();
 
 **method** · `s-35fe88b659baad367e9e205d`
 
-<a href="../../../../../src/Ball.h#L422">Original source, line 422</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L422">Original source, line 422</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7418,7 +7418,7 @@ double GetSurfaceDistance();
 
 **field** · `s-a956e679e9cdca0156e02933`
 
-<a href="../../../../../src/Ball.h#L424">Original source, line 424</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L424">Original source, line 424</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7451,7 +7451,7 @@ Be::Time mPosUpdateTime;
 
 **field** · `s-1822a193ad854eba54abf6ab`
 
-<a href="../../../../../src/Ball.h#L425">Original source, line 425</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L425">Original source, line 425</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7484,7 +7484,7 @@ Be::Time mRotUpdateTime;
 
 **field** · `s-76f0d10672990a3f008c52dc`
 
-<a href="../../../../../src/Ball.h#L428">Original source, line 428</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L428">Original source, line 428</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7517,7 +7517,7 @@ Quaternion mLastRot;
 
 **field** · `s-f205193be318a1a441fc206c`
 
-<a href="../../../../../src/Ball.h#L429">Original source, line 429</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L429">Original source, line 429</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7546,7 +7546,7 @@ Vector3d mLastPos;
 
 **field** · `s-f83cb52597b355e61f231a5a`
 
-<a href="../../../../../src/Ball.h#L430">Original source, line 430</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L430">Original source, line 430</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7575,7 +7575,7 @@ Vector3d mLastVel;
 
 **field** · `s-81b62c06cc58d4930568c113`
 
-<a href="../../../../../src/Ball.h#L431">Original source, line 431</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L431">Original source, line 431</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7604,7 +7604,7 @@ Vector3d mDeltaPos;
 
 **field** · `s-b70bdf67f2371b3c10c735ee`
 
-<a href="../../../../../src/Ball.h#L432">Original source, line 432</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L432">Original source, line 432</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7633,7 +7633,7 @@ Vector3d mIntAcc;
 
 **field** · `s-2ca30adfbe661ccb9fec3349`
 
-<a href="../../../../../src/Ball.h#L433">Original source, line 433</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L433">Original source, line 433</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7662,7 +7662,7 @@ float mInvInertiaTensor;
 
 **field** · `s-6395c4048f1824632934d9f9`
 
-<a href="../../../../../src/Ball.h#L435">Original source, line 435</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L435">Original source, line 435</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7691,7 +7691,7 @@ float mMaxAngularVelocity;
 
 **field** · `s-f1d19e29e534b16f2e26307f`
 
-<a href="../../../../../src/Ball.h#L436">Original source, line 436</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L436">Original source, line 436</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7720,7 +7720,7 @@ float mMaxAngle;
 
 **field** · `s-1d7f7b77271118230e1b7a16`
 
-<a href="../../../../../src/Ball.h#L437">Original source, line 437</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L437">Original source, line 437</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7749,7 +7749,7 @@ Quaternion mImpactRotation;
 
 **field** · `s-440bd9e2e2a56f84bacb42fc`
 
-<a href="../../../../../src/Ball.h#L438">Original source, line 438</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L438">Original source, line 438</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7778,7 +7778,7 @@ float mCurrentVelocityInfluence;
 
 **field** · `s-cabbf999531288ae9f738dcc`
 
-<a href="../../../../../src/Ball.h#L439">Original source, line 439</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L439">Original source, line 439</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7807,7 +7807,7 @@ float mImpactRotationDeterioration;
 
 **field** · `s-de5c3577561b8d849e86b3e5`
 
-<a href="../../../../../src/Ball.h#L440">Original source, line 440</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L440">Original source, line 440</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7836,7 +7836,7 @@ bool mProcessingImpact;
 
 **field** · `s-66c22adc954ac567768c744f`
 
-<a href="../../../../../src/Ball.h#L441">Original source, line 441</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L441">Original source, line 441</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7865,7 +7865,7 @@ Quaternion mImpactVelocityAtImpact;
 
 **field** · `s-49eaf68ee7799ab4efb90681`
 
-<a href="../../../../../src/Ball.h#L442">Original source, line 442</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L442">Original source, line 442</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7894,7 +7894,7 @@ Quaternion mImpactVelocity;
 
 **field** · `s-ce5377a2d2e495c425e86293`
 
-<a href="../../../../../src/Ball.h#L443">Original source, line 443</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L443">Original source, line 443</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7923,7 +7923,7 @@ Quaternion mImpactVelocityGoal;
 
 **field** · `s-574ac70727787e44a185715d`
 
-<a href="../../../../../src/Ball.h#L444">Original source, line 444</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L444">Original source, line 444</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7952,7 +7952,7 @@ Quaternion mRotationAtVelocityPeak;
 
 **field** · `s-755c72be5d2e13e8015570b1`
 
-<a href="../../../../../src/Ball.h#L445">Original source, line 445</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L445">Original source, line 445</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -7981,7 +7981,7 @@ Quaternion mVelocityAtVelocityPeak;
 
 **field** · `s-8112bede0455bdd64ed1810f`
 
-<a href="../../../../../src/Ball.h#L446">Original source, line 446</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L446">Original source, line 446</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8010,7 +8010,7 @@ Quaternion mVelocityGoalAtVelocityPeak;
 
 **field** · `s-575a9f2e4850b0e36edc714c`
 
-<a href="../../../../../src/Ball.h#L447">Original source, line 447</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L447">Original source, line 447</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8039,7 +8039,7 @@ float mSpeedModifier;
 
 **field** · `s-abbdad9e15056139ee074de0`
 
-<a href="../../../../../src/Ball.h#L448">Original source, line 448</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L448">Original source, line 448</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8068,7 +8068,7 @@ float mMinimumAngularVelocity;
 
 **field** · `s-e12c2e8cff828268274c6401`
 
-<a href="../../../../../src/Ball.h#L450">Original source, line 450</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L450">Original source, line 450</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8097,7 +8097,7 @@ double mElapsed;
 
 **field** · `s-1ae5e7bb2d3b0201863697ec`
 
-<a href="../../../../../src/Ball.h#L452">Original source, line 452</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L452">Original source, line 452</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8130,7 +8130,7 @@ PyObject* mBoxList;
 
 **field** · `s-9f4e025266398394b3360f0d`
 
-<a href="../../../../../src/Ball.h#L453">Original source, line 453</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L453">Original source, line 453</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8159,7 +8159,7 @@ long mLastTick;
 
 **field** · `s-495dd61a215816fe65fdcacd`
 
-<a href="../../../../../src/Ball.h#L454">Original source, line 454</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L454">Original source, line 454</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8188,7 +8188,7 @@ bool mShowBoxes;
 
 **method** · `s-ecadaf4af4d49183eac41d19`
 
-<a href="../../../../../src/Ball.h#L461">Original source, line 461</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L461">Original source, line 461</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8249,7 +8249,7 @@ void CalculateYawPitchRoll(bool snap=false) override;
 
 **parameter** · `s-0ef6250bd64d4f1db6b0c006`
 
-<a href="../../../../../src/Ball.h#L461">Original source, line 461</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L461">Original source, line 461</a>
 
 Enclosing declaration: [ClientBall::CalculateYawPitchRoll](Ball.h.md#s-ecadaf4af4d49183eac41d19)
 
@@ -8278,7 +8278,7 @@ bool snap=false
 
 **method** · `s-39361196079d40f50dadf3a0`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8441,7 +8441,7 @@ void CalculateRelativeVelocities( ClientBall* target, bool calcRelative, bool ca
 
 **parameter** · `s-d6fe75fd67d6384d3cbe1c2d`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8469,7 +8469,7 @@ ClientBall* target
 
 **parameter** · `s-219e99f379daedce19de3d5b`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8497,7 +8497,7 @@ bool calcRelative
 
 **parameter** · `s-a5020a281518e2880a33c16e`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8525,7 +8525,7 @@ bool calcRadial
 
 **parameter** · `s-fd588121d0140334a45f8df0`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8553,7 +8553,7 @@ bool calcTransversal
 
 **parameter** · `s-5be81cffffd962de22a14b56`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8581,7 +8581,7 @@ bool calcAngular
 
 **parameter** · `s-756880917184ec3ba4ccbd46`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8609,7 +8609,7 @@ Vector3d& relVel
 
 **parameter** · `s-c8d77ea8bac8343bf227994a`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8637,7 +8637,7 @@ double& radVel
 
 **parameter** · `s-94e54d620aed9c88a8de2039`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8665,7 +8665,7 @@ double& shortDist
 
 **parameter** · `s-8403f1d8d5b7412db56372ef`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8693,7 +8693,7 @@ double& transVel
 
 **parameter** · `s-cb474cd91bcd723d11e6fb48`
 
-<a href="../../../../../src/Ball.h#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L481">Original source, line 481</a>
 
 Enclosing declaration: [ClientBall::CalculateRelativeVelocities](Ball.h.md#s-39361196079d40f50dadf3a0)
 
@@ -8721,7 +8721,7 @@ double& angVel
 
 **method** · `s-7fa30c94a309285ad5a91de5`
 
-<a href="../../../../../src/Ball.h#L489">Original source, line 489</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L489">Original source, line 489</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8788,7 +8788,7 @@ void GetDelta(Vector3 *in, Be::Time time);
 
 **parameter** · `s-1c69537046dbd0a2544fbfcc`
 
-<a href="../../../../../src/Ball.h#L489">Original source, line 489</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L489">Original source, line 489</a>
 
 Enclosing declaration: [ClientBall::GetDelta](Ball.h.md#s-7fa30c94a309285ad5a91de5)
 
@@ -8816,7 +8816,7 @@ Vector3 *in
 
 **parameter** · `s-cd3d8405385a0686b58c2dbc`
 
-<a href="../../../../../src/Ball.h#L489">Original source, line 489</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L489">Original source, line 489</a>
 
 Enclosing declaration: [ClientBall::GetDelta](Ball.h.md#s-7fa30c94a309285ad5a91de5)
 
@@ -8844,7 +8844,7 @@ Be::Time time
 
 **method** · `s-be9a0266e079863a07bb4a60`
 
-<a href="../../../../../src/Ball.h#L496">Original source, line 496</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L496">Original source, line 496</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8893,7 +8893,7 @@ void InforceContinuity();
 
 **method** · `s-2f33b1a0106f9f63f31ccf75`
 
-<a href="../../../../../src/Ball.h#L498">Original source, line 498</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L498">Original source, line 498</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8922,7 +8922,7 @@ void DispatchPartition();
 
 **method** · `s-699f79b3d64af542f6c72bb8`
 
-<a href="../../../../../src/Ball.h#L500">Original source, line 500</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L500">Original source, line 500</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -8959,7 +8959,7 @@ void ProcessImpact( float dt );
 
 **parameter** · `s-214dfc378ca8f219973a9489`
 
-<a href="../../../../../src/Ball.h#L500">Original source, line 500</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L500">Original source, line 500</a>
 
 Enclosing declaration: [ClientBall::ProcessImpact](Ball.h.md#s-699f79b3d64af542f6c72bb8)
 
@@ -8987,7 +8987,7 @@ float dt
 
 **method** · `s-5244f25a26f4df5496a2e525`
 
-<a href="../../../../../src/Ball.h#L501">Original source, line 501</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L501">Original source, line 501</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9030,7 +9030,7 @@ void ApplyImpulsiveForceAtPosition( const Vector3 &impulsiveForce, const Vector3
 
 **parameter** · `s-3615f18a9a9c09d82b9a1712`
 
-<a href="../../../../../src/Ball.h#L501">Original source, line 501</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L501">Original source, line 501</a>
 
 Enclosing declaration: [ClientBall::ApplyImpulsiveForceAtPosition](Ball.h.md#s-5244f25a26f4df5496a2e525)
 
@@ -9058,7 +9058,7 @@ const Vector3 &impulsiveForce
 
 **parameter** · `s-634295e3a6d5f0698b2493d4`
 
-<a href="../../../../../src/Ball.h#L501">Original source, line 501</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L501">Original source, line 501</a>
 
 Enclosing declaration: [ClientBall::ApplyImpulsiveForceAtPosition](Ball.h.md#s-5244f25a26f4df5496a2e525)
 
@@ -9086,7 +9086,7 @@ const Vector3 &pos
 
 **method** · `s-34e8b333342e688dcb918b42`
 
-<a href="../../../../../src/Ball.h#L502">Original source, line 502</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L502">Original source, line 502</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9123,7 +9123,7 @@ void ApplyAngularVelocityToRotation( float dt );
 
 **parameter** · `s-d29cc729a965fd292921dc38`
 
-<a href="../../../../../src/Ball.h#L502">Original source, line 502</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L502">Original source, line 502</a>
 
 Enclosing declaration: [ClientBall::ApplyAngularVelocityToRotation](Ball.h.md#s-34e8b333342e688dcb918b42)
 
@@ -9151,7 +9151,7 @@ float dt
 
 **method** · `s-d2820d0fa6a79e5629379e96`
 
-<a href="../../../../../src/Ball.h#L508">Original source, line 508</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L508">Original source, line 508</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9211,7 +9211,7 @@ virtual	Vector3d* GetReferencePoint(Vector3d* out, Be::Time time) override;
 
 **parameter** · `s-fea9c6b34b665bd0f28f1393`
 
-<a href="../../../../../src/Ball.h#L508">Original source, line 508</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L508">Original source, line 508</a>
 
 Enclosing declaration: [ClientBall::GetReferencePoint](Ball.h.md#s-d2820d0fa6a79e5629379e96)
 
@@ -9239,7 +9239,7 @@ Vector3d* out
 
 **parameter** · `s-1de921142de6ad6af73e46c6`
 
-<a href="../../../../../src/Ball.h#L508">Original source, line 508</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L508">Original source, line 508</a>
 
 Enclosing declaration: [ClientBall::GetReferencePoint](Ball.h.md#s-d2820d0fa6a79e5629379e96)
 
@@ -9267,7 +9267,7 @@ Be::Time time
 
 **method** · `s-7d6c84da2f2ba05ed9542cf5`
 
-<a href="../../../../../src/Ball.h#L516">Original source, line 516</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L516">Original source, line 516</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9334,7 +9334,7 @@ virtual void UpdateValue( double time ) override {};
 
 **parameter** · `s-7e8342be9dd68c933b00fd28`
 
-<a href="../../../../../src/Ball.h#L516">Original source, line 516</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L516">Original source, line 516</a>
 
 Enclosing declaration: [ClientBall::UpdateValue](Ball.h.md#s-7d6c84da2f2ba05ed9542cf5)
 
@@ -9362,7 +9362,7 @@ double time
 
 **method** · `s-9141813dc669077c62482cd0`
 
-<a href="../../../../../src/Ball.h#L518">Original source, line 518</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L518">Original source, line 518</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9399,7 +9399,7 @@ Be::Time GetShiftedTime(Be::Time time);
 
 **parameter** · `s-9ebb5c29e63cf74454e70a73`
 
-<a href="../../../../../src/Ball.h#L518">Original source, line 518</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L518">Original source, line 518</a>
 
 Enclosing declaration: [ClientBall::GetShiftedTime](Ball.h.md#s-9141813dc669077c62482cd0)
 
@@ -9427,7 +9427,7 @@ Be::Time time
 
 **method** · `s-97b50a88614238911f3cc8bf`
 
-<a href="../../../../../src/Ball.h#L522">Original source, line 522</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L522">Original source, line 522</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9489,7 +9489,7 @@ Quaternion* Update(
 
 **parameter** · `s-ad087c95725c6f9c52081936`
 
-<a href="../../../../../src/Ball.h#L523">Original source, line 523</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L523">Original source, line 523</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-97b50a88614238911f3cc8bf)
 
@@ -9517,7 +9517,7 @@ Quaternion* in
 
 **parameter** · `s-e6d23a18e775f370cc92de54`
 
-<a href="../../../../../src/Ball.h#L524">Original source, line 524</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L524">Original source, line 524</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-97b50a88614238911f3cc8bf)
 
@@ -9545,7 +9545,7 @@ Be::Time time
 
 **method** · `s-7d1758d640f4dac079112a15`
 
-<a href="../../../../../src/Ball.h#L527">Original source, line 527</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L527">Original source, line 527</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9595,7 +9595,7 @@ Quaternion* Update(
 
 **parameter** · `s-3950fd851fab0b17270ce9df`
 
-<a href="../../../../../src/Ball.h#L528">Original source, line 528</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L528">Original source, line 528</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-7d1758d640f4dac079112a15)
 
@@ -9623,7 +9623,7 @@ Quaternion* in
 
 **parameter** · `s-2e8355d0f9f702e5e70213a3`
 
-<a href="../../../../../src/Ball.h#L529">Original source, line 529</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L529">Original source, line 529</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-7d1758d640f4dac079112a15)
 
@@ -9651,7 +9651,7 @@ double time
 
 **method** · `s-e543758a36c44c8195b2829a`
 
-<a href="../../../../../src/Ball.h#L532">Original source, line 532</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L532">Original source, line 532</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9701,7 +9701,7 @@ Quaternion* GetValueAt(
 
 **parameter** · `s-c34a8aaac6e2fbea9097e15d`
 
-<a href="../../../../../src/Ball.h#L533">Original source, line 533</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L533">Original source, line 533</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-e543758a36c44c8195b2829a)
 
@@ -9729,7 +9729,7 @@ Quaternion* in
 
 **parameter** · `s-7d8c684472689d3507e1c81a`
 
-<a href="../../../../../src/Ball.h#L534">Original source, line 534</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L534">Original source, line 534</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-e543758a36c44c8195b2829a)
 
@@ -9757,7 +9757,7 @@ Be::Time time
 
 **method** · `s-31850fdd6b8d4ade5f2e9e0a`
 
-<a href="../../../../../src/Ball.h#L537">Original source, line 537</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L537">Original source, line 537</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9807,7 +9807,7 @@ Quaternion* GetValueAt(
 
 **parameter** · `s-88de4b3e4c0acd19e6ba4e8d`
 
-<a href="../../../../../src/Ball.h#L538">Original source, line 538</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L538">Original source, line 538</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-31850fdd6b8d4ade5f2e9e0a)
 
@@ -9835,7 +9835,7 @@ Quaternion* in
 
 **parameter** · `s-765fecd0c34dc18ff16f980c`
 
-<a href="../../../../../src/Ball.h#L539">Original source, line 539</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L539">Original source, line 539</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-31850fdd6b8d4ade5f2e9e0a)
 
@@ -9863,7 +9863,7 @@ double time
 
 **method** · `s-1180666f86c890ca55216a05`
 
-<a href="../../../../../src/Ball.h#L542">Original source, line 542</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L542">Original source, line 542</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -9913,7 +9913,7 @@ Quaternion* GetValueDotAt(
 
 **parameter** · `s-b1c23c20bb2bc32dce2fa720`
 
-<a href="../../../../../src/Ball.h#L543">Original source, line 543</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L543">Original source, line 543</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-1180666f86c890ca55216a05)
 
@@ -9941,7 +9941,7 @@ Quaternion* in
 
 **parameter** · `s-664248527c0411a74b1a6b44`
 
-<a href="../../../../../src/Ball.h#L544">Original source, line 544</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L544">Original source, line 544</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-1180666f86c890ca55216a05)
 
@@ -9969,7 +9969,7 @@ Be::Time time
 
 **method** · `s-8fcb1fe5328e1fa52d6f79a2`
 
-<a href="../../../../../src/Ball.h#L547">Original source, line 547</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L547">Original source, line 547</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10019,7 +10019,7 @@ Quaternion* GetValueDotAt(
 
 **parameter** · `s-1f5694c0752ac4a3e676e69e`
 
-<a href="../../../../../src/Ball.h#L548">Original source, line 548</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L548">Original source, line 548</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-8fcb1fe5328e1fa52d6f79a2)
 
@@ -10047,7 +10047,7 @@ Quaternion* in
 
 **parameter** · `s-0edb6fcee2c47877effe38d8`
 
-<a href="../../../../../src/Ball.h#L549">Original source, line 549</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L549">Original source, line 549</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-8fcb1fe5328e1fa52d6f79a2)
 
@@ -10075,7 +10075,7 @@ double time
 
 **method** · `s-09ec2f202e75f989d34c7c2a`
 
-<a href="../../../../../src/Ball.h#L552">Original source, line 552</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L552">Original source, line 552</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10125,7 +10125,7 @@ Quaternion* GetValueDoubleDotAt(
 
 **parameter** · `s-589d882ecc41415bd0c6383c`
 
-<a href="../../../../../src/Ball.h#L553">Original source, line 553</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L553">Original source, line 553</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-09ec2f202e75f989d34c7c2a)
 
@@ -10153,7 +10153,7 @@ Quaternion* in
 
 **parameter** · `s-3720f19de793771572473d88`
 
-<a href="../../../../../src/Ball.h#L554">Original source, line 554</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L554">Original source, line 554</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-09ec2f202e75f989d34c7c2a)
 
@@ -10181,7 +10181,7 @@ Be::Time time
 
 **method** · `s-8611f31c2c16cbdbc287c958`
 
-<a href="../../../../../src/Ball.h#L557">Original source, line 557</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L557">Original source, line 557</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10231,7 +10231,7 @@ Quaternion* GetValueDoubleDotAt(
 
 **parameter** · `s-c5d2e5218edf45f3e7296877`
 
-<a href="../../../../../src/Ball.h#L558">Original source, line 558</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L558">Original source, line 558</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-8611f31c2c16cbdbc287c958)
 
@@ -10259,7 +10259,7 @@ Quaternion* in
 
 **parameter** · `s-2ec5e75d5cfbefa729b80241`
 
-<a href="../../../../../src/Ball.h#L559">Original source, line 559</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L559">Original source, line 559</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-8611f31c2c16cbdbc287c958)
 
@@ -10287,7 +10287,7 @@ double time
 
 **method** · `s-30c8eb6f79063943cc0827a3`
 
-<a href="../../../../../src/Ball.h#L565">Original source, line 565</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L565">Original source, line 565</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10349,7 +10349,7 @@ Vector3* Update(
 
 **parameter** · `s-1097816966adc5c7ddbed182`
 
-<a href="../../../../../src/Ball.h#L566">Original source, line 566</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L566">Original source, line 566</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-30c8eb6f79063943cc0827a3)
 
@@ -10377,7 +10377,7 @@ Vector3* in
 
 **parameter** · `s-f1b38765393edc38a6fc9ead`
 
-<a href="../../../../../src/Ball.h#L567">Original source, line 567</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L567">Original source, line 567</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-30c8eb6f79063943cc0827a3)
 
@@ -10405,7 +10405,7 @@ Be::Time time
 
 **method** · `s-217be169f7f08ea5b48d1757`
 
-<a href="../../../../../src/Ball.h#L570">Original source, line 570</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L570">Original source, line 570</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10455,7 +10455,7 @@ Vector3* Update(
 
 **parameter** · `s-cca1cf8f0e25746b75624e9e`
 
-<a href="../../../../../src/Ball.h#L571">Original source, line 571</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L571">Original source, line 571</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-217be169f7f08ea5b48d1757)
 
@@ -10483,7 +10483,7 @@ Vector3* in
 
 **parameter** · `s-98904e02a8ea7eb767a66bd9`
 
-<a href="../../../../../src/Ball.h#L572">Original source, line 572</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L572">Original source, line 572</a>
 
 Enclosing declaration: [ClientBall::Update](Ball.h.md#s-217be169f7f08ea5b48d1757)
 
@@ -10511,7 +10511,7 @@ double time
 
 **method** · `s-72bc58cf88c6f7848698850b`
 
-<a href="../../../../../src/Ball.h#L575">Original source, line 575</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L575">Original source, line 575</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10561,7 +10561,7 @@ Vector3* GetValueAt(
 
 **parameter** · `s-b3d161111792e7b03e03a66f`
 
-<a href="../../../../../src/Ball.h#L576">Original source, line 576</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L576">Original source, line 576</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-72bc58cf88c6f7848698850b)
 
@@ -10589,7 +10589,7 @@ Vector3* in
 
 **parameter** · `s-04f41c1ee75a3cf2c6083799`
 
-<a href="../../../../../src/Ball.h#L577">Original source, line 577</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L577">Original source, line 577</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-72bc58cf88c6f7848698850b)
 
@@ -10617,7 +10617,7 @@ Be::Time time
 
 **method** · `s-ad0951c7f26e3b2166397b57`
 
-<a href="../../../../../src/Ball.h#L580">Original source, line 580</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L580">Original source, line 580</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10667,7 +10667,7 @@ Vector3* GetValueAt(
 
 **parameter** · `s-ee2f1600fd4c8c34d93a3d93`
 
-<a href="../../../../../src/Ball.h#L581">Original source, line 581</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L581">Original source, line 581</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-ad0951c7f26e3b2166397b57)
 
@@ -10695,7 +10695,7 @@ Vector3* in
 
 **parameter** · `s-b85b9475bc84bfac14c833ff`
 
-<a href="../../../../../src/Ball.h#L582">Original source, line 582</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L582">Original source, line 582</a>
 
 Enclosing declaration: [ClientBall::GetValueAt](Ball.h.md#s-ad0951c7f26e3b2166397b57)
 
@@ -10723,7 +10723,7 @@ double time
 
 **method** · `s-dbdb606fd8baabbd947c477f`
 
-<a href="../../../../../src/Ball.h#L585">Original source, line 585</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L585">Original source, line 585</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10773,7 +10773,7 @@ Vector3* GetValueDotAt(
 
 **parameter** · `s-0cd3043f7552d0cd0c32b45f`
 
-<a href="../../../../../src/Ball.h#L586">Original source, line 586</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L586">Original source, line 586</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-dbdb606fd8baabbd947c477f)
 
@@ -10801,7 +10801,7 @@ Vector3* in
 
 **parameter** · `s-c2dce7bdb171d49968bea28d`
 
-<a href="../../../../../src/Ball.h#L587">Original source, line 587</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L587">Original source, line 587</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-dbdb606fd8baabbd947c477f)
 
@@ -10829,7 +10829,7 @@ Be::Time time
 
 **method** · `s-147fd7a0286d59547aa75225`
 
-<a href="../../../../../src/Ball.h#L590">Original source, line 590</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L590">Original source, line 590</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10879,7 +10879,7 @@ Vector3* GetValueDotAt(
 
 **parameter** · `s-841eb828616dc54e36a9855d`
 
-<a href="../../../../../src/Ball.h#L591">Original source, line 591</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L591">Original source, line 591</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-147fd7a0286d59547aa75225)
 
@@ -10907,7 +10907,7 @@ Vector3* in
 
 **parameter** · `s-35a5c7ac1ed5edd6bbd34325`
 
-<a href="../../../../../src/Ball.h#L592">Original source, line 592</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L592">Original source, line 592</a>
 
 Enclosing declaration: [ClientBall::GetValueDotAt](Ball.h.md#s-147fd7a0286d59547aa75225)
 
@@ -10935,7 +10935,7 @@ double time
 
 **method** · `s-58d0b82896f26d2b1ad3f8b9`
 
-<a href="../../../../../src/Ball.h#L595">Original source, line 595</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L595">Original source, line 595</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -10985,7 +10985,7 @@ Vector3* GetValueDoubleDotAt(
 
 **parameter** · `s-e38d307b263019298d48f79d`
 
-<a href="../../../../../src/Ball.h#L596">Original source, line 596</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L596">Original source, line 596</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-58d0b82896f26d2b1ad3f8b9)
 
@@ -11013,7 +11013,7 @@ Vector3* in
 
 **parameter** · `s-c25c94f1252b3560fa4f2974`
 
-<a href="../../../../../src/Ball.h#L597">Original source, line 597</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L597">Original source, line 597</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-58d0b82896f26d2b1ad3f8b9)
 
@@ -11041,7 +11041,7 @@ Be::Time time
 
 **method** · `s-a7813c028c3fb582e2d3c8d8`
 
-<a href="../../../../../src/Ball.h#L600">Original source, line 600</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L600">Original source, line 600</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -11091,7 +11091,7 @@ Vector3* GetValueDoubleDotAt(
 
 **parameter** · `s-5a5c5d5e8748b0d7a44b9142`
 
-<a href="../../../../../src/Ball.h#L601">Original source, line 601</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L601">Original source, line 601</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-a7813c028c3fb582e2d3c8d8)
 
@@ -11119,7 +11119,7 @@ Vector3* in
 
 **parameter** · `s-f256cf92bba4afdebd14e780`
 
-<a href="../../../../../src/Ball.h#L602">Original source, line 602</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L602">Original source, line 602</a>
 
 Enclosing declaration: [ClientBall::GetValueDoubleDotAt](Ball.h.md#s-a7813c028c3fb582e2d3c8d8)
 
@@ -11147,7 +11147,7 @@ double time
 
 **method** · `s-b39c23796255172a874b3cc4`
 
-<a href="../../../../../src/Ball.h#L604">Original source, line 604</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L604">Original source, line 604</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -11194,7 +11194,7 @@ Vector3d* InterpolatedPosition(Vector3d* out, Be::Time) override;
 
 **parameter** · `s-d8950ba82ddfda626c8676ab`
 
-<a href="../../../../../src/Ball.h#L604">Original source, line 604</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L604">Original source, line 604</a>
 
 Enclosing declaration: [ClientBall::InterpolatedPosition](Ball.h.md#s-b39c23796255172a874b3cc4)
 
@@ -11222,7 +11222,7 @@ Vector3d* out
 
 **parameter** · `s-2a69996a0ff2136a948349a9`
 
-<a href="../../../../../src/Ball.h#L604">Original source, line 604</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L604">Original source, line 604</a>
 
 Enclosing declaration: [ClientBall::InterpolatedPosition](Ball.h.md#s-b39c23796255172a874b3cc4)
 
@@ -11250,7 +11250,7 @@ Be::Time
 
 **method** · `s-d94f2f23b59d0596968e4319`
 
-<a href="../../../../../src/Ball.h#L606">Original source, line 606</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L606">Original source, line 606</a>
 
 Enclosing declaration: [ClientBall](Ball.h.md#s-501aeef030a6bf32df862300)
 
@@ -11287,7 +11287,7 @@ PyObject* PyGetPartitionBoxes ( PyObject* args );
 
 **parameter** · `s-72a83ed6e25bf5642627978a`
 
-<a href="../../../../../src/Ball.h#L606">Original source, line 606</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball.h#L606">Original source, line 606</a>
 
 Enclosing declaration: [ClientBall::PyGetPartitionBoxes](Ball.h.md#s-d94f2f23b59d0596968e4319)
 

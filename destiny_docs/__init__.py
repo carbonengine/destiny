@@ -1,1 +1,1 @@
-"""Reproducible source reference for Original Destiny."""
+"""Reproducible documentation for the original Destiny monolith and its service migration."""

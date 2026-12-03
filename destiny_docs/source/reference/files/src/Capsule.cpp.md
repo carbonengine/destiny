@@ -10,7 +10,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-f9415e2f5b9d01e08ef68e92`
 
-<a href="../../../../../src/Capsule.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-c2a68208c2e79433ea1c1bea`
 
-<a href="../../../../../src/Capsule.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Capsule.h"
@@ -38,7 +38,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-48818f209c5d7e01a8a5a306`
 
-<a href="../../../../../src/Capsule.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L5">Original source, line 5</a>
 
 ```cpp
 #include "Collision.h"
@@ -50,7 +50,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-67e47a342cdb7336e44ea3b1`
 
-<a href="../../../../../src/Capsule.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -62,7 +62,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-6e7c7f7c5cb2dc0cd2e90a5a`
 
-<a href="../../../../../src/Capsule.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L7">Original source, line 7</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -74,7 +74,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **include** · `s-1c1594608266ada3f9c769f6`
 
-<a href="../../../../../src/Capsule.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L8">Original source, line 8</a>
 
 ```cpp
 #include "Settings.h"
@@ -86,7 +86,7 @@ Source SHA-256: `9539900224c89599060dfdc3e8d5715d94cab8a380dc4075d49a0994aa2f7da
 
 **method** · `s-5eb0cb9d4a0f380c863a34a1`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 ```cpp
 void Capsule::Initialize(ID theID, ID parentObjectId, double ax, double ay, double az, double bx, double by, double bz, float radius)
@@ -161,7 +161,7 @@ void Capsule::Initialize(ID theID, ID parentObjectId, double ax, double ay, doub
 
 **parameter** · `s-1e497691e398361d644df0e6`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -181,7 +181,7 @@ ID theID
 
 **parameter** · `s-1602ce1aa14aec597675d70a`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -201,7 +201,7 @@ ID parentObjectId
 
 **parameter** · `s-9253d558176102d5a23aded3`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -221,7 +221,7 @@ double ax
 
 **parameter** · `s-95befaccb5d01c8751c3d438`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -241,7 +241,7 @@ double ay
 
 **parameter** · `s-d26f07d85cde5e2949c843be`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -261,7 +261,7 @@ double az
 
 **parameter** · `s-b437899afc12082be1d9b2e0`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -281,7 +281,7 @@ double bx
 
 **parameter** · `s-206113130ecd76d96a27a17a`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -301,7 +301,7 @@ double by
 
 **parameter** · `s-cb8d824a205abc97fe71f7ca`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -321,7 +321,7 @@ double bz
 
 **parameter** · `s-94148bb6d2394e5589cf58f8`
 
-<a href="../../../../../src/Capsule.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Capsule::Initialize](Capsule.cpp.md#s-5eb0cb9d4a0f380c863a34a1)
 
@@ -341,7 +341,7 @@ float radius
 
 **method** · `s-e9bffee3f30fe636127ae3ad`
 
-<a href="../../../../../src/Capsule.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L26">Original source, line 26</a>
 
 ```cpp
 float Capsule::GetBoundingRadius()
@@ -360,7 +360,7 @@ float Capsule::GetBoundingRadius()
 
 **method** · `s-972ff05299446285319ca248`
 
-<a href="../../../../../src/Capsule.cpp#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L31">Original source, line 31</a>
 
 ```cpp
 Vector3d Capsule::GetCenter()
@@ -379,7 +379,7 @@ Vector3d Capsule::GetCenter()
 
 **method** · `s-f310a42b1aaa5582dad85172`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 ```cpp
 bool Capsule::CheckCollision(const Vector3d& p0, const Vector3d& p1, float radius, Vector3d& normal, double& timeOfImpact)
@@ -430,7 +430,7 @@ bool Capsule::CheckCollision(const Vector3d& p0, const Vector3d& p1, float radiu
 
 **parameter** · `s-8748f2617a23cc6bdaf349fe`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -450,7 +450,7 @@ const Vector3d& p0
 
 **parameter** · `s-c4222a1a075bcdbb01857ab8`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -470,7 +470,7 @@ const Vector3d& p1
 
 **parameter** · `s-ef5ae11e6d80032e99b405cd`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -490,7 +490,7 @@ float radius
 
 **parameter** · `s-cbc04e95b57c5bde0cfa61f6`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -510,7 +510,7 @@ Vector3d& normal
 
 **parameter** · `s-0377683a02ca9728503c5d99`
 
-<a href="../../../../../src/Capsule.cpp#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L37">Original source, line 37</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -530,7 +530,7 @@ double& timeOfImpact
 
 **local** · `s-e0782a896609d894f0a175db`
 
-<a href="../../../../../src/Capsule.cpp#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L40">Original source, line 40</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -559,7 +559,7 @@ const double boundingRadius = static_cast<double>(GetBoundingRadius()) + static_
 
 **local** · `s-e94c72937b2711dd702bb973`
 
-<a href="../../../../../src/Capsule.cpp#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L43">Original source, line 43</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -588,7 +588,7 @@ const auto path = p1 - p0;
 
 **local** · `s-6336ec1f4384655c16effe19`
 
-<a href="../../../../../src/Capsule.cpp#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L44">Original source, line 44</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -613,7 +613,7 @@ const double pathsq = path * path;
 
 **local** · `s-c7576130b0e79eb9b8ec7794`
 
-<a href="../../../../../src/Capsule.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -638,7 +638,7 @@ const auto separation = mNewPos - p0;
 
 **local** · `s-80a017910ecd5373575fbed1`
 
-<a href="../../../../../src/Capsule.cpp#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L46">Original source, line 46</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -663,7 +663,7 @@ const auto separationEnd = mNewPos - p1;
 
 **local** · `s-95b7d285ef88b787dff39b40`
 
-<a href="../../../../../src/Capsule.cpp#L47">Original source, line 47</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L47">Original source, line 47</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -688,7 +688,7 @@ const double distanceToClosest = separation * path;
 
 **local** · `s-ce7372705cb1a1006a57e117`
 
-<a href="../../../../../src/Capsule.cpp#L58">Original source, line 58</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L58">Original source, line 58</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -721,7 +721,7 @@ const auto distsq = pathsq * separation.LengthSq() - distanceToClosest * distanc
 
 **local** · `s-6518f0a3a9003011bee02cf6`
 
-<a href="../../../../../src/Capsule.cpp#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L64">Original source, line 64</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -754,7 +754,7 @@ const double sqLengthAB = mAB.LengthSq();
 
 **local** · `s-d628ada1c7b6347a4d6c6440`
 
-<a href="../../../../../src/Capsule.cpp#L69">Original source, line 69</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L69">Original source, line 69</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -780,7 +780,7 @@ double s = CollideTwoSpheres(p0, p1, mNewPos, mNewPos, boundingRadius);
 
 **local** · `s-a195286fe92a83d9130cfc72`
 
-<a href="../../../../../src/Capsule.cpp#L78">Original source, line 78</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L78">Original source, line 78</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -809,7 +809,7 @@ const auto normalLength = normal.Length();
 
 **local** · `s-1175196ac6e0bbcf1c555ce2`
 
-<a href="../../../../../src/Capsule.cpp#L94">Original source, line 94</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L94">Original source, line 94</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -834,7 +834,7 @@ const double comparisonRadius = static_cast<double>(radius) + static_cast<double
 
 **local** · `s-8f90d4511dbdcdf4f9c12efb`
 
-<a href="../../../../../src/Capsule.cpp#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L96">Original source, line 96</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -859,7 +859,7 @@ const auto invSqLengthAB = 1. / sqLengthAB;
 
 **local** · `s-b91671349107453d7e2bf9ca`
 
-<a href="../../../../../src/Capsule.cpp#L97">Original source, line 97</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L97">Original source, line 97</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -884,7 +884,7 @@ const auto lengthAB = std::sqrt(sqLengthAB);
 
 **local** · `s-88a242168d7080e60fe8846e`
 
-<a href="../../../../../src/Capsule.cpp#L99">Original source, line 99</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L99">Original source, line 99</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -913,7 +913,7 @@ const auto ao = p0 - mHemisphereA;
 
 **local** · `s-ad95ddcc87e2f666f0fd6803`
 
-<a href="../../../../../src/Capsule.cpp#L100">Original source, line 100</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L100">Original source, line 100</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -942,7 +942,7 @@ const auto paraAO = ao * mAB / lengthAB;
 
 **local** · `s-9131bf9e2bdbe7eeb011860c`
 
-<a href="../../../../../src/Capsule.cpp#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L101">Original source, line 101</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -971,7 +971,7 @@ const auto perpPath = path - (path * mAB) * mAB * invSqLengthAB;
 
 **local** · `s-6adfdc668a5d2c5b040e5fc4`
 
-<a href="../../../../../src/Capsule.cpp#L102">Original source, line 102</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L102">Original source, line 102</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1000,7 +1000,7 @@ const auto perpAO = ao - (ao * mAB) * mAB * invSqLengthAB;
 
 **local** · `s-a5e9c5d66e83017f9e989108`
 
-<a href="../../../../../src/Capsule.cpp#L105">Original source, line 105</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L105">Original source, line 105</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1029,7 +1029,7 @@ const double c = perpAO * perpAO - comparisonRadius * comparisonRadius;
 
 **local** · `s-3b0cd458e885bfcf75796244`
 
-<a href="../../../../../src/Capsule.cpp#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L122">Original source, line 122</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1055,7 +1055,7 @@ Vector3d center = paraAO < 0.0 ? mHemisphereA : mHemisphereB;
 
 **local** · `s-74d41969cc8663da61d3c588`
 
-<a href="../../../../../src/Capsule.cpp#L124">Original source, line 124</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L124">Original source, line 124</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1080,7 +1080,7 @@ const auto s = CollideTwoSpheres(p0, p1, center, center, comparisonRadius);
 
 **local** · `s-d34bd7b7083d93e9589b51bd`
 
-<a href="../../../../../src/Capsule.cpp#L143">Original source, line 143</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L143">Original source, line 143</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1109,7 +1109,7 @@ const double a = perpPath * perpPath;
 
 **local** · `s-01a6e72a125442371dfe8867`
 
-<a href="../../../../../src/Capsule.cpp#L153">Original source, line 153</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L153">Original source, line 153</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1138,7 +1138,7 @@ const auto b = 2.0 * (perpPath * perpAO);
 
 **local** · `s-ccfcb184a108e385e25eade4`
 
-<a href="../../../../../src/Capsule.cpp#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L155">Original source, line 155</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1159,7 +1159,7 @@ double s1, s2;
 
 **local** · `s-d93401cb22c6bbf4303aaa31`
 
-<a href="../../../../../src/Capsule.cpp#L155">Original source, line 155</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L155">Original source, line 155</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1180,7 +1180,7 @@ double s1, s2;
 
 **local** · `s-fd0b7552ce2824b905b8d366`
 
-<a href="../../../../../src/Capsule.cpp#L168">Original source, line 168</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L168">Original source, line 168</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1209,7 +1209,7 @@ const auto pc = p0 + s2 * path - mHemisphereA;
 
 **local** · `s-c6a63a6505756059d41e7b81`
 
-<a href="../../../../../src/Capsule.cpp#L171">Original source, line 171</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L171">Original source, line 171</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1238,7 +1238,7 @@ const auto pcHeight = pc * mAB / lengthAB;
 
 **local** · `s-67e12130010c5481384efa18`
 
-<a href="../../../../../src/Capsule.cpp#L186">Original source, line 186</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L186">Original source, line 186</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1264,7 +1264,7 @@ Vector3d center = pcHeight < 0 ? mHemisphereA : mHemisphereB;
 
 **local** · `s-983ce477174ad3f349937a5c`
 
-<a href="../../../../../src/Capsule.cpp#L188">Original source, line 188</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L188">Original source, line 188</a>
 
 Enclosing declaration: [Capsule::CheckCollision](Capsule.cpp.md#s-f310a42b1aaa5582dad85172)
 
@@ -1289,7 +1289,7 @@ const auto s = CollideTwoSpheres(p0, p1, center, center, comparisonRadius);
 
 **method** · `s-c9d0a4b6aa612ead0782c4b4`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 ```cpp
 void Capsule::HandleCollisionNonIteratively(Ball* ball, Vector3d p0, Vector3d p1, double m1, Vector3d vp1)
@@ -1340,7 +1340,7 @@ void Capsule::HandleCollisionNonIteratively(Ball* ball, Vector3d p0, Vector3d p1
 
 **parameter** · `s-8ab8ffc030714f7887bf199b`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1360,7 +1360,7 @@ Ball* ball
 
 **parameter** · `s-a6f5262cd28ff549ceba0b13`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1380,7 +1380,7 @@ Vector3d p0
 
 **parameter** · `s-adc726b542b769b572e181f4`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1400,7 +1400,7 @@ Vector3d p1
 
 **parameter** · `s-5d259794b8ff530506664a41`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1420,7 +1420,7 @@ double m1
 
 **parameter** · `s-99674b2e52af95ad2cc9f483`
 
-<a href="../../../../../src/Capsule.cpp#L206">Original source, line 206</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L206">Original source, line 206</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1440,7 +1440,7 @@ Vector3d vp1
 
 **local** · `s-b377cf4ed46402c9a908a679`
 
-<a href="../../../../../src/Capsule.cpp#L208">Original source, line 208</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L208">Original source, line 208</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1462,7 +1462,7 @@ double rad = (double)ball->mRadius + (double)mRadius;
 
 **local** · `s-80178d9603b23c719b1cbc54`
 
-<a href="../../../../../src/Capsule.cpp#L209">Original source, line 209</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L209">Original source, line 209</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1484,7 +1484,7 @@ Vector3d d = vp1;
 
 **local** · `s-3b9a03c81676a9da19d164c9`
 
-<a href="../../../../../src/Capsule.cpp#L210">Original source, line 210</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L210">Original source, line 210</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1510,7 +1510,7 @@ Vector3d AO = p0 - mHemisphereA;
 
 **local** · `s-de8732585368a0a15409cbd2`
 
-<a href="../../../../../src/Capsule.cpp#L211">Original source, line 211</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L211">Original source, line 211</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1532,7 +1532,7 @@ double m = mAB * d / (mAB * mAB);
 
 **local** · `s-5d7bb144a92fa5a622608479`
 
-<a href="../../../../../src/Capsule.cpp#L212">Original source, line 212</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L212">Original source, line 212</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1554,7 +1554,7 @@ double n = mAB * AO / (mAB * mAB);
 
 **local** · `s-5e352c75ab21c6cb3d0423fa`
 
-<a href="../../../../../src/Capsule.cpp#L213">Original source, line 213</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L213">Original source, line 213</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1576,7 +1576,7 @@ Vector3d Q = d - (mAB * m);
 
 **local** · `s-f62f213e0317ab0667350857`
 
-<a href="../../../../../src/Capsule.cpp#L214">Original source, line 214</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L214">Original source, line 214</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1598,7 +1598,7 @@ Vector3d R = AO - (mAB * n);
 
 **local** · `s-1ac37bfa8a788c5da5d362ac`
 
-<a href="../../../../../src/Capsule.cpp#L216">Original source, line 216</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L216">Original source, line 216</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1620,7 +1620,7 @@ double a = Q * Q;
 
 **local** · `s-507d1f24bb2d7d5ff7455543`
 
-<a href="../../../../../src/Capsule.cpp#L217">Original source, line 217</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L217">Original source, line 217</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1642,7 +1642,7 @@ double b = 2.0 * (Q * R);
 
 **local** · `s-536eb2531026859d8e689146`
 
-<a href="../../../../../src/Capsule.cpp#L218">Original source, line 218</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L218">Original source, line 218</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1664,7 +1664,7 @@ double c = R * R - rad * rad;
 
 **local** · `s-b990c238edc2f79540037853`
 
-<a href="../../../../../src/Capsule.cpp#L219">Original source, line 219</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L219">Original source, line 219</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1685,7 +1685,7 @@ Vector3d normal;
 
 **local** · `s-933eab15f8bb4b59dd3ad96f`
 
-<a href="../../../../../src/Capsule.cpp#L221">Original source, line 221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L221">Original source, line 221</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1707,7 +1707,7 @@ double radSq = rad * rad;
 
 **local** · `s-ae4c898ca5fb8c310ed2207b`
 
-<a href="../../../../../src/Capsule.cpp#L223">Original source, line 223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L223">Original source, line 223</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1728,7 +1728,7 @@ double s1, s2, s, timeOfImpact;
 
 **local** · `s-75f7658f449e5c54aa93d2d8`
 
-<a href="../../../../../src/Capsule.cpp#L223">Original source, line 223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L223">Original source, line 223</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1749,7 +1749,7 @@ double s1, s2, s, timeOfImpact;
 
 **local** · `s-d5c5af8c3229f51f25e2a317`
 
-<a href="../../../../../src/Capsule.cpp#L223">Original source, line 223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L223">Original source, line 223</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1770,7 +1770,7 @@ double s1, s2, s, timeOfImpact;
 
 **local** · `s-b172511f85d084616ba92c28`
 
-<a href="../../../../../src/Capsule.cpp#L223">Original source, line 223</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L223">Original source, line 223</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1791,7 +1791,7 @@ double s1, s2, s, timeOfImpact;
 
 **local** · `s-94ab07b2a1b843fb09573a50`
 
-<a href="../../../../../src/Capsule.cpp#L231">Original source, line 231</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L231">Original source, line 231</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1821,7 +1821,7 @@ double s = CollideTwoSpheres( p0, p1, mHemisphereA, mHemisphereA, rad );
 
 **local** · `s-7e83a517decc6365b43cdbdf`
 
-<a href="../../../../../src/Capsule.cpp#L266">Original source, line 266</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L266">Original source, line 266</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1847,7 +1847,7 @@ double abSq = mAB.LengthSq();
 
 **local** · `s-7c421cdca6ddf32fe45fad64`
 
-<a href="../../../../../src/Capsule.cpp#L269">Original source, line 269</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L269">Original source, line 269</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1876,7 +1876,7 @@ const double t = ( p0 - mHemisphereA ) * mAB / abSq;
 
 **local** · `s-61393b4a646aa84c58ac92fc`
 
-<a href="../../../../../src/Capsule.cpp#L272">Original source, line 272</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L272">Original source, line 272</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1901,7 +1901,7 @@ const Vector3d proj = mHemisphereA + t * mAB;
 
 **local** · `s-1a3a20f09e1fdae38c2b8c30`
 
-<a href="../../../../../src/Capsule.cpp#L273">Original source, line 273</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L273">Original source, line 273</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1923,7 +1923,7 @@ Vector3d dist = p0 - proj;
 
 **local** · `s-6278665019710db6b6c9bb80`
 
-<a href="../../../../../src/Capsule.cpp#L286">Original source, line 286</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L286">Original source, line 286</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1949,7 +1949,7 @@ double tK1 = (s1 * m) + n;
 
 **local** · `s-ac1d2fc6575b7be53e49af69`
 
-<a href="../../../../../src/Capsule.cpp#L287">Original source, line 287</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L287">Original source, line 287</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -1975,7 +1975,7 @@ double tK2 = (s2 * m) + n;
 
 **local** · `s-6f71f9faa92e9b3873b434ba`
 
-<a href="../../../../../src/Capsule.cpp#L292">Original source, line 292</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L292">Original source, line 292</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2001,7 +2001,7 @@ double s = CollideTwoSpheres( p0, p1, mHemisphereA, mHemisphereA, rad );
 
 **local** · `s-edb6310c228b662b4683ccb9`
 
-<a href="../../../../../src/Capsule.cpp#L302">Original source, line 302</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L302">Original source, line 302</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2027,7 +2027,7 @@ double s = CollideTwoSpheres( p0, p1, mHemisphereB, mHemisphereB, rad );
 
 **local** · `s-0664e7871fa9e8c456e11ba8`
 
-<a href="../../../../../src/Capsule.cpp#L314">Original source, line 314</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L314">Original source, line 314</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2049,7 +2049,7 @@ Vector3d projAbAo = (AO * mAB / (mAB.LengthSq())) * mAB;
 
 **local** · `s-7fe2ed4c6de3cad2bce9e328`
 
-<a href="../../../../../src/Capsule.cpp#L327">Original source, line 327</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L327">Original source, line 327</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2075,7 +2075,7 @@ double s = CollideTwoSpheres( p0, p1, mHemisphereA, mHemisphereA, rad );
 
 **local** · `s-5d025e18b7c536d3e28130cd`
 
-<a href="../../../../../src/Capsule.cpp#L338">Original source, line 338</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L338">Original source, line 338</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2101,7 +2101,7 @@ double s = CollideTwoSpheres( p0, p1, mHemisphereB, mHemisphereB, rad );
 
 **local** · `s-05beb3dd7d7db54627dc752a`
 
-<a href="../../../../../src/Capsule.cpp#L350">Original source, line 350</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L350">Original source, line 350</a>
 
 Enclosing declaration: [Capsule::HandleCollisionNonIteratively](Capsule.cpp.md#s-c9d0a4b6aa612ead0782c4b4)
 
@@ -2123,7 +2123,7 @@ Vector3d projAbAo = (AO * mAB / (mAB.LengthSq())) * mAB;
 
 **method** · `s-82014a56335dd58e03dfb872`
 
-<a href="../../../../../src/Capsule.cpp#L365">Original source, line 365</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L365">Original source, line 365</a>
 
 ```cpp
 void Capsule::CollideWithBall(Ball* ball)
@@ -2150,7 +2150,7 @@ void Capsule::CollideWithBall(Ball* ball)
 
 **parameter** · `s-83e0f3f1d624e6990aed6bcc`
 
-<a href="../../../../../src/Capsule.cpp#L365">Original source, line 365</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L365">Original source, line 365</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2170,7 +2170,7 @@ Ball* ball
 
 **local** · `s-44f734e1905f04e82f996653`
 
-<a href="../../../../../src/Capsule.cpp#L371">Original source, line 371</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L371">Original source, line 371</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2191,7 +2191,7 @@ Vector3d p0, p1, vp1;
 
 **local** · `s-31e03473becb391222300a3a`
 
-<a href="../../../../../src/Capsule.cpp#L371">Original source, line 371</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L371">Original source, line 371</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2212,7 +2212,7 @@ Vector3d p0, p1, vp1;
 
 **local** · `s-352d4bbb5dc9ce2147dc8d86`
 
-<a href="../../../../../src/Capsule.cpp#L371">Original source, line 371</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L371">Original source, line 371</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2233,7 +2233,7 @@ Vector3d p0, p1, vp1;
 
 **local** · `s-5d66334db42f9a6234b5fa79`
 
-<a href="../../../../../src/Capsule.cpp#L372">Original source, line 372</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L372">Original source, line 372</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2255,7 +2255,7 @@ double m1 = ball->mMass * ball->mAgility;
 
 **local** · `s-dd5a6a3ac4f20420eacd1195`
 
-<a href="../../../../../src/Capsule.cpp#L383">Original source, line 383</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L383">Original source, line 383</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2280,7 +2280,7 @@ Vector3d normal;
 
 **local** · `s-8e6b4f71dff131b4f8716ebf`
 
-<a href="../../../../../src/Capsule.cpp#L384">Original source, line 384</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L384">Original source, line 384</a>
 
 Enclosing declaration: [Capsule::CollideWithBall](Capsule.cpp.md#s-82014a56335dd58e03dfb872)
 
@@ -2301,7 +2301,7 @@ double timeOfImpact;
 
 **method** · `s-6ee0ff0cd1e9bafb15c88d66`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 ```cpp
 void Capsule::ReactToCollision(Ball* ball, Vector3d& ballPosition, Vector3d& ballVelocity, double m1, Vector3d& normal, double timeOfImpact)
@@ -2358,7 +2358,7 @@ void Capsule::ReactToCollision(Ball* ball, Vector3d& ballPosition, Vector3d& bal
 
 **parameter** · `s-2adcfbb327edbe8f20c38563`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2378,7 +2378,7 @@ Ball* ball
 
 **parameter** · `s-36ded613f78c96a617076e5d`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2398,7 +2398,7 @@ Vector3d& ballPosition
 
 **parameter** · `s-57c1489fc06b79611a4337e4`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2418,7 +2418,7 @@ Vector3d& ballVelocity
 
 **parameter** · `s-0a44ea93eae38c85569a7ce4`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2438,7 +2438,7 @@ double m1
 
 **parameter** · `s-43a7c9e2049aa7801631056d`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2458,7 +2458,7 @@ Vector3d& normal
 
 **parameter** · `s-bdfad3f5c01291031691e56a`
 
-<a href="../../../../../src/Capsule.cpp#L395">Original source, line 395</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L395">Original source, line 395</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2478,7 +2478,7 @@ double timeOfImpact
 
 **local** · `s-537cc0452bf79f279b726957`
 
-<a href="../../../../../src/Capsule.cpp#L401">Original source, line 401</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L401">Original source, line 401</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2500,7 +2500,7 @@ double centerDistance = normal.Length();
 
 **local** · `s-e377b62baa988f7cab0ff377`
 
-<a href="../../../../../src/Capsule.cpp#L403">Original source, line 403</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L403">Original source, line 403</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2521,7 +2521,7 @@ Vector3d acceleration;
 
 **local** · `s-f00f9c870d3ef8b56d979f38`
 
-<a href="../../../../../src/Capsule.cpp#L404">Original source, line 404</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L404">Original source, line 404</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2543,7 +2543,7 @@ double normalComp = ball->mLastG*normal;
 
 **local** · `s-8994d34081aa2a7b03bb11e9`
 
-<a href="../../../../../src/Capsule.cpp#L415">Original source, line 415</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L415">Original source, line 415</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2565,7 +2565,7 @@ double v1 = ballVelocity * normal;
 
 **local** · `s-098e7e1acbd787ba7eaf3970`
 
-<a href="../../../../../src/Capsule.cpp#L420">Original source, line 420</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L420">Original source, line 420</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2591,7 +2591,7 @@ double k = mPark->mFriction;
 
 **local** · `s-6f2bdd06a5a56f4ab825bf42`
 
-<a href="../../../../../src/Capsule.cpp#L426">Original source, line 426</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L426">Original source, line 426</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2617,7 +2617,7 @@ double tmp = 1.0 / (m1 + mPark->dt*mPark->mFriction);
 
 **local** · `s-1d6bc54c6c0912ffbc3123c7`
 
-<a href="../../../../../src/Capsule.cpp#L427">Original source, line 427</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L427">Original source, line 427</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2643,7 +2643,7 @@ double dist = (double)mRadius + (double)ball->mRadius - centerDistance + 1.0;
 
 **local** · `s-dfa61675bd52e02188cfc679`
 
-<a href="../../../../../src/Capsule.cpp#L430">Original source, line 430</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L430">Original source, line 430</a>
 
 Enclosing declaration: [Capsule::ReactToCollision](Capsule.cpp.md#s-6ee0ff0cd1e9bafb15c88d66)
 
@@ -2665,7 +2665,7 @@ Vector3d lastC = 0.85 * acceleration;
 
 **method** · `s-38407f5cda0ae8a9ccab158b`
 
-<a href="../../../../../src/Capsule.cpp#L449">Original source, line 449</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L449">Original source, line 449</a>
 
 ```cpp
 void Capsule::InsertInBoxes(Box* box1, Box* top, long newBubbleId)
@@ -2704,7 +2704,7 @@ void Capsule::InsertInBoxes(Box* box1, Box* top, long newBubbleId)
 
 **parameter** · `s-c2f51ea4f2cb0ca69ac86520`
 
-<a href="../../../../../src/Capsule.cpp#L449">Original source, line 449</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L449">Original source, line 449</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2724,7 +2724,7 @@ Box* box1
 
 **parameter** · `s-b4ad6a7c4acf8fdae652dbbd`
 
-<a href="../../../../../src/Capsule.cpp#L449">Original source, line 449</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L449">Original source, line 449</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2744,7 +2744,7 @@ Box* top
 
 **parameter** · `s-55a5df9db25c387493b3783f`
 
-<a href="../../../../../src/Capsule.cpp#L449">Original source, line 449</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L449">Original source, line 449</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2764,7 +2764,7 @@ long newBubbleId
 
 **local** · `s-a49081b8168048f07d066de5`
 
-<a href="../../../../../src/Capsule.cpp#L451">Original source, line 451</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L451">Original source, line 451</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2785,7 +2785,7 @@ Box *box2;
 
 **local** · `s-7fb379ec3758b5e67cc27f5f`
 
-<a href="../../../../../src/Capsule.cpp#L476">Original source, line 476</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L476">Original source, line 476</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2807,7 +2807,7 @@ Box* boxA = mPark->mPartition->GetBox(mRadius, mHemisphereA);
 
 **local** · `s-6c6d28de77391673ff049f8f`
 
-<a href="../../../../../src/Capsule.cpp#L478">Original source, line 478</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L478">Original source, line 478</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2828,7 +2828,7 @@ int64_t ix, iy, iz;
 
 **local** · `s-a054034dcd08df3202dc0501`
 
-<a href="../../../../../src/Capsule.cpp#L478">Original source, line 478</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L478">Original source, line 478</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2849,7 +2849,7 @@ int64_t ix, iy, iz;
 
 **local** · `s-6f4fe07ac91b01f920098584`
 
-<a href="../../../../../src/Capsule.cpp#L478">Original source, line 478</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L478">Original source, line 478</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2870,7 +2870,7 @@ int64_t ix, iy, iz;
 
 **local** · `s-096b46f483f38d4cb900868e`
 
-<a href="../../../../../src/Capsule.cpp#L481">Original source, line 481</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L481">Original source, line 481</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2892,7 +2892,7 @@ long level = boxA->mLevel;
 
 **local** · `s-b4c60059f0f589d7c892ae8a`
 
-<a href="../../../../../src/Capsule.cpp#L493">Original source, line 493</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L493">Original source, line 493</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2917,7 +2917,7 @@ int q;
 
 **local** · `s-1f7a001a9153d394e147a32f`
 
-<a href="../../../../../src/Capsule.cpp#L494">Original source, line 494</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L494">Original source, line 494</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2938,7 +2938,7 @@ short mod[3];
 
 **local** · `s-d72a44d542a2cb98ca936c1c`
 
-<a href="../../../../../src/Capsule.cpp#L495">Original source, line 495</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L495">Original source, line 495</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2960,7 +2960,7 @@ Vector3d interpolatedPos = mHemisphereA;
 
 **local** · `s-5ae0ce4bbc9de2c9850bbd81`
 
-<a href="../../../../../src/Capsule.cpp#L496">Original source, line 496</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L496">Original source, line 496</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 
@@ -2982,7 +2982,7 @@ Vector3d direction = mHemisphereB - mHemisphereA;
 
 **local** · `s-36685d982ff3a1450a907176`
 
-<a href="../../../../../src/Capsule.cpp#L497">Original source, line 497</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Capsule.cpp#L497">Original source, line 497</a>
 
 Enclosing declaration: [Capsule::InsertInBoxes](Capsule.cpp.md#s-38407f5cda0ae8a9ccab158b)
 

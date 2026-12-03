@@ -10,7 +10,7 @@ Source SHA-256: `b97c0af7c16cd94004c8cb3996c81a20cb4bce9b00feb023764a19d51d7ca73
 
 **macro\_definition** · `s-06b3849cd1c374f774ad349d`
 
-<a href="../../../../../src/Plane.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _PLANE_H_
@@ -34,7 +34,7 @@ Source SHA-256: `b97c0af7c16cd94004c8cb3996c81a20cb4bce9b00feb023764a19d51d7ca73
 
 **include** · `s-0baf4bdcda7bdb6b7047dd79`
 
-<a href="../../../../../src/Plane.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "Vector3d.h"
@@ -58,7 +58,7 @@ Source SHA-256: `b97c0af7c16cd94004c8cb3996c81a20cb4bce9b00feb023764a19d51d7ca73
 
 **class** · `s-a18bce2e35e7e3ac5d47fa9d`
 
-<a href="../../../../../src/Plane.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L8">Original source, line 8</a>
 
 ```cpp
 class Planed
@@ -84,7 +84,7 @@ class Planed
 
 **constructor** · `s-6c43be66efaf71abdd498a84`
 
-<a href="../../../../../src/Plane.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [Planed](Plane.h.md#s-a18bce2e35e7e3ac5d47fa9d)
 
@@ -126,7 +126,7 @@ Planed(Vector3d point, Vector3d normal);
 
 **parameter** · `s-46f851faeeb0903286af7606`
 
-<a href="../../../../../src/Plane.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [Planed::Planed](Plane.h.md#s-6c43be66efaf71abdd498a84)
 
@@ -154,7 +154,7 @@ Vector3d point
 
 **parameter** · `s-66339f18cc861eb210d1d6df`
 
-<a href="../../../../../src/Plane.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [Planed::Planed](Plane.h.md#s-6c43be66efaf71abdd498a84)
 
@@ -182,7 +182,7 @@ Vector3d normal
 
 **field** · `s-a300061df2cdd154461323bf`
 
-<a href="../../../../../src/Plane.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [Planed](Plane.h.md#s-a18bce2e35e7e3ac5d47fa9d)
 
@@ -211,7 +211,7 @@ double d;
 
 **field** · `s-c571782aea49ee6c8349c2c5`
 
-<a href="../../../../../src/Plane.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Plane.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [Planed](Plane.h.md#s-a18bce2e35e7e3ac5d47fa9d)
 

@@ -2,7 +2,7 @@
 import unittest
 
 from destiny_docs.extract import extract_source
-from destiny_docs.inventory import SOURCE, inventory_sources
+from destiny_docs.inventory import inventory_sources, original_tree
 from destiny_docs.validation import validate_extraction
 
 
@@ -12,7 +12,7 @@ class OriginalTests(unittest.TestCase):
         cls.files = inventory_sources()
 
     def source(self, path):
-        result = extract_source(path, (SOURCE / path).read_bytes())
+        result = extract_source(path, (original_tree() / path).read_bytes())
         validate_extraction(result)
         return result["records"]
 

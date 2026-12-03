@@ -10,7 +10,7 @@ Source SHA-256: `cd6b5985a1b40dd4749fe6a321a4d7cbe1fcc37bb7b8ba2db39da2bd4dd80a2
 
 **directive** · `s-7f97ea35da8a25bd31084b94`
 
-<a href="../../../../../src/CollisionStructures.h#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L3">Original source, line 3</a>
 
 ```cpp
 #pragma once
@@ -26,7 +26,7 @@ Source SHA-256: `cd6b5985a1b40dd4749fe6a321a4d7cbe1fcc37bb7b8ba2db39da2bd4dd80a2
 
 **macro\_definition** · `s-486e9d48dcd255e3da632955`
 
-<a href="../../../../../src/CollisionStructures.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L5">Original source, line 5</a>
 
 ```cpp
 #define COLLISION_STRUCTURES_H
@@ -50,7 +50,7 @@ Source SHA-256: `cd6b5985a1b40dd4749fe6a321a4d7cbe1fcc37bb7b8ba2db39da2bd4dd80a2
 
 **include** · `s-6d17b48fc03d8dd06796355b`
 
-<a href="../../../../../src/CollisionStructures.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L8">Original source, line 8</a>
 
 ```cpp
 #include "Partitionable.h"
@@ -74,7 +74,7 @@ Source SHA-256: `cd6b5985a1b40dd4749fe6a321a4d7cbe1fcc37bb7b8ba2db39da2bd4dd80a2
 
 **struct** · `s-dcd80f7df65d1c0efb3e64f9`
 
-<a href="../../../../../src/CollisionStructures.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L11">Original source, line 11</a>
 
 ```cpp
 struct CollisionImpact
@@ -104,7 +104,7 @@ struct CollisionImpact
 
 **field** · `s-b6daf4e20d4aabc1bcab8e6d`
 
-<a href="../../../../../src/CollisionStructures.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [CollisionImpact](CollisionStructures.h.md#s-dcd80f7df65d1c0efb3e64f9)
 
@@ -133,7 +133,7 @@ double timeOfImpact;
 
 **field** · `s-495286f4752d63399d2202d5`
 
-<a href="../../../../../src/CollisionStructures.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L14">Original source, line 14</a>
 
 Enclosing declaration: [CollisionImpact](CollisionStructures.h.md#s-dcd80f7df65d1c0efb3e64f9)
 
@@ -162,7 +162,7 @@ ID collider;
 
 **field** · `s-471c3e63e659339f095dfbd3`
 
-<a href="../../../../../src/CollisionStructures.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [CollisionImpact](CollisionStructures.h.md#s-dcd80f7df65d1c0efb3e64f9)
 
@@ -191,7 +191,7 @@ Vector3d velocityChange;
 
 **field** · `s-42527cfa2858cba3fcc19c58`
 
-<a href="../../../../../src/CollisionStructures.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [CollisionImpact](CollisionStructures.h.md#s-dcd80f7df65d1c0efb3e64f9)
 
@@ -220,7 +220,7 @@ Vector3 angularVelocityChange;
 
 **struct** · `s-a1b3edd3d599553ae6d252ad`
 
-<a href="../../../../../src/CollisionStructures.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L23">Original source, line 23</a>
 
 ```cpp
 struct CollisionItem
@@ -262,7 +262,7 @@ struct CollisionItem
 
 **field** · `s-ec6fe46e445c1c90e3d29bf7`
 
-<a href="../../../../../src/CollisionStructures.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -295,7 +295,7 @@ double timeOfImpact;
 
 **field** · `s-c9ea8a0928518db3f5d2ade5`
 
-<a href="../../../../../src/CollisionStructures.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -328,7 +328,7 @@ Vector3d normal;
 
 **field** · `s-c3a12df7dc98fff0bfe92fc2`
 
-<a href="../../../../../src/CollisionStructures.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -361,7 +361,7 @@ Partitionable* collider;
 
 **field** · `s-25bb456479d38ce9ad013e63`
 
-<a href="../../../../../src/CollisionStructures.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -394,7 +394,7 @@ int mbIndex1, mbIndex2;
 
 **field** · `s-ba3af3255a14ef5d89e2c29d`
 
-<a href="../../../../../src/CollisionStructures.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -427,7 +427,7 @@ int mbIndex1, mbIndex2;
 
 **field** · `s-c435b70b061e503373d887c1`
 
-<a href="../../../../../src/CollisionStructures.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -456,7 +456,7 @@ std::unique_ptr<CollisionImpact> impact;
 
 **constructor** · `s-140d73125235b9b4f43c5a2c`
 
-<a href="../../../../../src/CollisionStructures.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [CollisionItem](CollisionStructures.h.md#s-a1b3edd3d599553ae6d252ad)
 
@@ -488,7 +488,7 @@ CollisionItem();
 
 **struct** · `s-cd7bd218932bb9697256721c`
 
-<a href="../../../../../src/CollisionStructures.h#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L36">Original source, line 36</a>
 
 ```cpp
 struct BallLocation
@@ -518,7 +518,7 @@ struct BallLocation
 
 **field** · `s-92e8fe77c201058d828b7f7b`
 
-<a href="../../../../../src/CollisionStructures.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -551,7 +551,7 @@ double time;
 
 **field** · `s-0d4abe41169291e5aa0cbc50`
 
-<a href="../../../../../src/CollisionStructures.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -584,7 +584,7 @@ ID collider;
 
 **field** · `s-f8613042809f52b924e785c2`
 
-<a href="../../../../../src/CollisionStructures.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L40">Original source, line 40</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -617,7 +617,7 @@ Vector3d p, v;
 
 **field** · `s-8f05725d09ae88191b1f5794`
 
-<a href="../../../../../src/CollisionStructures.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L40">Original source, line 40</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -650,7 +650,7 @@ Vector3d p, v;
 
 **field** · `s-d1234200e64bfda94919731e`
 
-<a href="../../../../../src/CollisionStructures.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -683,7 +683,7 @@ Vector3 omega;
 
 **field** · `s-ae241d5c85daf9d20b56617f`
 
-<a href="../../../../../src/CollisionStructures.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 
@@ -716,7 +716,7 @@ Quaternion rot;
 
 **constructor** · `s-35c998d98b66d6e26f6dd1c6`
 
-<a href="../../../../../src/CollisionStructures.h#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionStructures.h#L44">Original source, line 44</a>
 
 Enclosing declaration: [BallLocation](CollisionStructures.h.md#s-cd7bd218932bb9697256721c)
 

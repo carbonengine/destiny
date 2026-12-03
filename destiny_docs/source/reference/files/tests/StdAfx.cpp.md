@@ -10,7 +10,7 @@ Source SHA-256: `05520199b2d94026b7264d981f4839fdca2f8b8d7f456d4e21080d9729decd9
 
 **include** · `s-901fffd415586d8c4ff7aa1f`
 
-<a href="../../../../../tests/StdAfx.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/StdAfx.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"

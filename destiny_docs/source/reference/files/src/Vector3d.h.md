@@ -10,7 +10,7 @@ Source SHA-256: `7d74c8349232c6b31f01f3bbac0f5de2a0fc387c98dfa8449fc71b6035b9623
 
 **directive** · `s-71bdb77a5bfb671ad52ba28a`
 
-<a href="../../../../../src/Vector3d.h#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L3">Original source, line 3</a>
 
 ```cpp
 #pragma once
@@ -26,7 +26,7 @@ Source SHA-256: `7d74c8349232c6b31f01f3bbac0f5de2a0fc387c98dfa8449fc71b6035b9623
 
 **macro\_definition** · `s-06899893058f885482aa47c1`
 
-<a href="../../../../../src/Vector3d.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L5">Original source, line 5</a>
 
 ```cpp
 #define Vector3d_H
@@ -50,7 +50,7 @@ Source SHA-256: `7d74c8349232c6b31f01f3bbac0f5de2a0fc387c98dfa8449fc71b6035b9623
 
 **macro\_definition** · `s-f54ab936f65fb5d4778fc8a8`
 
-<a href="../../../../../src/Vector3d.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L7">Original source, line 7</a>
 
 ```cpp
 #define BLUE_OVERRIDE_VECTOR_TYPES 1
@@ -75,7 +75,7 @@ Source SHA-256: `7d74c8349232c6b31f01f3bbac0f5de2a0fc387c98dfa8449fc71b6035b9623
 
 **struct** · `s-cf793ccf40df3cc28a1d968c`
 
-<a href="../../../../../src/Vector3d.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L9">Original source, line 9</a>
 
 ```cpp
 struct Vector3d
@@ -101,7 +101,7 @@ struct Vector3d
 
 **constructor** · `s-655dcfbda10a45b8f1b65a6a`
 
-<a href="../../../../../src/Vector3d.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -129,7 +129,7 @@ Vector3d() : x(0.0),y(0.0),z(0.0)
 
 **constructor** · `s-0826e8e4ae6b74c7a5a81425`
 
-<a href="../../../../../src/Vector3d.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -165,7 +165,7 @@ Vector3d( const double * c)
 
 **parameter** · `s-b28fc2ff07af7889798a7e3d`
 
-<a href="../../../../../src/Vector3d.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-0826e8e4ae6b74c7a5a81425)
 
@@ -193,7 +193,7 @@ const double * c
 
 **constructor** · `s-f2a21f04650167337106a474`
 
-<a href="../../../../../src/Vector3d.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L14">Original source, line 14</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -229,7 +229,7 @@ Vector3d( const Vector3d& v )
 
 **parameter** · `s-f2496960e6636b8b788a5f29`
 
-<a href="../../../../../src/Vector3d.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L14">Original source, line 14</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-f2a21f04650167337106a474)
 
@@ -257,7 +257,7 @@ const Vector3d& v
 
 **constructor** · `s-66252df2371f6b8e135ae3e2`
 
-<a href="../../../../../src/Vector3d.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -293,7 +293,7 @@ Vector3d( const Vector3& v )
 
 **parameter** · `s-f021cffc638ededa1772281e`
 
-<a href="../../../../../src/Vector3d.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-66252df2371f6b8e135ae3e2)
 
@@ -321,7 +321,7 @@ const Vector3& v
 
 **constructor** · `s-7b81647d7e099e06479abd7d`
 
-<a href="../../../../../src/Vector3d.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -369,7 +369,7 @@ Vector3d( double _x, double _y, double _z )
 
 **parameter** · `s-2425a8b176e1192797cf2dfe`
 
-<a href="../../../../../src/Vector3d.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-7b81647d7e099e06479abd7d)
 
@@ -397,7 +397,7 @@ double _x
 
 **parameter** · `s-ac7bca5dff88b31f4a5fd05f`
 
-<a href="../../../../../src/Vector3d.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-7b81647d7e099e06479abd7d)
 
@@ -425,7 +425,7 @@ double _y
 
 **parameter** · `s-e81453bbe21fb77d59ddd292`
 
-<a href="../../../../../src/Vector3d.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-7b81647d7e099e06479abd7d)
 
@@ -453,7 +453,7 @@ double _z
 
 **constructor** · `s-dc5e28ea65a551d79e67099a`
 
-<a href="../../../../../src/Vector3d.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -489,7 +489,7 @@ Vector3d( const float* v )
 
 **parameter** · `s-03c1844dc16d7f11f3d5d0b6`
 
-<a href="../../../../../src/Vector3d.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [Vector3d::Vector3d](Vector3d.h.md#s-dc5e28ea65a551d79e67099a)
 
@@ -517,7 +517,7 @@ const float* v
 
 **operator** · `s-3e620f6e21e5d84c1f6a54d7`
 
-<a href="../../../../../src/Vector3d.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -549,7 +549,7 @@ operator double* ()
 
 **operator** · `s-804035c672d7410c3c1f97f1`
 
-<a href="../../../../../src/Vector3d.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -581,7 +581,7 @@ operator const double* () const
 
 **method** · `s-ba01a3dbdc95088507cf4c13`
 
-<a href="../../../../../src/Vector3d.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -615,7 +615,7 @@ const Vector3 AsVector3() const
 
 **operator** · `s-dc9cfe8449e0b99e3201011d`
 
-<a href="../../../../../src/Vector3d.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -648,7 +648,7 @@ Vector3d& operator += ( const Vector3d& v )
 
 **parameter** · `s-ae2eacc3dc7677f36351a591`
 
-<a href="../../../../../src/Vector3d.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [Vector3d::operator +=](Vector3d.h.md#s-dc9cfe8449e0b99e3201011d)
 
@@ -676,7 +676,7 @@ const Vector3d& v
 
 **operator** · `s-3d4c8494983b02952791bdfe`
 
-<a href="../../../../../src/Vector3d.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -705,7 +705,7 @@ Vector3d& operator -= ( const Vector3d& v )
 
 **parameter** · `s-ed0f031a440372e14965b6dd`
 
-<a href="../../../../../src/Vector3d.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [Vector3d::operator -=](Vector3d.h.md#s-3d4c8494983b02952791bdfe)
 
@@ -733,7 +733,7 @@ const Vector3d& v
 
 **operator** · `s-85932cfbea978d1fb22e0367`
 
-<a href="../../../../../src/Vector3d.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -762,7 +762,7 @@ Vector3d& operator *= ( double c )
 
 **parameter** · `s-d8f64ba3b0077837e626c5c1`
 
-<a href="../../../../../src/Vector3d.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [Vector3d::operator \*=](Vector3d.h.md#s-85932cfbea978d1fb22e0367)
 
@@ -790,7 +790,7 @@ double c
 
 **operator** · `s-115b51b72898971e98bba30a`
 
-<a href="../../../../../src/Vector3d.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -819,7 +819,7 @@ Vector3d& operator /= ( double c )
 
 **parameter** · `s-31d95686d1598e05c5a8038d`
 
-<a href="../../../../../src/Vector3d.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [Vector3d::operator /=](Vector3d.h.md#s-115b51b72898971e98bba30a)
 
@@ -847,7 +847,7 @@ double c
 
 **operator** · `s-f1e5ce1483725eb6474a689e`
 
-<a href="../../../../../src/Vector3d.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -880,7 +880,7 @@ Vector3d& operator += ( const Vector3& v )
 
 **parameter** · `s-a19330f3b2b011ffe33f0637`
 
-<a href="../../../../../src/Vector3d.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [Vector3d::operator +=](Vector3d.h.md#s-f1e5ce1483725eb6474a689e)
 
@@ -908,7 +908,7 @@ const Vector3& v
 
 **operator** · `s-fbb533e7c0d18792e239dd32`
 
-<a href="../../../../../src/Vector3d.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -937,7 +937,7 @@ Vector3d& operator -= ( const Vector3& v )
 
 **parameter** · `s-cb965148bccb30846b9a4a92`
 
-<a href="../../../../../src/Vector3d.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [Vector3d::operator -=](Vector3d.h.md#s-fbb533e7c0d18792e239dd32)
 
@@ -965,7 +965,7 @@ const Vector3& v
 
 **operator** · `s-c0d02b281c55d6808aa4c73b`
 
-<a href="../../../../../src/Vector3d.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L34">Original source, line 34</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1002,7 +1002,7 @@ Vector3d operator + () const
 
 **operator** · `s-48f50e6f745ca61fef1a8165`
 
-<a href="../../../../../src/Vector3d.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1035,7 +1035,7 @@ Vector3d operator - () const
 
 **operator** · `s-e47dda75b37b9fa994e2b84a`
 
-<a href="../../../../../src/Vector3d.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1081,7 +1081,7 @@ const Vector3d operator + ( const Vector3d& v ) const
 
 **parameter** · `s-91cfafba07e4188235b616ba`
 
-<a href="../../../../../src/Vector3d.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [Vector3d::operator +](Vector3d.h.md#s-e47dda75b37b9fa994e2b84a)
 
@@ -1109,7 +1109,7 @@ const Vector3d& v
 
 **operator** · `s-2c8e3e0737fa7eabac652d8c`
 
-<a href="../../../../../src/Vector3d.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1151,7 +1151,7 @@ const Vector3d operator - ( const Vector3d& v ) const
 
 **parameter** · `s-c841c4b79ad5857b6c22d7fd`
 
-<a href="../../../../../src/Vector3d.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [Vector3d::operator -](Vector3d.h.md#s-2c8e3e0737fa7eabac652d8c)
 
@@ -1179,7 +1179,7 @@ const Vector3d& v
 
 **operator** · `s-f49eb16922161f75e8bd4469`
 
-<a href="../../../../../src/Vector3d.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1225,7 +1225,7 @@ const Vector3d operator + ( const Vector3& v ) const
 
 **parameter** · `s-21cc6ae2ac8aff930b62bd19`
 
-<a href="../../../../../src/Vector3d.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [Vector3d::operator +](Vector3d.h.md#s-f49eb16922161f75e8bd4469)
 
@@ -1253,7 +1253,7 @@ const Vector3& v
 
 **operator** · `s-4d5f50c71e2fa595157e145d`
 
-<a href="../../../../../src/Vector3d.h#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L43">Original source, line 43</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1295,7 +1295,7 @@ const Vector3d operator - ( const Vector3& v ) const
 
 **parameter** · `s-65e879b88e8edff2c830af2c`
 
-<a href="../../../../../src/Vector3d.h#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L43">Original source, line 43</a>
 
 Enclosing declaration: [Vector3d::operator -](Vector3d.h.md#s-4d5f50c71e2fa595157e145d)
 
@@ -1323,7 +1323,7 @@ const Vector3& v
 
 **operator** · `s-46f46ef98c7910721d2279e8`
 
-<a href="../../../../../src/Vector3d.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L45">Original source, line 45</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1365,7 +1365,7 @@ const Vector3d operator * ( double c ) const
 
 **parameter** · `s-3e79daf02a3e064c1060fc03`
 
-<a href="../../../../../src/Vector3d.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L45">Original source, line 45</a>
 
 Enclosing declaration: [Vector3d::operator \*](Vector3d.h.md#s-46f46ef98c7910721d2279e8)
 
@@ -1393,7 +1393,7 @@ double c
 
 **operator** · `s-15240720205da655acbb99f5`
 
-<a href="../../../../../src/Vector3d.h#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L46">Original source, line 46</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1435,7 +1435,7 @@ const Vector3d operator / ( double c ) const
 
 **parameter** · `s-06d437c052385d5863bd0cf1`
 
-<a href="../../../../../src/Vector3d.h#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L46">Original source, line 46</a>
 
 Enclosing declaration: [Vector3d::operator /](Vector3d.h.md#s-15240720205da655acbb99f5)
 
@@ -1463,7 +1463,7 @@ double c
 
 **operator** · `s-de405d2fa87066433551500f`
 
-<a href="../../../../../src/Vector3d.h#L49">Original source, line 49</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L49">Original source, line 49</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1509,7 +1509,7 @@ const double operator * ( const Vector3d& v ) const
 
 **parameter** · `s-b16645d64b6aab188ba12e23`
 
-<a href="../../../../../src/Vector3d.h#L49">Original source, line 49</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L49">Original source, line 49</a>
 
 Enclosing declaration: [Vector3d::operator \*](Vector3d.h.md#s-de405d2fa87066433551500f)
 
@@ -1537,7 +1537,7 @@ const Vector3d& v
 
 **friend** · `s-4ac8c791c5b326d6f4478ca4`
 
-<a href="../../../../../src/Vector3d.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1568,7 +1568,7 @@ friend const Vector3d operator * ( double c, const struct Vector3d& v) { return 
 
 **operator** · `s-e0aee349c4800dd2c435b409`
 
-<a href="../../../../../src/Vector3d.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [Vector3d::operator \*](Vector3d.h.md#s-4ac8c791c5b326d6f4478ca4)
 
@@ -1614,7 +1614,7 @@ const Vector3d operator * ( double c, const struct Vector3d& v)
 
 **parameter** · `s-033dd49a41db3d686e2a3eba`
 
-<a href="../../../../../src/Vector3d.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [Vector3d::operator \*](Vector3d.h.md#s-e0aee349c4800dd2c435b409)
 
@@ -1642,7 +1642,7 @@ double c
 
 **parameter** · `s-1499e5ab3dc1eb134d075d15`
 
-<a href="../../../../../src/Vector3d.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [Vector3d::operator \*](Vector3d.h.md#s-e0aee349c4800dd2c435b409)
 
@@ -1670,7 +1670,7 @@ const struct Vector3d& v
 
 **struct** · `s-bdeba0f04a78cd97ce4132b1`
 
-<a href="../../../../../src/Vector3d.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [Vector3d::operator \*::v](Vector3d.h.md#s-1499e5ab3dc1eb134d075d15)
 
@@ -1699,7 +1699,7 @@ struct Vector3d
 
 **friend** · `s-f3a7db576f3a75504aed202e`
 
-<a href="../../../../../src/Vector3d.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1726,7 +1726,7 @@ friend const Vector3d operator + ( const Vector3& v, const Vector3d& vd ) { retu
 
 **operator** · `s-e76fbee2a42b95e77b7acd0c`
 
-<a href="../../../../../src/Vector3d.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [Vector3d::operator +](Vector3d.h.md#s-f3a7db576f3a75504aed202e)
 
@@ -1772,7 +1772,7 @@ const Vector3d operator + ( const Vector3& v, const Vector3d& vd )
 
 **parameter** · `s-33aa94dbddb1fcffc0cc8ef5`
 
-<a href="../../../../../src/Vector3d.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [Vector3d::operator +](Vector3d.h.md#s-e76fbee2a42b95e77b7acd0c)
 
@@ -1800,7 +1800,7 @@ const Vector3& v
 
 **parameter** · `s-3c0d3810ca016c8098ccd8ab`
 
-<a href="../../../../../src/Vector3d.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [Vector3d::operator +](Vector3d.h.md#s-e76fbee2a42b95e77b7acd0c)
 
@@ -1828,7 +1828,7 @@ const Vector3d& vd
 
 **friend** · `s-f9cf82883d4911092c1788d3`
 
-<a href="../../../../../src/Vector3d.h#L54">Original source, line 54</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L54">Original source, line 54</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1855,7 +1855,7 @@ friend const Vector3d operator - ( const Vector3& v, const Vector3d& vd ) { retu
 
 **operator** · `s-d0b7d3e928bc83e28cff7beb`
 
-<a href="../../../../../src/Vector3d.h#L54">Original source, line 54</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L54">Original source, line 54</a>
 
 Enclosing declaration: [Vector3d::operator -](Vector3d.h.md#s-f9cf82883d4911092c1788d3)
 
@@ -1901,7 +1901,7 @@ const Vector3d operator - ( const Vector3& v, const Vector3d& vd )
 
 **parameter** · `s-e56e8c62990da3eb928349eb`
 
-<a href="../../../../../src/Vector3d.h#L54">Original source, line 54</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L54">Original source, line 54</a>
 
 Enclosing declaration: [Vector3d::operator -](Vector3d.h.md#s-d0b7d3e928bc83e28cff7beb)
 
@@ -1929,7 +1929,7 @@ const Vector3& v
 
 **parameter** · `s-534d185e94bcadf3d85a4d15`
 
-<a href="../../../../../src/Vector3d.h#L54">Original source, line 54</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L54">Original source, line 54</a>
 
 Enclosing declaration: [Vector3d::operator -](Vector3d.h.md#s-d0b7d3e928bc83e28cff7beb)
 
@@ -1957,7 +1957,7 @@ const Vector3d& vd
 
 **operator** · `s-6b985f6da9ed4954d47f479a`
 
-<a href="../../../../../src/Vector3d.h#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L56">Original source, line 56</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -1998,7 +1998,7 @@ bool operator == ( const Vector3d& v ) const
 
 **parameter** · `s-306a786e1a888309fd8ded97`
 
-<a href="../../../../../src/Vector3d.h#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L56">Original source, line 56</a>
 
 Enclosing declaration: [Vector3d::operator ==](Vector3d.h.md#s-6b985f6da9ed4954d47f479a)
 
@@ -2026,7 +2026,7 @@ const Vector3d& v
 
 **operator** · `s-3fb2e0c257841ef8bc956d47`
 
-<a href="../../../../../src/Vector3d.h#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L57">Original source, line 57</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2067,7 +2067,7 @@ bool operator != ( const Vector3d& v ) const
 
 **parameter** · `s-f6c18052ed232282c9f1cdbe`
 
-<a href="../../../../../src/Vector3d.h#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L57">Original source, line 57</a>
 
 Enclosing declaration: [Vector3d::operator \!=](Vector3d.h.md#s-3fb2e0c257841ef8bc956d47)
 
@@ -2095,7 +2095,7 @@ const Vector3d& v
 
 **method** · `s-9e85331caa0e1437e0f50161`
 
-<a href="../../../../../src/Vector3d.h#L59">Original source, line 59</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L59">Original source, line 59</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2128,7 +2128,7 @@ double Length() const
 
 **method** · `s-7f42878dd7bc80ac9c81596b`
 
-<a href="../../../../../src/Vector3d.h#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L60">Original source, line 60</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2161,7 +2161,7 @@ double LengthSq() const
 
 **method** · `s-ac0d4d7684f61e17e0909e48`
 
-<a href="../../../../../src/Vector3d.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L62">Original source, line 62</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2190,7 +2190,7 @@ Vector3d& Normalize()
 
 **local** · `s-f9472cec7b7955dee2408c32`
 
-<a href="../../../../../src/Vector3d.h#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L64">Original source, line 64</a>
 
 Enclosing declaration: [Vector3d::Normalize](Vector3d.h.md#s-ac0d4d7684f61e17e0909e48)
 
@@ -2219,7 +2219,7 @@ double norm = Length();
 
 **method** · `s-79274d49fdfe3838946492b8`
 
-<a href="../../../../../src/Vector3d.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2248,7 +2248,7 @@ Vector3d& Cross(const Vector3d& v)
 
 **parameter** · `s-32cb19a88274b1b18b4a9890`
 
-<a href="../../../../../src/Vector3d.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [Vector3d::Cross](Vector3d.h.md#s-79274d49fdfe3838946492b8)
 
@@ -2276,7 +2276,7 @@ const Vector3d& v
 
 **local** · `s-c3df65598d72767d22e07082`
 
-<a href="../../../../../src/Vector3d.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L76">Original source, line 76</a>
 
 Enclosing declaration: [Vector3d::Cross](Vector3d.h.md#s-79274d49fdfe3838946492b8)
 
@@ -2304,7 +2304,7 @@ double xt,yt,zt;
 
 **local** · `s-4f67c784d4c506c419f7f10d`
 
-<a href="../../../../../src/Vector3d.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L76">Original source, line 76</a>
 
 Enclosing declaration: [Vector3d::Cross](Vector3d.h.md#s-79274d49fdfe3838946492b8)
 
@@ -2332,7 +2332,7 @@ double xt,yt,zt;
 
 **local** · `s-df9e6a6a14cd687f88c080fb`
 
-<a href="../../../../../src/Vector3d.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L76">Original source, line 76</a>
 
 Enclosing declaration: [Vector3d::Cross](Vector3d.h.md#s-79274d49fdfe3838946492b8)
 
@@ -2360,7 +2360,7 @@ double xt,yt,zt;
 
 **field** · `s-85297bcb13a79ebeef9fe730`
 
-<a href="../../../../../src/Vector3d.h#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L86">Original source, line 86</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2389,7 +2389,7 @@ double x,y,z;
 
 **field** · `s-0a8bbaa3b4b642d60bea3e62`
 
-<a href="../../../../../src/Vector3d.h#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L86">Original source, line 86</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 
@@ -2418,7 +2418,7 @@ double x,y,z;
 
 **field** · `s-4b78b4d998578589df892a85`
 
-<a href="../../../../../src/Vector3d.h#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Vector3d.h#L86">Original source, line 86</a>
 
 Enclosing declaration: [Vector3d](Vector3d.h.md#s-cf793ccf40df3cc28a1d968c)
 

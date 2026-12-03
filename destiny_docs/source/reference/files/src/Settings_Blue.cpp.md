@@ -10,7 +10,7 @@ Source SHA-256: `7d0bceba8440594504a9d972a1b0e8c6b4255602fe4525ff790e68bb87a1d55
 
 **include** · `s-dfbd70695b285bdf331a230a`
 
-<a href="../../../../../src/Settings_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `7d0bceba8440594504a9d972a1b0e8c6b4255602fe4525ff790e68bb87a1d55
 
 **include** · `s-0e9a4bee3c719987b2d9c79f`
 
-<a href="../../../../../src/Settings_Blue.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "Settings.h"
@@ -38,7 +38,7 @@ Source SHA-256: `7d0bceba8440594504a9d972a1b0e8c6b4255602fe4525ff790e68bb87a1d55
 
 **macro\_use** · `s-a4068b7b3a17755dc28c335e`
 
-<a href="../../../../../src/Settings_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 BLUE_DEFINE( GlobalSettings )
@@ -59,7 +59,7 @@ BLUE_DEFINE( GlobalSettings )
 
 **method** · `s-91a1fe4e32b1280b68e1aacf`
 
-<a href="../../../../../src/Settings_Blue.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L8">Original source, line 8</a>
 
 ```cpp
 const Be::ClassInfo* GlobalSettings::ExposeToBlue()
@@ -81,7 +81,7 @@ const Be::ClassInfo* GlobalSettings::ExposeToBlue()
 
 **macro\_use** · `s-edec6aab3c75f7d1e8375c5c`
 
-<a href="../../../../../src/Settings_Blue.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L10">Original source, line 10</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -105,7 +105,7 @@ EXPOSURE_BEGIN( GlobalSettings, "Use this to configure the destiny module" )
 
 **macro\_use** · `s-15698d996c7163980f59c357`
 
-<a href="../../../../../src/Settings_Blue.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -128,7 +128,7 @@ MAP_INTERFACE( IRoot )
 
 **macro\_use** · `s-2a7d4b8d77fce72d023b849d`
 
-<a href="../../../../../src/Settings_Blue.cpp#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L12">Original source, line 12</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -151,7 +151,7 @@ MAP_INTERFACE( GlobalSettings )
 
 **macro\_use** · `s-cce8c33bb3d954bdede1e742`
 
-<a href="../../../../../src/Settings_Blue.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -176,7 +176,7 @@ MAP_METHOD_AS_METHOD( "Apply", ApplyConfiguration, "Pass in an instance of desti
 
 **macro\_use** · `s-d95d22d2ed8ee2929f4e8adb`
 
-<a href="../../../../../src/Settings_Blue.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L14">Original source, line 14</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -201,7 +201,7 @@ MAP_METHOD_AS_METHOD( "Get", GetConfiguration, "Get the current global settings 
 
 **macro\_use** · `s-02251eb513f9096e47112eb2`
 
-<a href="../../../../../src/Settings_Blue.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -226,7 +226,7 @@ MAP_METHOD_AS_METHOD( "GetDefault", GetDefaultConfiguration, "Get the default gl
 
 **macro\_use** · `s-9289396e4235d55561332d84`
 
-<a href="../../../../../src/Settings_Blue.cpp#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L16">Original source, line 16</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -251,7 +251,7 @@ MAP_METHOD_AS_METHOD( "Reset", ResetConfiguration, "Reset the current global set
 
 **macro\_use** · `s-82e019287de119fd8d45d2f9`
 
-<a href="../../../../../src/Settings_Blue.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L17">Original source, line 17</a>
 
 Enclosing declaration: [GlobalSettings::ExposeToBlue](Settings_Blue.cpp.md#s-91a1fe4e32b1280b68e1aacf)
 
@@ -274,7 +274,7 @@ EXPOSURE_END()
 
 **macro\_use** · `s-b5f135ee32c1d84e2e45dab0`
 
-<a href="../../../../../src/Settings_Blue.cpp#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L20">Original source, line 20</a>
 
 ```cpp
 BLUE_DEFINE( SettingsConfiguration )
@@ -295,7 +295,7 @@ BLUE_DEFINE( SettingsConfiguration )
 
 **method** · `s-0f049c9b883854cb65327ef1`
 
-<a href="../../../../../src/Settings_Blue.cpp#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L22">Original source, line 22</a>
 
 ```cpp
 const Be::ClassInfo* SettingsConfiguration::ExposeToBlue()
@@ -317,7 +317,7 @@ const Be::ClassInfo* SettingsConfiguration::ExposeToBlue()
 
 **macro\_use** · `s-88959f06570507b0dd4f399b`
 
-<a href="../../../../../src/Settings_Blue.cpp#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L24">Original source, line 24</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -341,7 +341,7 @@ EXPOSURE_BEGIN( SettingsConfiguration, "Pass an instance of this to destiny.sett
 
 **macro\_use** · `s-fb6d4fd14551b640342bbbd0`
 
-<a href="../../../../../src/Settings_Blue.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L25">Original source, line 25</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -364,7 +364,7 @@ MAP_INTERFACE( IRoot )
 
 **macro\_use** · `s-3368651f2d87658c7f182133`
 
-<a href="../../../../../src/Settings_Blue.cpp#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L26">Original source, line 26</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -387,7 +387,7 @@ MAP_INTERFACE( SettingsConfiguration )
 
 **macro\_use** · `s-384222d34d750a3f00f77f71`
 
-<a href="../../../../../src/Settings_Blue.cpp#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L27">Original source, line 27</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -420,7 +420,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-590f92168001a5d848d5b7d9`
 
-<a href="../../../../../src/Settings_Blue.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -452,7 +452,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bfcebcf07b1350c59d89f160`
 
-<a href="../../../../../src/Settings_Blue.cpp#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L42">Original source, line 42</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -484,7 +484,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bdac9b5278a49a597150e8a8`
 
-<a href="../../../../../src/Settings_Blue.cpp#L49">Original source, line 49</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L49">Original source, line 49</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -516,7 +516,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-8805192a8a654e164db7268a`
 
-<a href="../../../../../src/Settings_Blue.cpp#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L56">Original source, line 56</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -548,7 +548,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-04bc3f19c5382cbdaa85d703`
 
-<a href="../../../../../src/Settings_Blue.cpp#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L63">Original source, line 63</a>
 
 Enclosing declaration: [SettingsConfiguration::ExposeToBlue](Settings_Blue.cpp.md#s-0f049c9b883854cb65327ef1)
 
@@ -571,7 +571,7 @@ EXPOSURE_END()
 
 **macro\_use** · `s-9612ab4bfe0c2a73e18efaf1`
 
-<a href="../../../../../src/Settings_Blue.cpp#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Settings_Blue.cpp#L66">Original source, line 66</a>
 
 ```cpp
 BLUE_REGISTER_GLOBAL_AS_MODULE_OBJECT( "settings", s_globalSettings )

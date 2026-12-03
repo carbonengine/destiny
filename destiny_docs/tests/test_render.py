@@ -19,7 +19,7 @@ class RenderTests(unittest.TestCase):
             self.assertEqual(validate_markdown(cat, out), len(cat["records"]))
             text = (out / "files/src/v.h.md").read_text()
             self.assertIn("```text\n// .. include:: /etc/passwd", text)
-            self.assertIn('href="../../../../../src/v.h#L2"', text)
+            self.assertIn(f'href="https://github.com/QuasarRay/destiny/blob/{cat["source_revision"]}/src/v.h#L2"', text)
             ident = cat["records"][-1]["id"]
             self.assertIn(f'<a id="{ident}"></a>', text)
             (out / "files/src/v.h.md").write_text(text.replace(f'<a id="{ident}"></a>', ""))
@@ -36,8 +36,9 @@ class RenderTests(unittest.TestCase):
             stage_markdown(cat, out, stage)
             original = (out / "files/src/v.h.md").read_text()
             staged = (stage / "files/src/v.h.md").read_text()
-            self.assertIn('href="../../../../../src/v.h#L1"', original)
+            self.assertIn(f'href="https://github.com/QuasarRay/destiny/blob/{cat["source_revision"]}/src/v.h#L1"', original)
             self.assertIn("_source/src/v.h.html#L1", staged)
+            self.assertNotIn("github.com", staged)
             self.assertIn(f'({cat["records"][0]["id"]})=', staged)
 
     def test_detached_source_links_and_broken_link_detection(self):

@@ -1,8 +1,21 @@
-Original Destiny C++ Reference
-================================
+Destiny architecture and source reference
+=========================================
 
-A source-derived catalog of original Destiny's C++ declarations, macro forms
-and existing comments, including private members and inactive conditional code.
+Review the original Destiny C++ monolith, the distributed services that now
+host gameplay, and the tests that verify behavior across the two implementations.
+
+.. toctree::
+   :maxdepth: 2
+
+   migration/index
+   reference/index
+   about
+
+Original source evidence
+------------------------
+
+The historical catalog includes private declarations, macro forms, comments
+and inactive conditional code from the pinned monolith revision.
 
 .. raw:: html
 
@@ -11,9 +24,3 @@ and existing comments, including private members and inactive conditional code.
    <a href="downloads/coverage.json">Coverage report</a> ·
    <a href="downloads/manifest.json">Source and tool provenance</a> ·
    <a href="downloads/doxygen-evidence.json">Doxygen reconciliation</a></p>
-
-.. toctree::
-   :maxdepth: 2
-
-   reference/index
-   about

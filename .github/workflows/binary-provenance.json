@@ -1,0 +1,31 @@
+{
+  "target": "x86_64-unknown-linux-musl",
+  "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)\nbinary: rustc\ncommit-hash: 2d8144b7880597b6e6d3dfd63a9a9efae3f533d3\ncommit-date: 2026-07-07\nhost: x86_64-unknown-linux-gnu\nrelease: 1.97.0\nLLVM version: 22.1.6",
+  "flags": "-C target-cpu=x86-64",
+  "source": {
+    ".github/workflows/src/cluster.rs": "7a10c75a9f964d75983c14bed0145f8ea8db718b66b248b983b755ab371817c4",
+    ".github/workflows/src/docs.rs": "913beadb92ced691a0f7f34fa6d426445cfc9bb377621aebd9c8792fea6f9afe",
+    ".github/workflows/src/bin/ci-cluster.rs": "450a60f15152c9fe73db2b720afc0db9a26dbfe8f70cbb228be5937c6e4332c1",
+    ".github/workflows/src/acceptance.rs": "9f9807f4df2c3e9e3f4d05a9336c0c369dcb76246037cb3aa28376ce5319ba80",
+    ".github/workflows/src/bin/ci-acceptance.rs": "a01e6969c664fa155dca3005e7f07898125fc35afeffa59c66df0f766d6251f0",
+    ".github/workflows/src/native_package.rs": "9476d6b9eab427b191290ba1847c26e598eaaf6218ab759686191207125864c9",
+    ".github/workflows/src/bin/ci-docs.rs": "3a774fb4dd8fca3a2977aad394c44862b1b8dce6e3c23ce843f6346d184dcfbc",
+    ".github/workflows/src/github.rs": "68c4ed43a42fff6386f745e29ca1b67902d7376478071062b1fe1cc6a2e3a8b0",
+    ".github/workflows/src/provenance.rs": "f1b82d90293b875bd7c8be221536a699a66c1d20169fff3966a16884ab64be5a",
+    ".github/workflows/src/canary.rs": "754993c047919fbaac777db888de8a5d9c015ba6d010d339b925b3f35ce76f31",
+    ".github/workflows/src/stage.rs": "0de59c87bd76c3acdb83285d19842c15626e4e1b37e5e0a585e6be5d793e8f2e",
+    ".github/workflows/src/bin/ci-shadow.rs": "d39aa478c0e84cc5f8d2d735e3c32cdfc6f13ef9407dde089673613f671d163e",
+    ".github/workflows/tests/orchestration.rs": "b9d9403149131ae7fdd23aaca4271084f29d733eb2022bc7d2c8c9420061c735",
+    ".github/workflows/src/bin/ci-package.rs": "cf87519c2189c6dfd9722758bc4fe68d6a2dbdcc9b0f45648a8fae4793648231",
+    ".github/workflows/src/external.rs": "2f53c174869961162f7f3ecce35f056440cab7cee17a6747dc68e9451063792c",
+    ".github/workflows/src/lib.rs": "e5158d27790d27b463675ad06e8ab97a5164d634b990203a3b756f8edae62239",
+    ".github/workflows/src/shadow.rs": "78f380f04325b74dc7312630d812f6099d1f2d2a9bc5ae7e8311f3ed9bc97dd3"
+  },
+  "executables": {
+    "ci-package": "b23e066c56050e0deee5307a275b31f8b816f8ac3ce168a769ba5aa526bace0c",
+    "ci-docs": "7284e74ac4df0aca96e3aeaefcb34c70b84b254836db1c7d7acc76ba2cead10a",
+    "ci-shadow": "ad0b5461f3b61fd691e7fea0789d52594ca545828254700288ce2e77aab1f1e5",
+    "ci-cluster": "552437f9f9db895fc4e1f4aa486dae31dc19e5d69eb38827ae14bcb107885b51",
+    "ci-acceptance": "7ed9c834c04e9f1139c6041af914c08194b344b84223ccbdb5237f8adb40e31d"
+  }
+}

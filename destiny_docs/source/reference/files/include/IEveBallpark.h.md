@@ -10,7 +10,7 @@ Source SHA-256: `5dc182b40553fc2f21e0f264331fe3e71975f8470bc031cf8ba49f8fc560ef2
 
 **macro\_definition** · `s-5e314b815684d5f78658ef6e`
 
-<a href="../../../../../include/IEveBallpark.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L4">Original source, line 4</a>
 
 ```cpp
 #define IEveBallpark_H
@@ -34,7 +34,7 @@ Source SHA-256: `5dc182b40553fc2f21e0f264331fe3e71975f8470bc031cf8ba49f8fc560ef2
 
 **include** · `s-3b02002cc8fc673ddc2154f6`
 
-<a href="../../../../../include/IEveBallpark.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "IEveReferencePoint.h"
@@ -58,7 +58,7 @@ Source SHA-256: `5dc182b40553fc2f21e0f264331fe3e71975f8470bc031cf8ba49f8fc560ef2
 
 **struct** · `s-8bf1fb935e861fe09c685b38`
 
-<a href="../../../../../include/IEveBallpark.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L10">Original source, line 10</a>
 
 ```cpp
 struct Vector3
@@ -92,7 +92,7 @@ struct Vector3
 
 **struct** · `s-f75d68ab3b2a8cc8d47f8b47`
 
-<a href="../../../../../include/IEveBallpark.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L11">Original source, line 11</a>
 
 ```cpp
 struct Vector3d
@@ -118,7 +118,7 @@ struct Vector3d
 
 **macro\_use** · `s-a1392ceba270b0ed54c62375`
 
-<a href="../../../../../include/IEveBallpark.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [IEveBallpark](IEveBallpark.h.md#s-c2bd9f8c78a8b6872e782b15)
 
@@ -148,7 +148,7 @@ BLUE_INTERFACE(IEveBallpark)
 
 **struct** · `s-c2bd9f8c78a8b6872e782b15`
 
-<a href="../../../../../include/IEveBallpark.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L13">Original source, line 13</a>
 
 ```cpp
 BLUE_INTERFACE(IEveBallpark) : IEveReferencePoint
@@ -177,7 +177,7 @@ BLUE_INTERFACE(IEveBallpark) : IEveReferencePoint
 
 **method** · `s-8a7bf5db3aff3deec2dc1c6c`
 
-<a href="../../../../../include/IEveBallpark.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [IEveBallpark](IEveBallpark.h.md#s-c2bd9f8c78a8b6872e782b15)
 
@@ -234,7 +234,7 @@ virtual void Delta(
 
 **parameter** · `s-7b86ed47890cbb518d3d941e`
 
-<a href="../../../../../include/IEveBallpark.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [IEveBallpark::Delta](IEveBallpark.h.md#s-8a7bf5db3aff3deec2dc1c6c)
 
@@ -262,7 +262,7 @@ Vector3* ref
 
 **parameter** · `s-98e15eb6703a49e3a740f363`
 
-<a href="../../../../../include/IEveBallpark.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [IEveBallpark::Delta](IEveBallpark.h.md#s-8a7bf5db3aff3deec2dc1c6c)
 
@@ -290,7 +290,7 @@ Vector3* refSmooth
 
 **parameter** · `s-241b37c26bb7022bc3e5c93f`
 
-<a href="../../../../../include/IEveBallpark.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [IEveBallpark::Delta](IEveBallpark.h.md#s-8a7bf5db3aff3deec2dc1c6c)
 
@@ -318,7 +318,7 @@ Be::Time time
 
 **method** · `s-2b593d2817dd63f55fb52606`
 
-<a href="../../../../../include/IEveBallpark.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [IEveBallpark](IEveBallpark.h.md#s-c2bd9f8c78a8b6872e782b15)
 
@@ -368,7 +368,7 @@ virtual void DeltaVel(
 
 **parameter** · `s-3366aada088bce42352cbbc5`
 
-<a href="../../../../../include/IEveBallpark.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [IEveBallpark::DeltaVel](IEveBallpark.h.md#s-2b593d2817dd63f55fb52606)
 
@@ -396,7 +396,7 @@ Vector3* vel
 
 **parameter** · `s-2b2fe4b674d31b27e7ca39f4`
 
-<a href="../../../../../include/IEveBallpark.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L23">Original source, line 23</a>
 
 Enclosing declaration: [IEveBallpark::DeltaVel](IEveBallpark.h.md#s-2b593d2817dd63f55fb52606)
 
@@ -424,7 +424,7 @@ Be::Time time
 
 **method** · `s-155d1c4d7c8b8f39d4fa547c`
 
-<a href="../../../../../include/IEveBallpark.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [IEveBallpark](IEveBallpark.h.md#s-c2bd9f8c78a8b6872e782b15)
 
@@ -458,7 +458,7 @@ virtual float GetUnitBase(
 
 **method** · `s-f8d4b7743044ef43f728af1a`
 
-<a href="../../../../../include/IEveBallpark.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [IEveBallpark](IEveBallpark.h.md#s-c2bd9f8c78a8b6872e782b15)
 
@@ -501,7 +501,7 @@ virtual void SetUnitBase(
 
 **parameter** · `s-482ce2d5de13d51d187bc1b3`
 
-<a href="../../../../../include/IEveBallpark.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/include/IEveBallpark.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [IEveBallpark::SetUnitBase](IEveBallpark.h.md#s-f8d4b7743044ef43f728af1a)
 

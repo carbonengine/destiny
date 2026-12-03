@@ -10,7 +10,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **include** · `s-fe5df01472c6abb06f34d739`
 
-<a href="../../../../../src/version.h#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L3">Original source, line 3</a>
 
 ```cpp
 #include "windows.h"
@@ -26,7 +26,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-96b13b28f9762f25a4a750ba`
 
-<a href="../../../../../src/version.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L5">Original source, line 5</a>
 
 ```cpp
 #define EVEFILEDESC "CCP Destiny Library\0"
@@ -44,7 +44,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-f7e2aaacc8608a41d895683d`
 
-<a href="../../../../../src/version.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L7">Original source, line 7</a>
 
 ```cpp
 #define EVEINTFILENAME "destiny\0"
@@ -69,7 +69,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-d003965736c69a55815e6e07`
 
-<a href="../../../../../src/version.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L8">Original source, line 8</a>
 
 ```cpp
 #define EVEFILENAME "destiny.dll\0"
@@ -94,7 +94,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-9e26db3b95cfd752aee15b50`
 
-<a href="../../../../../src/version.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L10">Original source, line 10</a>
 
 ```cpp
 #define EVEINTFILENAME "destiny_d\0"
@@ -121,7 +121,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-b117c544d22a6b667bf2712a`
 
-<a href="../../../../../src/version.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L11">Original source, line 11</a>
 
 ```cpp
 #define EVEFILENAME "destiny_d.dll\0"
@@ -148,7 +148,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **macro\_definition** · `s-ab8d686d193b148043be0b19`
 
-<a href="../../../../../src/version.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L13">Original source, line 13</a>
 
 ```cpp
 #define EVEFILETYPE VFT_DLL
@@ -166,7 +166,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **include** · `s-5f86a3efe4e5998a91938c90`
 
-<a href="../../../../../src/version.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L15">Original source, line 15</a>
 
 ```cpp
 #include "autoversion.h"
@@ -182,7 +182,7 @@ Source SHA-256: `c3f96d0c1bb042d8b962d55de3b36aaa15e5af7e9d008417ea72122cf1de3b6
 
 **include** · `s-35e927b2dc22b37be98e346e`
 
-<a href="../../../../../src/version.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/version.h#L17">Original source, line 17</a>
 
 ```cpp
 #include <../version/evebuildver.h>

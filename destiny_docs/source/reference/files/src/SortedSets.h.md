@@ -10,7 +10,7 @@ Source SHA-256: `8d1482f2204b28d7bc16827b460432708d0ef4e36eb95faeae37c88618326cf
 
 **macro\_definition** · `s-c290dcbc5949995dc16c5ff2`
 
-<a href="../../../../../src/SortedSets.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L4">Original source, line 4</a>
 
 ```cpp
 #define DST_SORTEDSETS_H
@@ -34,7 +34,7 @@ Source SHA-256: `8d1482f2204b28d7bc16827b460432708d0ef4e36eb95faeae37c88618326cf
 
 **include** · `s-841e963b9f7423a8f494e856`
 
-<a href="../../../../../src/SortedSets.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L6">Original source, line 6</a>
 
 ```cpp
 #include <set>
@@ -58,7 +58,7 @@ Source SHA-256: `8d1482f2204b28d7bc16827b460432708d0ef4e36eb95faeae37c88618326cf
 
 **class** · `s-31073f076a92852fe0dcba82`
 
-<a href="../../../../../src/SortedSets.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L8">Original source, line 8</a>
 
 ```cpp
 class Box
@@ -84,7 +84,7 @@ class Box
 
 **class** · `s-3606f313179b5c84d3cac437`
 
-<a href="../../../../../src/SortedSets.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L9">Original source, line 9</a>
 
 ```cpp
 class Ball
@@ -110,7 +110,7 @@ class Ball
 
 **class** · `s-d8c0679d9480575f7ca3f48f`
 
-<a href="../../../../../src/SortedSets.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L10">Original source, line 10</a>
 
 ```cpp
 class StaticCollidable
@@ -136,7 +136,7 @@ class StaticCollidable
 
 **class** · `s-32d832bc0ea6b27f58da81d2`
 
-<a href="../../../../../src/SortedSets.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L12">Original source, line 12</a>
 
 ```cpp
 class BoxSortComparer
@@ -162,7 +162,7 @@ class BoxSortComparer
 
 **operator** · `s-3bd64c3305a99bdf1444d761`
 
-<a href="../../../../../src/SortedSets.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [BoxSortComparer](SortedSets.h.md#s-32d832bc0ea6b27f58da81d2)
 
@@ -209,7 +209,7 @@ bool operator () (const Box* x, const Box* y) const;
 
 **parameter** · `s-9e5106cd275b18167bc4695d`
 
-<a href="../../../../../src/SortedSets.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [BoxSortComparer::operator \(\)](SortedSets.h.md#s-3bd64c3305a99bdf1444d761)
 
@@ -237,7 +237,7 @@ const Box* x
 
 **parameter** · `s-8cd5bd05edb710babc95bfe9`
 
-<a href="../../../../../src/SortedSets.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [BoxSortComparer::operator \(\)](SortedSets.h.md#s-3bd64c3305a99bdf1444d761)
 
@@ -265,7 +265,7 @@ const Box* y
 
 **typedef** · `s-49f0dbd1a1e1c6c01ee31ec2`
 
-<a href="../../../../../src/SortedSets.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L17">Original source, line 17</a>
 
 ```cpp
 typedef std::set<Box*, BoxSortComparer> SortedSetOfBoxes;
@@ -291,7 +291,7 @@ typedef std::set<Box*, BoxSortComparer> SortedSetOfBoxes;
 
 **class** · `s-c6f5d571b38635884b448c05`
 
-<a href="../../../../../src/SortedSets.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L19">Original source, line 19</a>
 
 ```cpp
 class BallSortComparer
@@ -317,7 +317,7 @@ class BallSortComparer
 
 **operator** · `s-1313041053f02c6a6ab21e88`
 
-<a href="../../../../../src/SortedSets.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [BallSortComparer](SortedSets.h.md#s-c6f5d571b38635884b448c05)
 
@@ -364,7 +364,7 @@ bool operator () (const Ball* x, const Ball* y) const;
 
 **parameter** · `s-6a2a7b26c6a257baa4e2bf1c`
 
-<a href="../../../../../src/SortedSets.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [BallSortComparer::operator \(\)](SortedSets.h.md#s-1313041053f02c6a6ab21e88)
 
@@ -392,7 +392,7 @@ const Ball* x
 
 **parameter** · `s-a0a129dd9c8f588aabd23f57`
 
-<a href="../../../../../src/SortedSets.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [BallSortComparer::operator \(\)](SortedSets.h.md#s-1313041053f02c6a6ab21e88)
 
@@ -420,7 +420,7 @@ const Ball* y
 
 **typedef** · `s-fa40fc3482f68ad1f748e111`
 
-<a href="../../../../../src/SortedSets.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L24">Original source, line 24</a>
 
 ```cpp
 typedef std::set<Ball*, BallSortComparer> SortedSetOfBalls;
@@ -446,7 +446,7 @@ typedef std::set<Ball*, BallSortComparer> SortedSetOfBalls;
 
 **class** · `s-1cb465a47f3209652f49687c`
 
-<a href="../../../../../src/SortedSets.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L26">Original source, line 26</a>
 
 ```cpp
 class StaticCollidableSortComparer
@@ -472,7 +472,7 @@ class StaticCollidableSortComparer
 
 **operator** · `s-e657695df62389f2159b2404`
 
-<a href="../../../../../src/SortedSets.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [StaticCollidableSortComparer](SortedSets.h.md#s-1cb465a47f3209652f49687c)
 
@@ -519,7 +519,7 @@ bool operator () (const StaticCollidable* x, const StaticCollidable* y) const;
 
 **parameter** · `s-79c8d1df67ec3f5b0b29003a`
 
-<a href="../../../../../src/SortedSets.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [StaticCollidableSortComparer::operator \(\)](SortedSets.h.md#s-e657695df62389f2159b2404)
 
@@ -547,7 +547,7 @@ const StaticCollidable* x
 
 **parameter** · `s-f58b0bde39e5c287e1920f40`
 
-<a href="../../../../../src/SortedSets.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [StaticCollidableSortComparer::operator \(\)](SortedSets.h.md#s-e657695df62389f2159b2404)
 
@@ -575,7 +575,7 @@ const StaticCollidable* y
 
 **typedef** · `s-c03bf2698902fa9831303614`
 
-<a href="../../../../../src/SortedSets.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/SortedSets.h#L31">Original source, line 31</a>
 
 ```cpp
 typedef std::set<StaticCollidable*, StaticCollidableSortComparer> SortedSetOfStaticCollidables;

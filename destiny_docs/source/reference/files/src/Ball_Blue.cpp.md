@@ -10,7 +10,7 @@ Source SHA-256: `cff5977cfabb09dfc69de51b90470ea5329ea8bc22971dada402f06db9fd018
 
 **include** · `s-5ed8c8d96424171ac025ddd5`
 
-<a href="../../../../../src/Ball_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `cff5977cfabb09dfc69de51b90470ea5329ea8bc22971dada402f06db9fd018
 
 **include** · `s-442dc5c825c48b5e728863fc`
 
-<a href="../../../../../src/Ball_Blue.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L5">Original source, line 5</a>
 
 ```cpp
 #include "Ball.h"
@@ -38,7 +38,7 @@ Source SHA-256: `cff5977cfabb09dfc69de51b90470ea5329ea8bc22971dada402f06db9fd018
 
 **include** · `s-9949be1c441eae495d1bf803`
 
-<a href="../../../../../src/Ball_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -50,7 +50,7 @@ Source SHA-256: `cff5977cfabb09dfc69de51b90470ea5329ea8bc22971dada402f06db9fd018
 
 **method** · `s-56f0fb75b84adf34c498c1dc`
 
-<a href="../../../../../src/Ball_Blue.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L8">Original source, line 8</a>
 
 ```cpp
 const Be::ClassInfo* Ball::ExposeToBlue()
@@ -72,7 +72,7 @@ const Be::ClassInfo* Ball::ExposeToBlue()
 
 **macro\_use** · `s-2a515a6bfe638e45cae283f7`
 
-<a href="../../../../../src/Ball_Blue.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -96,7 +96,7 @@ EXPOSURE_BEGIN(Ball, "")
 
 **macro\_use** · `s-918aeb5ab906e113e8943258`
 
-<a href="../../../../../src/Ball_Blue.cpp#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L12">Original source, line 12</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -119,7 +119,7 @@ MAP_INTERFACE(INotify)
 
 **macro\_use** · `s-08e58b4f1dc12ef0ea8aa00b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L13">Original source, line 13</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -142,7 +142,7 @@ MAP_INTERFACE(IBall)
 
 **macro\_use** · `s-46b5788f93dec98a10736658`
 
-<a href="../../../../../src/Ball_Blue.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L14">Original source, line 14</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -165,7 +165,7 @@ MAP_INTERFACE(Ball)
 
 **macro\_use** · `s-7f1a16210e58753796d72b26`
 
-<a href="../../../../../src/Ball_Blue.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L19">Original source, line 19</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -197,7 +197,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-ce021bdb6153129193539f41`
 
-<a href="../../../../../src/Ball_Blue.cpp#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L29">Original source, line 29</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -229,7 +229,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-a5a7083b1928815d2e948221`
 
-<a href="../../../../../src/Ball_Blue.cpp#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L39">Original source, line 39</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -261,7 +261,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-0166fccfe22ef7ae09757041`
 
-<a href="../../../../../src/Ball_Blue.cpp#L49">Original source, line 49</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L49">Original source, line 49</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -293,7 +293,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-02022c3a53cb4c4167cbc93d`
 
-<a href="../../../../../src/Ball_Blue.cpp#L59">Original source, line 59</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L59">Original source, line 59</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -323,7 +323,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-e7a20324bdb173ccb2a8dbee`
 
-<a href="../../../../../src/Ball_Blue.cpp#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L67">Original source, line 67</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -355,7 +355,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-a2819b05fee89de831a48e47`
 
-<a href="../../../../../src/Ball_Blue.cpp#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L77">Original source, line 77</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -387,7 +387,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-9720e220b86cd644719ee0d7`
 
-<a href="../../../../../src/Ball_Blue.cpp#L87">Original source, line 87</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L87">Original source, line 87</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -419,7 +419,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-6d35a858adbc9e306fe6a863`
 
-<a href="../../../../../src/Ball_Blue.cpp#L97">Original source, line 97</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L97">Original source, line 97</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -451,7 +451,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e7bf12c03f5d98bf0d69cedf`
 
-<a href="../../../../../src/Ball_Blue.cpp#L107">Original source, line 107</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L107">Original source, line 107</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -483,7 +483,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-1953c65fe8600c59165c5121`
 
-<a href="../../../../../src/Ball_Blue.cpp#L117">Original source, line 117</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L117">Original source, line 117</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -515,7 +515,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-21b193fc0b7971f3b9db3b0e`
 
-<a href="../../../../../src/Ball_Blue.cpp#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L127">Original source, line 127</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -547,7 +547,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-0cce95af54847dcded6bfbeb`
 
-<a href="../../../../../src/Ball_Blue.cpp#L137">Original source, line 137</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L137">Original source, line 137</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -579,7 +579,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bfcfeb2a7af4d7119c217da4`
 
-<a href="../../../../../src/Ball_Blue.cpp#L147">Original source, line 147</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L147">Original source, line 147</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -611,7 +611,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-b6a4ceaa4eb854c57fc98f6d`
 
-<a href="../../../../../src/Ball_Blue.cpp#L157">Original source, line 157</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L157">Original source, line 157</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -643,7 +643,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bf2eab9e61cd984877736e91`
 
-<a href="../../../../../src/Ball_Blue.cpp#L167">Original source, line 167</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L167">Original source, line 167</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -675,7 +675,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-bfde8f43fb4162fe51112174`
 
-<a href="../../../../../src/Ball_Blue.cpp#L178">Original source, line 178</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L178">Original source, line 178</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -707,7 +707,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-ea095f4f64e6762647040dca`
 
-<a href="../../../../../src/Ball_Blue.cpp#L189">Original source, line 189</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L189">Original source, line 189</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -739,7 +739,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-79f6416e3fbf8b3fa568a019`
 
-<a href="../../../../../src/Ball_Blue.cpp#L200">Original source, line 200</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L200">Original source, line 200</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -771,7 +771,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-4332a3b3397e3b5436582dd0`
 
-<a href="../../../../../src/Ball_Blue.cpp#L211">Original source, line 211</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L211">Original source, line 211</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -803,7 +803,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-5ecf1afe724cab19302e6bb4`
 
-<a href="../../../../../src/Ball_Blue.cpp#L221">Original source, line 221</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L221">Original source, line 221</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -833,7 +833,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-6fca8340883f1cf497e3ed97`
 
-<a href="../../../../../src/Ball_Blue.cpp#L229">Original source, line 229</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L229">Original source, line 229</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -863,7 +863,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-65e176001a97fec969ca9233`
 
-<a href="../../../../../src/Ball_Blue.cpp#L237">Original source, line 237</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L237">Original source, line 237</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -893,7 +893,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-d9cf7de2e606a1cfff68f670`
 
-<a href="../../../../../src/Ball_Blue.cpp#L245">Original source, line 245</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L245">Original source, line 245</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -923,7 +923,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-8a4464d0b05914f11d6895d4`
 
-<a href="../../../../../src/Ball_Blue.cpp#L253">Original source, line 253</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L253">Original source, line 253</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -953,7 +953,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-69a465294ca1bbf162877ab4`
 
-<a href="../../../../../src/Ball_Blue.cpp#L261">Original source, line 261</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L261">Original source, line 261</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -983,7 +983,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-c1254a36acc60b8f09a285f5`
 
-<a href="../../../../../src/Ball_Blue.cpp#L269">Original source, line 269</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L269">Original source, line 269</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1013,7 +1013,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-da0752477a3e357d228dbe23`
 
-<a href="../../../../../src/Ball_Blue.cpp#L277">Original source, line 277</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L277">Original source, line 277</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1045,7 +1045,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-08592a3f19daf45eb7ab48bd`
 
-<a href="../../../../../src/Ball_Blue.cpp#L287">Original source, line 287</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L287">Original source, line 287</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1077,7 +1077,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-c4dcae92e07ec2b41917c2af`
 
-<a href="../../../../../src/Ball_Blue.cpp#L297">Original source, line 297</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L297">Original source, line 297</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1109,7 +1109,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-0f895b832fdf84f4b8ae49c9`
 
-<a href="../../../../../src/Ball_Blue.cpp#L308">Original source, line 308</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L308">Original source, line 308</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1141,7 +1141,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-23a8c1adaa17af7efb96ade6`
 
-<a href="../../../../../src/Ball_Blue.cpp#L319">Original source, line 319</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L319">Original source, line 319</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1171,7 +1171,7 @@ MAP_ATTRIBUTE(
 
 **macro\_use** · `s-80a80e1ba7ae979d1e398302`
 
-<a href="../../../../../src/Ball_Blue.cpp#L327">Original source, line 327</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L327">Original source, line 327</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1203,7 +1203,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-d31b32425d3a64a19011b63f`
 
-<a href="../../../../../src/Ball_Blue.cpp#L336">Original source, line 336</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L336">Original source, line 336</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1237,7 +1237,7 @@ MAP_ATTRIBUTE_WITH_CHOOSER
 
 **macro\_use** · `s-1b4c8b4106393aa6fbde93cf`
 
-<a href="../../../../../src/Ball_Blue.cpp#L347">Original source, line 347</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L347">Original source, line 347</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1269,7 +1269,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-cb628a43f1280e34cb1d1caa`
 
-<a href="../../../../../src/Ball_Blue.cpp#L357">Original source, line 357</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L357">Original source, line 357</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1301,7 +1301,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-225479a007edb3bd31910edf`
 
-<a href="../../../../../src/Ball_Blue.cpp#L367">Original source, line 367</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L367">Original source, line 367</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1333,7 +1333,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-e16c88c64de41f9bb661e1a9`
 
-<a href="../../../../../src/Ball_Blue.cpp#L376">Original source, line 376</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L376">Original source, line 376</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1365,7 +1365,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-7a3bbc3cb888b248953c2bec`
 
-<a href="../../../../../src/Ball_Blue.cpp#L386">Original source, line 386</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L386">Original source, line 386</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1397,7 +1397,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-91a0c6dfb8aee31325556776`
 
-<a href="../../../../../src/Ball_Blue.cpp#L398">Original source, line 398</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L398">Original source, line 398</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1429,7 +1429,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-0e8e0016cddce4b90f97d155`
 
-<a href="../../../../../src/Ball_Blue.cpp#L408">Original source, line 408</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L408">Original source, line 408</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1461,7 +1461,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-b8e33cdc02ca5231bf5c5b7c`
 
-<a href="../../../../../src/Ball_Blue.cpp#L418">Original source, line 418</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L418">Original source, line 418</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1493,7 +1493,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-1578ef91c2bbbf067531799d`
 
-<a href="../../../../../src/Ball_Blue.cpp#L427">Original source, line 427</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L427">Original source, line 427</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1525,7 +1525,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-da6d305fb3c2677a73f698da`
 
-<a href="../../../../../src/Ball_Blue.cpp#L436">Original source, line 436</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L436">Original source, line 436</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1557,7 +1557,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-2d868ac2a2ba20107cad35e0`
 
-<a href="../../../../../src/Ball_Blue.cpp#L445">Original source, line 445</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L445">Original source, line 445</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1589,7 +1589,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-5024e33b674f6dc7b85fb5dd`
 
-<a href="../../../../../src/Ball_Blue.cpp#L453">Original source, line 453</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L453">Original source, line 453</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1621,7 +1621,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-8e12e6e8d9199308ebfb8e8b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L461">Original source, line 461</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L461">Original source, line 461</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1653,7 +1653,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-65fcd61644baa53dac2a2248`
 
-<a href="../../../../../src/Ball_Blue.cpp#L472">Original source, line 472</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L472">Original source, line 472</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1685,7 +1685,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-ddecd0795ecf0c1577a27cf2`
 
-<a href="../../../../../src/Ball_Blue.cpp#L482">Original source, line 482</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L482">Original source, line 482</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1715,7 +1715,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-cc1f746f4ad8a97711a13423`
 
-<a href="../../../../../src/Ball_Blue.cpp#L489">Original source, line 489</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L489">Original source, line 489</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1745,7 +1745,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-50cb4106c5560b300249fb0b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L496">Original source, line 496</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L496">Original source, line 496</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1775,7 +1775,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-95f92881e0646a61eab31652`
 
-<a href="../../../../../src/Ball_Blue.cpp#L503">Original source, line 503</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L503">Original source, line 503</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1805,7 +1805,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-17bf6317936e0bdf62db9b7b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L510">Original source, line 510</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L510">Original source, line 510</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1835,7 +1835,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-147b205090725f0e9451737b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L516">Original source, line 516</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L516">Original source, line 516</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1865,7 +1865,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-7252932c8dab74e62dd34dd3`
 
-<a href="../../../../../src/Ball_Blue.cpp#L522">Original source, line 522</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L522">Original source, line 522</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1895,7 +1895,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-3339f2ac3d6ec3ee1a81bd1f`
 
-<a href="../../../../../src/Ball_Blue.cpp#L528">Original source, line 528</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L528">Original source, line 528</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1925,7 +1925,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-3c1d854c31054e61e7f7ee54`
 
-<a href="../../../../../src/Ball_Blue.cpp#L534">Original source, line 534</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L534">Original source, line 534</a>
 
 Enclosing declaration: [Ball::ExposeToBlue](Ball_Blue.cpp.md#s-56f0fb75b84adf34c498c1dc)
 
@@ -1948,7 +1948,7 @@ EXPOSURE_END()
 
 **method** · `s-8f4665c10d4a51c75514102c`
 
-<a href="../../../../../src/Ball_Blue.cpp#L538">Original source, line 538</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L538">Original source, line 538</a>
 
 ```cpp
 const Be::ClassInfo* ClientBall::ExposeToBlue()
@@ -1970,7 +1970,7 @@ const Be::ClassInfo* ClientBall::ExposeToBlue()
 
 **macro\_use** · `s-af7c7aaaf08e9fcc4afd9f19`
 
-<a href="../../../../../src/Ball_Blue.cpp#L541">Original source, line 541</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L541">Original source, line 541</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -1994,7 +1994,7 @@ EXPOSURE_BEGIN(ClientBall, "")
 
 **macro\_use** · `s-6e2ab9fa0b0839f043d94335`
 
-<a href="../../../../../src/Ball_Blue.cpp#L542">Original source, line 542</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L542">Original source, line 542</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2017,7 +2017,7 @@ MAP_INTERFACE(ITriQuaternionFunction)
 
 **macro\_use** · `s-ffafbc8884eb721dc1e0ca1b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L543">Original source, line 543</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L543">Original source, line 543</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2040,7 +2040,7 @@ MAP_INTERFACE(ITriVectorFunction)
 
 **macro\_use** · `s-011e071a5ef510d4f9493a0c`
 
-<a href="../../../../../src/Ball_Blue.cpp#L544">Original source, line 544</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L544">Original source, line 544</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2063,7 +2063,7 @@ MAP_INTERFACE(IEveReferencePoint)
 
 **macro\_use** · `s-55e73c6d54d37d62f2409e14`
 
-<a href="../../../../../src/Ball_Blue.cpp#L545">Original source, line 545</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L545">Original source, line 545</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2086,7 +2086,7 @@ MAP_INTERFACE(ClientBall)
 
 **macro\_use** · `s-2a48a291d52a2f39b639d5d3`
 
-<a href="../../../../../src/Ball_Blue.cpp#L548">Original source, line 548</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L548">Original source, line 548</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2118,7 +2118,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-c3836eeabeb484e233683f9c`
 
-<a href="../../../../../src/Ball_Blue.cpp#L556">Original source, line 556</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L556">Original source, line 556</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2148,7 +2148,7 @@ MAP_PROPERTY_READONLY
 
 **macro\_use** · `s-4664847378cfca596d172866`
 
-<a href="../../../../../src/Ball_Blue.cpp#L563">Original source, line 563</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L563">Original source, line 563</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2178,7 +2178,7 @@ MAP_PROPERTY_READONLY
 
 **macro\_use** · `s-f3feba98a977430d1d8d86be`
 
-<a href="../../../../../src/Ball_Blue.cpp#L570">Original source, line 570</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L570">Original source, line 570</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2210,7 +2210,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-4831cd60aad6c4dd0cdd1576`
 
-<a href="../../../../../src/Ball_Blue.cpp#L578">Original source, line 578</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L578">Original source, line 578</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2242,7 +2242,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-a3918f655aab35af69f21b81`
 
-<a href="../../../../../src/Ball_Blue.cpp#L586">Original source, line 586</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L586">Original source, line 586</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2274,7 +2274,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-c6143b8f2882ec9e169a0a1e`
 
-<a href="../../../../../src/Ball_Blue.cpp#L594">Original source, line 594</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L594">Original source, line 594</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2306,7 +2306,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-532b1947d373168504026f0f`
 
-<a href="../../../../../src/Ball_Blue.cpp#L602">Original source, line 602</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L602">Original source, line 602</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2336,7 +2336,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-332c1e3ae3b805d1bbc48f77`
 
-<a href="../../../../../src/Ball_Blue.cpp#L609">Original source, line 609</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L609">Original source, line 609</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 
@@ -2366,7 +2366,7 @@ MAP_METHOD_AND_WRAP
 
 **macro\_use** · `s-e3661d497c62b04d8237727b`
 
-<a href="../../../../../src/Ball_Blue.cpp#L616">Original source, line 616</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Ball_Blue.cpp#L616">Original source, line 616</a>
 
 Enclosing declaration: [ClientBall::ExposeToBlue](Ball_Blue.cpp.md#s-8f4665c10d4a51c75514102c)
 

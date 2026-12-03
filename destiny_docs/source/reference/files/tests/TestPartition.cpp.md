@@ -10,7 +10,7 @@ Source SHA-256: `5a79644d159a425515a3464322473e05160c472dc6b65c769c2f2d27440ff8f
 
 **include** · `s-f38a45f4e8a64fe98089ad0c`
 
-<a href="../../../../../tests/TestPartition.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `5a79644d159a425515a3464322473e05160c472dc6b65c769c2f2d27440ff8f
 
 **macro\_use** · `s-2f5550f7c973df06c6b83e77`
 
-<a href="../../../../../tests/TestPartition.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L5">Original source, line 5</a>
 
 Enclosing declaration: [PartitionKeyHash.SeparatesCoordinatesThatPreviouslyCollided](TestPartition.cpp.md#s-3d2ddbd4e269c729698925c1)
 
@@ -50,7 +50,7 @@ TEST(PartitionKeyHash, SeparatesCoordinatesThatPreviouslyCollided)
 
 **test** · `s-3d2ddbd4e269c729698925c1`
 
-<a href="../../../../../tests/TestPartition.cpp#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L5">Original source, line 5</a>
 
 ```cpp
 TEST(PartitionKeyHash, SeparatesCoordinatesThatPreviouslyCollided)
@@ -69,7 +69,7 @@ TEST(PartitionKeyHash, SeparatesCoordinatesThatPreviouslyCollided)
 
 **local** · `s-65baf2dafdf9993e439b27c2`
 
-<a href="../../../../../tests/TestPartition.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L7">Original source, line 7</a>
 
 Enclosing declaration: [PartitionKeyHash.SeparatesCoordinatesThatPreviouslyCollided](TestPartition.cpp.md#s-3d2ddbd4e269c729698925c1)
 
@@ -94,7 +94,7 @@ const Key first(1, 0, 0, 16);
 
 **local** · `s-c304b75fca836bc4a336be46`
 
-<a href="../../../../../tests/TestPartition.cpp#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L8">Original source, line 8</a>
 
 Enclosing declaration: [PartitionKeyHash.SeparatesCoordinatesThatPreviouslyCollided](TestPartition.cpp.md#s-3d2ddbd4e269c729698925c1)
 
@@ -119,7 +119,7 @@ const Key second(0, 2, 0, 16);
 
 **macro\_use** · `s-11117fab987a42b16a220196`
 
-<a href="../../../../../tests/TestPartition.cpp#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/tests/TestPartition.cpp#L12">Original source, line 12</a>
 
 Enclosing declaration: [PartitionKeyHash.SeparatesCoordinatesThatPreviouslyCollided](TestPartition.cpp.md#s-3d2ddbd4e269c729698925c1)
 

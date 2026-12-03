@@ -1,0 +1,10 @@
+#!/usr/bin/env pwsh
+# Git invokes this automatically after: git config --local core.hooksPath .githooks
+# The hook deliberately does not compile or interpret CI logic.
+$ErrorActionPreference = 'Stop'
+$binary = './.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow'
+if (-not (Test-Path -LiteralPath $binary -PathType Leaf)) {
+    throw 'Missing local CI executable. Run ./tools/Install-RustWorkflows.ps1 first.'
+}
+& $binary prepush
+exit $LASTEXITCODE

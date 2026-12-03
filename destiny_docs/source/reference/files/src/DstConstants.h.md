@@ -10,7 +10,7 @@ Source SHA-256: `4994095815eb73505e465c0dd1c9f87ac46a7977dfe7453c0c30ac48df085d0
 
 **macro\_definition** · `s-c48137dc38c46d93ce33a704`
 
-<a href="../../../../../src/DstConstants.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _DSTCONSTANTS_H_
@@ -34,7 +34,7 @@ Source SHA-256: `4994095815eb73505e465c0dd1c9f87ac46a7977dfe7453c0c30ac48df085d0
 
 **include** · `s-950d164364fb58ab6d00a010`
 
-<a href="../../../../../src/DstConstants.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "IDstConstants.h"
@@ -58,7 +58,7 @@ Source SHA-256: `4994095815eb73505e465c0dd1c9f87ac46a7977dfe7453c0c30ac48df085d0
 
 **function** · `s-f1b72d156f6267eead1fba22`
 
-<a href="../../../../../src/DstConstants.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L8">Original source, line 8</a>
 
 ```cpp
 void AddDstConstants(PyObject *d);
@@ -92,7 +92,7 @@ void AddDstConstants(PyObject *d);
 
 **parameter** · `s-5d44f8e613c99ac544b6b29c`
 
-<a href="../../../../../src/DstConstants.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L8">Original source, line 8</a>
 
 Enclosing declaration: [AddDstConstants](DstConstants.h.md#s-f1b72d156f6267eead1fba22)
 
@@ -119,7 +119,7 @@ PyObject *d
 
 **macro\_definition** · `s-7d183d662a5f5dbc09d88704`
 
-<a href="../../../../../src/DstConstants.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L10">Original source, line 10</a>
 
 ```cpp
 #define VAL(v) BeCast(v)
@@ -145,7 +145,7 @@ PyObject *d
 
 **macro\_definition** · `s-898ba9559b9ad95e19dd9e93`
 
-<a href="../../../../../src/DstConstants.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L12">Original source, line 12</a>
 
 ```cpp
 #define KV(_k, _d)\
@@ -172,7 +172,7 @@ PyObject *d
 
 **variable** · `s-8a7749244cb039a9e55cccb9`
 
-<a href="../../../../../src/DstConstants.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L16">Original source, line 16</a>
 
 ```cpp
 static Be::VarChooser DstConstants[] =
@@ -225,7 +225,7 @@ static Be::VarChooser DstConstants[] =
 
 **macro\_use** · `s-b5ddbb889c0ec433d7c22bfe`
 
-<a href="../../../../../src/DstConstants.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [DstConstants](DstConstants.h.md#s-8a7749244cb039a9e55cccb9)
 
@@ -255,7 +255,7 @@ VAL(DSTLOCALBALLS)
 
 **macro\_use** · `s-0cda0c4b93811e98d37a12b8`
 
-<a href="../../../../../src/DstConstants.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [DstConstants](DstConstants.h.md#s-8a7749244cb039a9e55cccb9)
 
@@ -285,7 +285,7 @@ VAL(DSTNORMALCLOAK)
 
 **macro\_use** · `s-59f263bc1e0e563102f5ee16`
 
-<a href="../../../../../src/DstConstants.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [DstConstants](DstConstants.h.md#s-8a7749244cb039a9e55cccb9)
 
@@ -315,7 +315,7 @@ VAL(DSTRESTORECLOAK)
 
 **macro\_use** · `s-bd74b74cf2654325e7f3f33d`
 
-<a href="../../../../../src/DstConstants.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [DstConstants](DstConstants.h.md#s-8a7749244cb039a9e55cccb9)
 
@@ -345,7 +345,7 @@ VAL(DSTGMCLOAK)
 
 **macro\_use** · `s-7eedf3ce2bac97ba14986ca9`
 
-<a href="../../../../../src/DstConstants.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L40">Original source, line 40</a>
 
 ```cpp
 BLUE_REGISTER_ENUM( "DstConstants", DSTCONSTANTS, DstConstants )
@@ -375,7 +375,7 @@ BLUE_REGISTER_ENUM( "DstConstants", DSTCONSTANTS, DstConstants )
 
 **variable** · `s-a347b22383ba9de6c93c5c4c`
 
-<a href="../../../../../src/DstConstants.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L42">Original source, line 42</a>
 
 ```cpp
 static Be::VarChooser DstBallMode[] =
@@ -473,7 +473,7 @@ static Be::VarChooser DstBallMode[] =
 
 **macro\_use** · `s-bf1c5318c3cfd28310ea1f8d`
 
-<a href="../../../../../src/DstConstants.h#L46">Original source, line 46</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L46">Original source, line 46</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -503,7 +503,7 @@ VAL(DSTBALL_GOTO)
 
 **macro\_use** · `s-adc7242550eb40da4224aa1a`
 
-<a href="../../../../../src/DstConstants.h#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L51">Original source, line 51</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -533,7 +533,7 @@ VAL(DSTBALL_FOLLOW)
 
 **macro\_use** · `s-bbdbeeed416101c27b076caa`
 
-<a href="../../../../../src/DstConstants.h#L56">Original source, line 56</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L56">Original source, line 56</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -563,7 +563,7 @@ VAL(DSTBALL_STOP)
 
 **macro\_use** · `s-fd5316f5c00943a54a4a371d`
 
-<a href="../../../../../src/DstConstants.h#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L61">Original source, line 61</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -593,7 +593,7 @@ VAL(DSTBALL_WARP)
 
 **macro\_use** · `s-867afb70a04852a883bc44a7`
 
-<a href="../../../../../src/DstConstants.h#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L66">Original source, line 66</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -623,7 +623,7 @@ VAL(DSTBALL_ORBIT)
 
 **macro\_use** · `s-88e1b58919dadbcea7c80433`
 
-<a href="../../../../../src/DstConstants.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -653,7 +653,7 @@ VAL(DSTBALL_MISSILE)
 
 **macro\_use** · `s-08622a1918039579285b57e4`
 
-<a href="../../../../../src/DstConstants.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L76">Original source, line 76</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -683,7 +683,7 @@ VAL(DSTBALL_MUSHROOM)
 
 **macro\_use** · `s-31d745823579998ffe00b279`
 
-<a href="../../../../../src/DstConstants.h#L81">Original source, line 81</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L81">Original source, line 81</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -713,7 +713,7 @@ VAL(DSTBALL_BOID)
 
 **macro\_use** · `s-4853b1dfb557cf4c3b0661f3`
 
-<a href="../../../../../src/DstConstants.h#L86">Original source, line 86</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L86">Original source, line 86</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -743,7 +743,7 @@ VAL(DSTBALL_TROLL)
 
 **macro\_use** · `s-3de2c8e18bc7950b49bd11ea`
 
-<a href="../../../../../src/DstConstants.h#L91">Original source, line 91</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L91">Original source, line 91</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -773,7 +773,7 @@ VAL(DSTBALL_FIELD)
 
 **macro\_use** · `s-941914c75477d585fafa0fb7`
 
-<a href="../../../../../src/DstConstants.h#L96">Original source, line 96</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L96">Original source, line 96</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -803,7 +803,7 @@ VAL(DSTBALL_MINIBALL)
 
 **macro\_use** · `s-a473d4b84dbcc156de3ff4ea`
 
-<a href="../../../../../src/DstConstants.h#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L101">Original source, line 101</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -833,7 +833,7 @@ VAL(DSTBALL_RIGID)
 
 **macro\_use** · `s-efcac27d674159850f5fe4f6`
 
-<a href="../../../../../src/DstConstants.h#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L106">Original source, line 106</a>
 
 Enclosing declaration: [DstBallMode](DstConstants.h.md#s-a347b22383ba9de6c93c5c4c)
 
@@ -863,7 +863,7 @@ VAL(DSTBALL_FORMATION)
 
 **macro\_use** · `s-67297e2b22aad218a010796f`
 
-<a href="../../../../../src/DstConstants.h#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L111">Original source, line 111</a>
 
 ```cpp
 BLUE_REGISTER_ENUM( "DstBallMode", DSTBALLMODE, DstBallMode )
@@ -893,7 +893,7 @@ BLUE_REGISTER_ENUM( "DstBallMode", DSTBALLMODE, DstBallMode )
 
 **variable** · `s-f91e2ed9ab33468dc18833a4`
 
-<a href="../../../../../src/DstConstants.h#L113">Original source, line 113</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L113">Original source, line 113</a>
 
 ```cpp
 static Be::VarChooser DstEventTypeChooser[] =
@@ -937,7 +937,7 @@ static Be::VarChooser DstEventTypeChooser[] =
 
 **macro\_use** · `s-2e690a11e8e2e74ab644d10b`
 
-<a href="../../../../../src/DstConstants.h#L115">Original source, line 115</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L115">Original source, line 115</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -968,7 +968,7 @@ KV(DST_CREATE,"DoCreate")
 
 **macro\_use** · `s-e6bb1e568a0878e06b1a9038`
 
-<a href="../../../../../src/DstConstants.h#L116">Original source, line 116</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L116">Original source, line 116</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -999,7 +999,7 @@ KV(DST_DESTROY,"DoDestroy")
 
 **macro\_use** · `s-0f2023e126caa122401ea0b7`
 
-<a href="../../../../../src/DstConstants.h#L117">Original source, line 117</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L117">Original source, line 117</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1030,7 +1030,7 @@ KV(DST_PROXIMITY,"DoProximity")
 
 **macro\_use** · `s-fb9670820c5d733feaf5bd09`
 
-<a href="../../../../../src/DstConstants.h#L118">Original source, line 118</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L118">Original source, line 118</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1061,7 +1061,7 @@ KV(DST_PRETICK,"DoPreTick")
 
 **macro\_use** · `s-7e5e65234a82989a4719d791`
 
-<a href="../../../../../src/DstConstants.h#L119">Original source, line 119</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L119">Original source, line 119</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1092,7 +1092,7 @@ KV(DST_POSTTICK,"DoPostTick")
 
 **macro\_use** · `s-cc92ee56ef60d05335e61a50`
 
-<a href="../../../../../src/DstConstants.h#L120">Original source, line 120</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L120">Original source, line 120</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1123,7 +1123,7 @@ KV(DST_COLLISION,"DoCollision")
 
 **macro\_use** · `s-ac9b51179cc47e79eec6c366`
 
-<a href="../../../../../src/DstConstants.h#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L121">Original source, line 121</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1154,7 +1154,7 @@ KV(DST_RANGE,"DoRange")
 
 **macro\_use** · `s-0afd946ff924dcb03c8d1779`
 
-<a href="../../../../../src/DstConstants.h#L122">Original source, line 122</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L122">Original source, line 122</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1185,7 +1185,7 @@ KV(DST_MODECHANGE,"DoModeChange")
 
 **macro\_use** · `s-5462ffd2c0bc43a307282fc0`
 
-<a href="../../../../../src/DstConstants.h#L123">Original source, line 123</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L123">Original source, line 123</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1216,7 +1216,7 @@ KV(DST_PARTITION,"DoPartition")
 
 **macro\_use** · `s-4516199a31b96371e32037cc`
 
-<a href="../../../../../src/DstConstants.h#L124">Original source, line 124</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L124">Original source, line 124</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1247,7 +1247,7 @@ KV(DST_WARPACTIVATION,"OnActivatingWarp")
 
 **macro\_use** · `s-fdd4bdb26ab9f7186eae7ec8`
 
-<a href="../../../../../src/DstConstants.h#L125">Original source, line 125</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L125">Original source, line 125</a>
 
 Enclosing declaration: [DstEventTypeChooser](DstConstants.h.md#s-f91e2ed9ab33468dc18833a4)
 
@@ -1278,7 +1278,7 @@ KV(DST_WARPEXIT,"OnExitWarp")
 
 **macro\_use** · `s-998a507283a70b175da597a7`
 
-<a href="../../../../../src/DstConstants.h#L128">Original source, line 128</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/DstConstants.h#L128">Original source, line 128</a>
 
 ```cpp
 BLUE_REGISTER_ENUM( "DstEventType", DSTMESSAGE, DstEventTypeChooser )

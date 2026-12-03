@@ -27,8 +27,8 @@ def link(record, current="index.md"):
     return f"[{escape(record['qualified_name'])}]({target}#{record['id']})"
 
 
-def markdown_source_link(path, current):
-    return posixpath.relpath(path, "destiny_docs/source/reference/" + posixpath.dirname(current))
+def markdown_source_link(path, revision):
+    return f"https://github.com/QuasarRay/destiny/blob/{revision}/{path}"
 
 
 def render_markdown(catalog, directory):
@@ -51,7 +51,7 @@ def render_markdown(catalog, directory):
         # File-scoped original comments are also retained when no declaration
         # has an unambiguous adjacent comment attachment.
         for r in by_file[f["path"]]:
-            source_link = markdown_source_link(f["path"], current)
+            source_link = markdown_source_link(f["path"], catalog["source_revision"])
             lines += [f'<a id="{r["id"]}"></a>', "", f"## {escape(r['name'])}", "",
                       f"**{escape(r['kind'])}** · `{r['id']}`", "",
                       f'<a href="{html.escape(source_link)}#L{r["source"]["line"]}">Original source, line {r["source"]["line"]}</a>', ""]
@@ -92,7 +92,7 @@ def stage_markdown(catalog, directory, stage):
         value = re.sub(r'(?m)^<a id="(s-[a-f0-9]+)"></a>$', r'(\1)=', p.read_text())
         if current in source_paths:
             path = source_paths[current]
-            old = markdown_source_link(path, current)
+            old = markdown_source_link(path, catalog["source_revision"])
             new = posixpath.relpath("_source/" + path + ".html", "reference/" + posixpath.dirname(current))
             value = value.replace('href="' + old + '#L', 'href="' + new + '#L')
         target = stage / current
@@ -133,7 +133,7 @@ def write_source_views(sources, directory):
 class Links(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.ids, self.links = [], []
+        self.ids, self.links, self.anchors = [], [], []
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
@@ -141,19 +141,23 @@ class Links(HTMLParser):
             self.ids.append(attrs["id"])
         if tag in {"a", "link"} and "href" in attrs:
             self.links.append(attrs["href"])
+            if tag == "a":
+                self.anchors.append(attrs["href"])
         if tag in {"script", "img"} and "src" in attrs:
             self.links.append(attrs["src"])
 
 
 def validate_html(directory, catalog=None):
     directory = Path(directory).resolve()
-    pages, occurrence_ids = {}, []
+    pages, page_ids, occurrence_ids = {}, {}, []
     for p in directory.rglob("*.html"):
         parsed = Links()
         parsed.feed(p.read_text(encoding="utf-8"))
-        pages[p.resolve()] = parsed
+        path = p.resolve()
+        pages[path] = parsed
         occurrence_ids.extend(x for x in parsed.ids if re.fullmatch("s-[a-f0-9]{24}", x))
-        if len(set(parsed.ids)) != len(parsed.ids):
+        page_ids[path] = set(parsed.ids)
+        if len(page_ids[path]) != len(parsed.ids):
             raise ValueError("duplicate HTML anchor in " + str(p))
     checked = 0
     for path, parsed in pages.items():
@@ -164,7 +168,7 @@ def validate_html(directory, catalog=None):
             target = (path.parent / unquote(url.path)).resolve() if url.path else path
             if not target.is_relative_to(directory) or not target.is_file():
                 raise ValueError(f"broken local HTML link: {path.relative_to(directory)} -> {href}")
-            if url.fragment and target.suffix == ".html" and unquote(url.fragment) not in pages[target].ids:
+            if url.fragment and target.suffix == ".html" and unquote(url.fragment) not in page_ids[target]:
                 raise ValueError(f"broken HTML anchor: {path.relative_to(directory)} -> {href}")
             checked += 1
     if catalog is not None and Counter(occurrence_ids) != Counter(r["id"] for r in catalog["records"]):

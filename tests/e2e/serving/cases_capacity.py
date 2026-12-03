@@ -1,10 +1,11 @@
 import math
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import Future, ThreadPoolExecutor
 from contextlib import ExitStack, contextmanager
 
 from runtime import Unavailable
-from .client import RpcError, expect, parallel, receipt_order, refkey, suite, vector
+from .client import GRPC, OMIT, RpcError, endpoint, expect, parallel, receipt_order, refkey, suite, vector
+from .transport import PACKAGE, SERVICES, grpc_channel, protobuf
 from .workload import concurrent, objective, timed
 
 
@@ -54,17 +55,64 @@ def cycle(s, group, iteration):
 @contextmanager
 def filled(s, p):
     capacity = objective(s, "queue_limit", integer=True)
-    gate = s.fixture("hold_tick", authority=p["authority"])
     requests = [s.spawn_request(p, i + 100) for i in range(capacity)]
-    with ThreadPoolExecutor(capacity) as pool:
+    root = s.profile.get("proto_root")
+    metadata = tuple(s.identity("gameplay").items())
+    response = type(protobuf("ApplyCommandResponse", {}, root))
+    from google.protobuf.json_format import MessageToDict
+
+    channel = grpc_channel(endpoint(p, "simulation", GRPC), s.profile.get("ca_file"))
+    import grpc
+
+    with channel:
+        rpc = channel.unary_unary(
+            f"/{PACKAGE}{SERVICES['ApplyCommand']}/ApplyCommand",
+            response_deserializer=lambda raw: MessageToDict(response.FromString(raw)),
+        )
+        packed = [protobuf("ApplyCommandRequest", req, root).SerializeToString() for req in requests]
+        gate = s.external_fixture("hold_tick", authority=p["authority"])
         futures = []
         try:
-            for req in requests:
-                futures.append(pool.submit(s.apply, p, req))
-                s.fixture("await_admission", gate=gate, command_id=req["commandId"])
+            if gate is OMIT:
+                with s.watch(p) as clock:
+                    clock.frame()
+                    clock.frame()
+            # gRPC multiplexes the burst without one operating-system thread per command.
+            for request, data in zip(requests, packed, strict=True):
+                done = Future()
+                futures.append(done)
+
+                def finish(reply, request=request, done=done):
+                    try:
+                        result = s.observe_result("ApplyCommand", request, reply.result())
+                    except grpc.RpcError as error:
+                        done.set_exception(RpcError(error.code().name, error.details()))
+                    except Exception as error:
+                        done.set_exception(error)
+                    else:
+                        done.set_result(result)
+
+                rpc.future(data, metadata=metadata, timeout=s.timeout).add_done_callback(finish)
+            if gate is OMIT:
+                workers = min(capacity, int(s.profile.get("population_workers", 32)))
+                with ThreadPoolExecutor(workers) as probes:
+                    list(probes.map(lambda req: s.observe_admission(p, req["commandId"]), requests))
+                if any(f.done() for f in futures):
+                    for future in futures:
+                        future.result(s.timeout)
+                    raise Unavailable(
+                        "the public burst drained before all pending admissions could be observed; configure a deterministic deployment gate for this queue limit"
+                    )
+            else:
+                for req in requests:
+                    s.fixture("await_admission", gate=gate, command_id=req["commandId"])
             yield requests, futures
         finally:
-            s.fixture("release_tick", gate=gate)
+            if gate is not OMIT:
+                s.fixture("release_tick", gate=gate)
+            # Finish eligible commands while the channel is still open, including on an assertion failure.
+            for future in futures:
+                future.result(s.timeout)
 
 
 def test_at_the_declared_peak_player_count_each_active_match_keeps_its_published_tick_and_command_latency_objectives(

@@ -10,7 +10,7 @@ Source SHA-256: `7751125fe7ca8d4ab70b67618cc20470053089174cf7fb6da8294157888aef3
 
 **macro\_definition** · `s-1625dede376ce1203f2a783f`
 
-<a href="../../../../../src/MapOfBalls.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L4">Original source, line 4</a>
 
 ```cpp
 #define DST_MAPOFBALLS
@@ -34,7 +34,7 @@ Source SHA-256: `7751125fe7ca8d4ab70b67618cc20470053089174cf7fb6da8294157888aef3
 
 **include** · `s-8d869008edaf490c7ee68b1a`
 
-<a href="../../../../../src/MapOfBalls.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -58,7 +58,7 @@ Source SHA-256: `7751125fe7ca8d4ab70b67618cc20470053089174cf7fb6da8294157888aef3
 
 **class** · `s-5119d28a4b6e7d119a09ff23`
 
-<a href="../../../../../src/MapOfBalls.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L8">Original source, line 8</a>
 
 ```cpp
 class MapOfBalls
@@ -84,7 +84,7 @@ class MapOfBalls
 
 **field** · `s-9396b14a3581011779dd5fa9`
 
-<a href="../../../../../src/MapOfBalls.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L11">Original source, line 11</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -113,7 +113,7 @@ PyObject* mDict;
 
 **constructor** · `s-3fb30157268f48b31dcac294`
 
-<a href="../../../../../src/MapOfBalls.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -141,7 +141,7 @@ MapOfBalls()
 
 **destructor** · `s-ff6cb1cda811843ba8698285`
 
-<a href="../../../../../src/MapOfBalls.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -169,7 +169,7 @@ Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
 **macro\_use** · `s-2a8cda928893e5239a3870f3`
 
-<a href="../../../../../src/MapOfBalls.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [MapOfBalls::~MapOfBalls](MapOfBalls.h.md#s-ff6cb1cda811843ba8698285)
 
@@ -199,7 +199,7 @@ Py_DECREF(mDict)
 
 **operator** · `s-ef1b9768601802116296231f`
 
-<a href="../../../../../src/MapOfBalls.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -236,7 +236,7 @@ Ball* operator [] (const ID id)
 
 **parameter** · `s-d51f4c353f2ffa11d5d20460`
 
-<a href="../../../../../src/MapOfBalls.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [MapOfBalls::operator \[\]](MapOfBalls.h.md#s-ef1b9768601802116296231f)
 
@@ -264,7 +264,7 @@ const ID id
 
 **local** · `s-b7bb157204f4654eeee90ee1`
 
-<a href="../../../../../src/MapOfBalls.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [MapOfBalls::operator \[\]](MapOfBalls.h.md#s-ef1b9768601802116296231f)
 
@@ -293,7 +293,7 @@ PyObject *key = PyLong_FromLongLong(id);
 
 **local** · `s-c7148a33c505bcd8036c9793`
 
-<a href="../../../../../src/MapOfBalls.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [MapOfBalls::operator \[\]](MapOfBalls.h.md#s-ef1b9768601802116296231f)
 
@@ -322,7 +322,7 @@ PyObject* pyBall = PyDict_GetItem(mDict, key);
 
 **macro\_use** · `s-d2151108d69e1a02881a31fa`
 
-<a href="../../../../../src/MapOfBalls.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [MapOfBalls::operator \[\]](MapOfBalls.h.md#s-ef1b9768601802116296231f)
 
@@ -352,7 +352,7 @@ Py_DECREF(key)
 
 **local** · `s-f58ff09e79877657e0179306`
 
-<a href="../../../../../src/MapOfBalls.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [MapOfBalls::operator \[\]](MapOfBalls.h.md#s-ef1b9768601802116296231f)
 
@@ -381,7 +381,7 @@ IRoot* top = ((BluePythonObject*)pyBall)->mObj;
 
 **method** · `s-6032815664ecbf420dd0544d`
 
-<a href="../../../../../src/MapOfBalls.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -424,7 +424,7 @@ void Add(const ID id,Ball *ball)
 
 **parameter** · `s-633c10151019ca6b19057449`
 
-<a href="../../../../../src/MapOfBalls.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -452,7 +452,7 @@ const ID id
 
 **parameter** · `s-acbc28aad1a8dc0a34921268`
 
-<a href="../../../../../src/MapOfBalls.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -480,7 +480,7 @@ Ball *ball
 
 **local** · `s-c15e9b7a884ae54c27f4e600`
 
-<a href="../../../../../src/MapOfBalls.h#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L44">Original source, line 44</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -509,7 +509,7 @@ PyObject* key = PyLong_FromLongLong(id);
 
 **local** · `s-43b63001bb041195d85f8942`
 
-<a href="../../../../../src/MapOfBalls.h#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L45">Original source, line 45</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -538,7 +538,7 @@ PyObject* pyball = PyOS->WrapBlueObject((IBall*)ball);
 
 **macro\_use** · `s-e14946897998cf24a47a5143`
 
-<a href="../../../../../src/MapOfBalls.h#L47">Original source, line 47</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L47">Original source, line 47</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -568,7 +568,7 @@ Py_DECREF(key)
 
 **macro\_use** · `s-a787e81b18919cded3b6d5a2`
 
-<a href="../../../../../src/MapOfBalls.h#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L48">Original source, line 48</a>
 
 Enclosing declaration: [MapOfBalls::Add](MapOfBalls.h.md#s-6032815664ecbf420dd0544d)
 
@@ -598,7 +598,7 @@ Py_DECREF(pyball)
 
 **method** · `s-9e2d33132d46931566a9ba93`
 
-<a href="../../../../../src/MapOfBalls.h#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L51">Original source, line 51</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -635,7 +635,7 @@ Ball* GetBall(const ID id)
 
 **parameter** · `s-60b3fbc97f6bb3a13487daf6`
 
-<a href="../../../../../src/MapOfBalls.h#L51">Original source, line 51</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L51">Original source, line 51</a>
 
 Enclosing declaration: [MapOfBalls::GetBall](MapOfBalls.h.md#s-9e2d33132d46931566a9ba93)
 
@@ -663,7 +663,7 @@ const ID id
 
 **local** · `s-6a5e0e4c91dac180c7d54442`
 
-<a href="../../../../../src/MapOfBalls.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [MapOfBalls::GetBall](MapOfBalls.h.md#s-9e2d33132d46931566a9ba93)
 
@@ -692,7 +692,7 @@ Ball* ball = this->operator[](id);
 
 **method** · `s-98eba49c28642798483a3240`
 
-<a href="../../../../../src/MapOfBalls.h#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L63">Original source, line 63</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -729,7 +729,7 @@ bool RemoveBall(const ID id)
 
 **parameter** · `s-ac0deb978bb9e5287f5632b5`
 
-<a href="../../../../../src/MapOfBalls.h#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L63">Original source, line 63</a>
 
 Enclosing declaration: [MapOfBalls::RemoveBall](MapOfBalls.h.md#s-98eba49c28642798483a3240)
 
@@ -757,7 +757,7 @@ const ID id
 
 **local** · `s-37b4868278911a9ad3a22244`
 
-<a href="../../../../../src/MapOfBalls.h#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L65">Original source, line 65</a>
 
 Enclosing declaration: [MapOfBalls::RemoveBall](MapOfBalls.h.md#s-98eba49c28642798483a3240)
 
@@ -786,7 +786,7 @@ PyObject* key = PyLong_FromLongLong(id);
 
 **local** · `s-cf6734c81aa156a89ae8c026`
 
-<a href="../../../../../src/MapOfBalls.h#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L66">Original source, line 66</a>
 
 Enclosing declaration: [MapOfBalls::RemoveBall](MapOfBalls.h.md#s-98eba49c28642798483a3240)
 
@@ -815,7 +815,7 @@ int ret = PyDict_DelItem(mDict, key);
 
 **macro\_use** · `s-1ae21d929c12c83241f5a145`
 
-<a href="../../../../../src/MapOfBalls.h#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L67">Original source, line 67</a>
 
 Enclosing declaration: [MapOfBalls::RemoveBall](MapOfBalls.h.md#s-98eba49c28642798483a3240)
 
@@ -845,7 +845,7 @@ Py_DECREF(key)
 
 **method** · `s-80649baa2b331b59e1fea66e`
 
-<a href="../../../../../src/MapOfBalls.h#L80">Original source, line 80</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L80">Original source, line 80</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -874,7 +874,7 @@ size_t GetSize()
 
 **method** · `s-5a4a37d0db0e705e0cfc3991`
 
-<a href="../../../../../src/MapOfBalls.h#L85">Original source, line 85</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L85">Original source, line 85</a>
 
 Enclosing declaration: [MapOfBalls](MapOfBalls.h.md#s-5119d28a4b6e7d119a09ff23)
 
@@ -903,7 +903,7 @@ void Clear()
 
 **class** · `s-a8367e8f6311511f4891e189`
 
-<a href="../../../../../src/MapOfBalls.h#L92">Original source, line 92</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L92">Original source, line 92</a>
 
 ```cpp
 class BallIterator
@@ -929,7 +929,7 @@ class BallIterator
 
 **constructor** · `s-7005d9584ebc561575c52917`
 
-<a href="../../../../../src/MapOfBalls.h#L95">Original source, line 95</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L95">Original source, line 95</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -966,7 +966,7 @@ BallIterator(MapOfBalls *mapOball) :
 
 **parameter** · `s-1a373a41f656c9ec2cf0b1e8`
 
-<a href="../../../../../src/MapOfBalls.h#L95">Original source, line 95</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L95">Original source, line 95</a>
 
 Enclosing declaration: [BallIterator::BallIterator](MapOfBalls.h.md#s-7005d9584ebc561575c52917)
 
@@ -994,7 +994,7 @@ MapOfBalls *mapOball
 
 **field** · `s-29610e980b37d95e524c76e4`
 
-<a href="../../../../../src/MapOfBalls.h#L101">Original source, line 101</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L101">Original source, line 101</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1023,7 +1023,7 @@ MapOfBalls *mMapOfBalls;
 
 **field** · `s-b10a6bd84d157d558cab700d`
 
-<a href="../../../../../src/MapOfBalls.h#L102">Original source, line 102</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L102">Original source, line 102</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1052,7 +1052,7 @@ Py_ssize_t pos;
 
 **field** · `s-a5b679a5e1db765c02f889ff`
 
-<a href="../../../../../src/MapOfBalls.h#L103">Original source, line 103</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L103">Original source, line 103</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1081,7 +1081,7 @@ PyObject* key;
 
 **field** · `s-13406b32450f996ba1cde1cc`
 
-<a href="../../../../../src/MapOfBalls.h#L104">Original source, line 104</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L104">Original source, line 104</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1110,7 +1110,7 @@ PyObject* value;
 
 **operator** · `s-bba7f92e9c0ded5956bc4dd7`
 
-<a href="../../../../../src/MapOfBalls.h#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L106">Original source, line 106</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1147,7 +1147,7 @@ Ball* operator++(int dummy)
 
 **parameter** · `s-71bbc994779a478ae07ded01`
 
-<a href="../../../../../src/MapOfBalls.h#L106">Original source, line 106</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L106">Original source, line 106</a>
 
 Enclosing declaration: [BallIterator::operator++](MapOfBalls.h.md#s-bba7f92e9c0ded5956bc4dd7)
 
@@ -1175,7 +1175,7 @@ int dummy
 
 **method** · `s-394249f95bd474e7649a3daa`
 
-<a href="../../../../../src/MapOfBalls.h#L111">Original source, line 111</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L111">Original source, line 111</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 
@@ -1204,7 +1204,7 @@ Ball* Next()
 
 **local** · `s-5ae3db065b990c4197fae9bf`
 
-<a href="../../../../../src/MapOfBalls.h#L121">Original source, line 121</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L121">Original source, line 121</a>
 
 Enclosing declaration: [BallIterator::Next](MapOfBalls.h.md#s-394249f95bd474e7649a3daa)
 
@@ -1257,7 +1257,7 @@ IRoot* top = ((BluePythonObject*)value)->mObj;
 
 **method** · `s-37c0fb138692c019d15a7fd0`
 
-<a href="../../../../../src/MapOfBalls.h#L127">Original source, line 127</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MapOfBalls.h#L127">Original source, line 127</a>
 
 Enclosing declaration: [BallIterator](MapOfBalls.h.md#s-a8367e8f6311511f4891e189)
 

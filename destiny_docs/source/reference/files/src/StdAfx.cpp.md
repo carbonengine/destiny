@@ -10,7 +10,7 @@ Source SHA-256: `d41b2f5a079a76ee0a878f727b0e6df521f4bef8d85b185d9e9acdac7281fce
 
 **include** · `s-a343d2f59225c7463cff2e15`
 
-<a href="../../../../../src/StdAfx.cpp#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L7">Original source, line 7</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -38,7 +38,7 @@ Source SHA-256: `d41b2f5a079a76ee0a878f727b0e6df521f4bef8d85b185d9e9acdac7281fce
 
 **include** · `s-b184334dd0b7ede6e57e31c9`
 
-<a href="../../../../../src/StdAfx.cpp#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L14">Original source, line 14</a>
 
 ```cpp
 #include <exception>
@@ -66,7 +66,7 @@ Source SHA-256: `d41b2f5a079a76ee0a878f727b0e6df521f4bef8d85b185d9e9acdac7281fce
 
 **macro\_use** · `s-e55fa6e997b3c11b1261440c`
 
-<a href="../../../../../src/StdAfx.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L15">Original source, line 15</a>
 
 ```cpp
 _STD_BEGIN
@@ -91,7 +91,7 @@ _STD_BEGIN
 
 **macro\_use** · `s-38fd6bd2d1eb45d9ec491076`
 
-<a href="../../../../../src/StdAfx.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L17">Original source, line 17</a>
 
 ```cpp
 _CRTIMP2
@@ -117,7 +117,7 @@ _CRTIMP2
 
 **variable** · `s-d49f4065ac87194db9d58612`
 
-<a href="../../../../../src/StdAfx.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L17">Original source, line 17</a>
 
 ```cpp
 _Prhand _Raise_handler = 0;
@@ -149,7 +149,7 @@ _Prhand _Raise_handler = 0;
 
 **macro\_use** · `s-9eedee47ee961fad42609a87`
 
-<a href="../../../../../src/StdAfx.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L19">Original source, line 19</a>
 
 ```cpp
 _CRTIMP2
@@ -175,7 +175,7 @@ _CRTIMP2
 
 **function** · `s-38b860537aec02af192dece0`
 
-<a href="../../../../../src/StdAfx.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L19">Original source, line 19</a>
 
 ```cpp
 void __cdecl _Throw(const exception& ex)
@@ -210,7 +210,7 @@ void __cdecl _Throw(const exception& ex)
 
 **macro\_use** · `s-7076ea2f50a1891d35307c42`
 
-<a href="../../../../../src/StdAfx.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L19">Original source, line 19</a>
 
 Enclosing declaration: [\_Throw](StdAfx.cpp.md#s-38b860537aec02af192dece0)
 
@@ -238,7 +238,7 @@ __cdecl
 
 **parameter** · `s-fbf1046f2d02270f4778f364`
 
-<a href="../../../../../src/StdAfx.cpp#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L19">Original source, line 19</a>
 
 Enclosing declaration: [\_Throw](StdAfx.cpp.md#s-38b860537aec02af192dece0)
 
@@ -266,7 +266,7 @@ const exception& ex
 
 **macro\_use** · `s-d92bd30ef58c788a9dde929d`
 
-<a href="../../../../../src/StdAfx.cpp#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L21">Original source, line 21</a>
 
 Enclosing declaration: [\_Throw](StdAfx.cpp.md#s-38b860537aec02af192dece0)
 
@@ -297,7 +297,7 @@ CCP_ASSERT(0)
 
 **macro\_use** · `s-139c70441c202bb91ecc4fd2`
 
-<a href="../../../../../src/StdAfx.cpp#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.cpp#L23">Original source, line 23</a>
 
 ```cpp
 _STD_END

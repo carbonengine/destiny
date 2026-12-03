@@ -10,7 +10,7 @@ Source SHA-256: `46a52de07c56060c49665918e74bfcb7ee59504ef0122a35a5467cb25636911
 
 **include** · `s-0ea32373f1d5a5444fcda1c9`
 
-<a href="../../../../../src/AABB.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `46a52de07c56060c49665918e74bfcb7ee59504ef0122a35a5467cb25636911
 
 **include** · `s-d493aaeecece285d668094b7`
 
-<a href="../../../../../src/AABB.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "AABB.h"
@@ -38,7 +38,7 @@ Source SHA-256: `46a52de07c56060c49665918e74bfcb7ee59504ef0122a35a5467cb25636911
 
 **constructor** · `s-79a51b10c050c328839296f4`
 
-<a href="../../../../../src/AABB.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L6">Original source, line 6</a>
 
 ```cpp
 AABB::AABB()
@@ -56,7 +56,7 @@ AABB::AABB()
 
 **macro\_use** · `s-aa5b2b43548d5f1fea47d360`
 
-<a href="../../../../../src/AABB.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L6">Original source, line 6</a>
 
 Enclosing declaration: [AABB::AABB](AABB.cpp.md#s-79a51b10c050c328839296f4)
 
@@ -79,7 +79,7 @@ AABB()
 
 **constructor** · `s-1bbc1a6f3ca3c37a5b080233`
 
-<a href="../../../../../src/AABB.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L11">Original source, line 11</a>
 
 ```cpp
 AABB::AABB(Vector3d low, Vector3d high)
@@ -111,7 +111,7 @@ AABB::AABB(Vector3d low, Vector3d high)
 
 **macro\_use** · `s-1d3a5b04c2871944f037647e`
 
-<a href="../../../../../src/AABB.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [AABB::AABB](AABB.cpp.md#s-1bbc1a6f3ca3c37a5b080233)
 
@@ -135,7 +135,7 @@ AABB(Vector3d low, Vector3d high)
 
 **parameter** · `s-077163b3c1739f0c4606e441`
 
-<a href="../../../../../src/AABB.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [AABB::AABB](AABB.cpp.md#s-1bbc1a6f3ca3c37a5b080233)
 
@@ -155,7 +155,7 @@ Vector3d low
 
 **parameter** · `s-8ea0d373b9420db89c03c371`
 
-<a href="../../../../../src/AABB.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [AABB::AABB](AABB.cpp.md#s-1bbc1a6f3ca3c37a5b080233)
 
@@ -175,7 +175,7 @@ Vector3d high
 
 **method** · `s-3fad1287a585e113e687f9be`
 
-<a href="../../../../../src/AABB.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L17">Original source, line 17</a>
 
 ```cpp
 void AABB::Update(const Vector3d& vertex)
@@ -202,7 +202,7 @@ void AABB::Update(const Vector3d& vertex)
 
 **parameter** · `s-529267b736cc5c8024d1d1ee`
 
-<a href="../../../../../src/AABB.cpp#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L17">Original source, line 17</a>
 
 Enclosing declaration: [AABB::Update](AABB.cpp.md#s-3fad1287a585e113e687f9be)
 
@@ -222,7 +222,7 @@ const Vector3d& vertex
 
 **method** · `s-2fc6c08786c54dac00afd6a6`
 
-<a href="../../../../../src/AABB.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L45">Original source, line 45</a>
 
 ```cpp
 bool AABB::CanExcludeCollision(const Vector3d& p0, const Vector3d& p1, double radius)
@@ -261,7 +261,7 @@ bool AABB::CanExcludeCollision(const Vector3d& p0, const Vector3d& p1, double ra
 
 **parameter** · `s-586cd832226e34e7f268addd`
 
-<a href="../../../../../src/AABB.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [AABB::CanExcludeCollision](AABB.cpp.md#s-2fc6c08786c54dac00afd6a6)
 
@@ -281,7 +281,7 @@ const Vector3d& p0
 
 **parameter** · `s-ae67d005f9fc4b562c5f2e73`
 
-<a href="../../../../../src/AABB.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [AABB::CanExcludeCollision](AABB.cpp.md#s-2fc6c08786c54dac00afd6a6)
 
@@ -301,7 +301,7 @@ const Vector3d& p1
 
 **parameter** · `s-49888582bfbaff236ec593dd`
 
-<a href="../../../../../src/AABB.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [AABB::CanExcludeCollision](AABB.cpp.md#s-2fc6c08786c54dac00afd6a6)
 
@@ -321,7 +321,7 @@ double radius
 
 **method** · `s-568e2818a7d26ba8140d3b2b`
 
-<a href="../../../../../src/AABB.cpp#L57">Original source, line 57</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L57">Original source, line 57</a>
 
 ```cpp
 double AABB::GetLongestWidth()
@@ -340,7 +340,7 @@ double AABB::GetLongestWidth()
 
 **local** · `s-ba2cde3a3e7c24bb9298b95a`
 
-<a href="../../../../../src/AABB.cpp#L59">Original source, line 59</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L59">Original source, line 59</a>
 
 Enclosing declaration: [AABB::GetLongestWidth](AABB.cpp.md#s-568e2818a7d26ba8140d3b2b)
 
@@ -362,7 +362,7 @@ double dx = mHighCorner.x - mLowCorner.x;
 
 **local** · `s-466b0f0b24319052aab3623a`
 
-<a href="../../../../../src/AABB.cpp#L60">Original source, line 60</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L60">Original source, line 60</a>
 
 Enclosing declaration: [AABB::GetLongestWidth](AABB.cpp.md#s-568e2818a7d26ba8140d3b2b)
 
@@ -384,7 +384,7 @@ double dy = mHighCorner.y - mLowCorner.y;
 
 **local** · `s-45877e6ef1078944d2545358`
 
-<a href="../../../../../src/AABB.cpp#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/AABB.cpp#L61">Original source, line 61</a>
 
 Enclosing declaration: [AABB::GetLongestWidth](AABB.cpp.md#s-568e2818a7d26ba8140d3b2b)
 

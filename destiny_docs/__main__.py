@@ -1,4 +1,4 @@
-"""CLI for Original Destiny source reference generation and verification."""
+"""Build and verify the original Destiny reference and the current migration guide."""
 import argparse
 import json
 from pathlib import Path

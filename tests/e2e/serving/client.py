@@ -159,6 +159,7 @@ class Serving:
         self.timeout = float(self.profile.get("timeout_seconds", 30))
         self.system = str(1_000_000_000 + secrets.randbelow(1_000_000_000))
         self.placements = {}
+        self.uncertain_keys = set()
         self.balls = {}
         self.lock = threading.Lock()
         self.local_fixture = None
@@ -206,14 +207,33 @@ class Serving:
             result = http_call(uri, method, body, metadata, timeout, cafile=tls, **options)
         else:
             raise ValueError(f"unsupported binding {binding!r}")
-        if method in {"PlaceTogether", "RelocateMatch"}:
+        return self.observe_result(method, body, result)
+
+    def observe_result(self, method, body, result):
+        if method in {"PlaceTogether", "RelocateMatch", "ResolvePlacement"}:
             p = result["placement"]
             a = p["authority"]
             assert a["matchId"] and int(a["epoch"]) > 0 and int(a["solarSystemId"]) > 0
+            system = (
+                body["expectedAuthority"]["solarSystemId"]
+                if method == "RelocateMatch"
+                else body["solarSystemId"]
+            )
+            assert int(a["solarSystemId"]) == int(system)
             with self.lock:
                 current = self.placements.get(a["matchId"])
-                if current is None or int(current["authority"]["epoch"]) <= int(a["epoch"]):
+                # A read-only probe can resolve another caller's match. Adopt only our
+                # created matches and ambiguous placements in this case's random system.
+                owned = (
+                    method != "ResolvePlacement"
+                    or current is not None
+                    or (a["solarSystemId"] == self.system and body["affinityKey"] in self.uncertain_keys)
+                )
+                if owned and (current is None or int(current["authority"]["epoch"]) <= int(a["epoch"])):
                     self.placements[a["matchId"]] = p
+                if method in {"ResolvePlacement", "PlaceTogether"} and str(system) == self.system:
+                    keys = body["affinityKeys"] if method == "PlaceTogether" else [body["affinityKey"]]
+                    self.uncertain_keys.difference_update(keys)
         elif method == "ApplyCommand":
             assert result["commandId"] == body["commandId"] and refkey(result["ball"])[1] > 0
             assert result["committedBy"]["matchId"] == body["authority"]["matchId"]
@@ -229,12 +249,21 @@ class Serving:
         return result
 
     def place(self, *keys, system=None, **kwargs):
-        return self.call(
-            None,
-            "PlaceTogether",
-            {"solarSystemId": self.system if system is None else str(system), "affinityKeys": list(keys)},
-            **kwargs,
-        )["placement"]
+        system = self.system if system is None else str(system)
+        try:
+            return self.call(
+                None, "PlaceTogether", {"solarSystemId": system, "affinityKeys": list(keys)}, **kwargs
+            )["placement"]
+        except (OSError, RpcError) as error:
+            ambiguous = isinstance(error, OSError) or error.code in {
+                "UNAVAILABLE",
+                "DEADLINE_EXCEEDED",
+                "CANCELLED",
+            }
+            if ambiguous and system == self.system:
+                with self.lock:
+                    self.uncertain_keys.update(k for k in keys if isinstance(k, str) and k)
+            raise
 
     def resolve(self, key, system=None, **kwargs):
         return self.call(
@@ -312,7 +341,7 @@ class Serving:
             try:
                 return self.ctx.call("serving_fixture", op, system=self.system, **args)
             except RemoteError as error:
-                if error.code not in {"UNSUPPORTED_CAPABILITY", "UNIMPLEMENTED"}:
+                if error.code != "UNSUPPORTED_CAPABILITY":
                     raise
         return OMIT
 
@@ -426,6 +455,13 @@ class Serving:
                 self.local_fixture.close()
             except Exception as error:
                 failures.append(error)
+
+        for key in list(self.uncertain_keys):
+            try:
+                self.resolve(key)
+            except Exception as error:
+                if not isinstance(error, RpcError) or error.code != "NOT_FOUND":
+                    failures.append(error)
 
         def remove(entry):
             (mid, _), ball = entry

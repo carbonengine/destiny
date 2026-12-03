@@ -10,7 +10,7 @@ Source SHA-256: `cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a7
 
 **macro\_definition** · `s-0ad670c197e15e8e5e74851e`
 
-<a href="../../../../../src/resource.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/resource.h#L12">Original source, line 12</a>
 
 ```cpp
 #define _APS_NO_MFC                     1
@@ -40,7 +40,7 @@ Source SHA-256: `cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a7
 
 **macro\_definition** · `s-5d5a648b0b6397eb725f5ca7`
 
-<a href="../../../../../src/resource.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/resource.h#L13">Original source, line 13</a>
 
 ```cpp
 #define _APS_NEXT_RESOURCE_VALUE        101
@@ -70,7 +70,7 @@ Source SHA-256: `cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a7
 
 **macro\_definition** · `s-3a6652fcad7ea1b41cb7e9cb`
 
-<a href="../../../../../src/resource.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/resource.h#L14">Original source, line 14</a>
 
 ```cpp
 #define _APS_NEXT_COMMAND_VALUE         40001
@@ -100,7 +100,7 @@ Source SHA-256: `cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a7
 
 **macro\_definition** · `s-c872b017f19191badfbc8f38`
 
-<a href="../../../../../src/resource.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/resource.h#L15">Original source, line 15</a>
 
 ```cpp
 #define _APS_NEXT_CONTROL_VALUE         1000
@@ -130,7 +130,7 @@ Source SHA-256: `cf23f42bdba4995b191b0cca71ff10e624eab0c23fab572f1632b4b72c4b1a7
 
 **macro\_definition** · `s-73c20f937e685249a0e3a8e9`
 
-<a href="../../../../../src/resource.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/resource.h#L16">Original source, line 16</a>
 
 ```cpp
 #define _APS_NEXT_SYMED_VALUE           103

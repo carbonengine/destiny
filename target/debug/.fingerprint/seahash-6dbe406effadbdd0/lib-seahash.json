@@ -1,0 +1,1 @@
+{"rustc":7458672600737419911,"features":"[\"default\"]","declared_features":"[\"default\", \"use_std\"]","target":8237086257826412286,"profile":2241668132362809309,"path":16161345764587505647,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/seahash-6dbe406effadbdd0/dep-lib-seahash","checksum":false}}],"rustflags":[],"config":8247474407144887393,"compile_kind":0}

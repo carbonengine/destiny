@@ -10,7 +10,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **macro\_definition** · `s-773c75fac11f77ae3ab03c1c`
 
-<a href="../../../../../src/OrientedBox.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _ORIENTED_BOX_H_
@@ -34,7 +34,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **include** · `s-adab1ec63164d6f6ae8471a9`
 
-<a href="../../../../../src/OrientedBox.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -58,7 +58,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **include** · `s-21eb331760e43052cfbb7c0b`
 
-<a href="../../../../../src/OrientedBox.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "Ballpark.h"
@@ -82,7 +82,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **include** · `s-3789150199d35185c3e612af`
 
-<a href="../../../../../src/OrientedBox.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L8">Original source, line 8</a>
 
 ```cpp
 #include "StaticCollidable.h"
@@ -106,7 +106,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **include** · `s-45ad357ddc91a26266b14201`
 
-<a href="../../../../../src/OrientedBox.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L9">Original source, line 9</a>
 
 ```cpp
 #include "BoxShape.h"
@@ -130,7 +130,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **include** · `s-8bdf2b885bd38f61a2c0c80d`
 
-<a href="../../../../../src/OrientedBox.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L10">Original source, line 10</a>
 
 ```cpp
 #include "AABB.h"
@@ -154,7 +154,7 @@ Source SHA-256: `cf9d293a4271f2f83a150643da53a991c6a37ec239399d9cfbf0c3cf631e85d
 
 **class** · `s-f559c73277fb46ccfcac3dca`
 
-<a href="../../../../../src/OrientedBox.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L12">Original source, line 12</a>
 
 ```cpp
 BLUE_CLASS( OrientedBox ) : public IRoot, public StaticCollidable
@@ -183,7 +183,7 @@ BLUE_CLASS( OrientedBox ) : public IRoot, public StaticCollidable
 
 **macro\_use** · `s-10f64dc5f422a0da9353110d`
 
-<a href="../../../../../src/OrientedBox.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L12">Original source, line 12</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -213,7 +213,7 @@ BLUE_CLASS( OrientedBox )
 
 **macro\_use** · `s-b81a45198fcebe8e69599a0c`
 
-<a href="../../../../../src/OrientedBox.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -243,7 +243,7 @@ EXPOSE_TO_BLUE()
 
 **method** · `s-6d56a902d6e95d6a2e13be9d`
 
-<a href="../../../../../src/OrientedBox.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -364,7 +364,7 @@ void Initialize(
 
 **parameter** · `s-73de00a1ef902a28799c5ca6`
 
-<a href="../../../../../src/OrientedBox.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -392,7 +392,7 @@ ID theID
 
 **parameter** · `s-04de566578aab1e4525a3229`
 
-<a href="../../../../../src/OrientedBox.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -420,7 +420,7 @@ ID parentObjectId
 
 **parameter** · `s-eebe59e6b0a2afd2556aa014`
 
-<a href="../../../../../src/OrientedBox.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -448,7 +448,7 @@ double c0
 
 **parameter** · `s-d6d5a50f61e9c5276f0f2b4d`
 
-<a href="../../../../../src/OrientedBox.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -476,7 +476,7 @@ double c1
 
 **parameter** · `s-86d27a7b8d13ade6772a462f`
 
-<a href="../../../../../src/OrientedBox.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -504,7 +504,7 @@ double c2
 
 **parameter** · `s-5a16f29dfc97687681ed17df`
 
-<a href="../../../../../src/OrientedBox.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -532,7 +532,7 @@ double x0
 
 **parameter** · `s-326452066c5fbee2b7aefb8e`
 
-<a href="../../../../../src/OrientedBox.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -560,7 +560,7 @@ double x1
 
 **parameter** · `s-3d50370c4d7a23527b16ad29`
 
-<a href="../../../../../src/OrientedBox.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -588,7 +588,7 @@ double x2
 
 **parameter** · `s-aed92d39767bdafe6c48a65a`
 
-<a href="../../../../../src/OrientedBox.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -616,7 +616,7 @@ double y0
 
 **parameter** · `s-3c0ec4d78ddd537b05ff62fd`
 
-<a href="../../../../../src/OrientedBox.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -644,7 +644,7 @@ double y1
 
 **parameter** · `s-b4e93ff84786ef59f59d97be`
 
-<a href="../../../../../src/OrientedBox.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -672,7 +672,7 @@ double y2
 
 **parameter** · `s-65ea60e893b7185e0fd81868`
 
-<a href="../../../../../src/OrientedBox.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -700,7 +700,7 @@ double z0
 
 **parameter** · `s-291b95c9f493e7ca54173432`
 
-<a href="../../../../../src/OrientedBox.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -728,7 +728,7 @@ double z1
 
 **parameter** · `s-f9943fa96b0a6352d10f8653`
 
-<a href="../../../../../src/OrientedBox.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [OrientedBox::Initialize](OrientedBox.h.md#s-6d56a902d6e95d6a2e13be9d)
 
@@ -756,7 +756,7 @@ double z2
 
 **method** · `s-53ec49046e3dd8f7caa8e0b4`
 
-<a href="../../../../../src/OrientedBox.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -793,7 +793,7 @@ float GetBoundingRadius() override;
 
 **method** · `s-aad52cc2f125144467c77325`
 
-<a href="../../../../../src/OrientedBox.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -826,7 +826,7 @@ Vector3d GetCenter() override;
 
 **method** · `s-90497820ca29edccbe79e51b`
 
-<a href="../../../../../src/OrientedBox.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -867,7 +867,7 @@ void CollideWithBall(Ball* ball) override;
 
 **parameter** · `s-573b3c2556a09e9c9cf0df32`
 
-<a href="../../../../../src/OrientedBox.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [OrientedBox::CollideWithBall](OrientedBox.h.md#s-90497820ca29edccbe79e51b)
 
@@ -895,7 +895,7 @@ Ball* ball
 
 **method** · `s-3a843b94af006283984325af`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -960,7 +960,7 @@ bool CheckCollision(const Vector3d& p0, const Vector3d& p1, float radius, Vector
 
 **parameter** · `s-db3b1621aecf1e756e55ed03`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox::CheckCollision](OrientedBox.h.md#s-3a843b94af006283984325af)
 
@@ -988,7 +988,7 @@ const Vector3d& p0
 
 **parameter** · `s-17a0fe1c00f5f081c6a8f859`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox::CheckCollision](OrientedBox.h.md#s-3a843b94af006283984325af)
 
@@ -1016,7 +1016,7 @@ const Vector3d& p1
 
 **parameter** · `s-488e62d202eeb2dbc43fde98`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox::CheckCollision](OrientedBox.h.md#s-3a843b94af006283984325af)
 
@@ -1044,7 +1044,7 @@ float radius
 
 **parameter** · `s-a48a570c1da0b7a3e3d32c44`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox::CheckCollision](OrientedBox.h.md#s-3a843b94af006283984325af)
 
@@ -1072,7 +1072,7 @@ Vector3d& normal
 
 **parameter** · `s-b4f0b33c6df724121db289c2`
 
-<a href="../../../../../src/OrientedBox.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [OrientedBox::CheckCollision](OrientedBox.h.md#s-3a843b94af006283984325af)
 
@@ -1100,7 +1100,7 @@ double& timeOfImpact
 
 **method** · `s-37d3a8bc35fe4d5d9f06a985`
 
-<a href="../../../../../src/OrientedBox.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1153,7 +1153,7 @@ void InsertInBoxes(Box* box1, Box* top, long newBubbleId) override;
 
 **parameter** · `s-1fc10fe0d942bdf1c6481765`
 
-<a href="../../../../../src/OrientedBox.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [OrientedBox::InsertInBoxes](OrientedBox.h.md#s-37d3a8bc35fe4d5d9f06a985)
 
@@ -1181,7 +1181,7 @@ Box* box1
 
 **parameter** · `s-fecbf407cb03e3ca31990d6a`
 
-<a href="../../../../../src/OrientedBox.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [OrientedBox::InsertInBoxes](OrientedBox.h.md#s-37d3a8bc35fe4d5d9f06a985)
 
@@ -1209,7 +1209,7 @@ Box* top
 
 **parameter** · `s-297f0e74511325b2a547bb52`
 
-<a href="../../../../../src/OrientedBox.h#L29">Original source, line 29</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L29">Original source, line 29</a>
 
 Enclosing declaration: [OrientedBox::InsertInBoxes](OrientedBox.h.md#s-37d3a8bc35fe4d5d9f06a985)
 
@@ -1237,7 +1237,7 @@ long newBubbleId
 
 **method** · `s-7e4cbddd67663a09a16c9c8f`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1304,7 +1304,7 @@ void ReactToCollision(Ball* ball, Vector3d& ballPosition, Vector3d& ballVelocity
 
 **parameter** · `s-10a700db5ef354cba953259a`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1332,7 +1332,7 @@ Ball* ball
 
 **parameter** · `s-5ba39158f34b45265fdfcd7b`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1360,7 +1360,7 @@ Vector3d& ballPosition
 
 **parameter** · `s-da357263b07800a42128e8d3`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1388,7 +1388,7 @@ Vector3d& ballVelocity
 
 **parameter** · `s-59c8ccdd1bb81d7e1b0ab114`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1416,7 +1416,7 @@ double m1
 
 **parameter** · `s-f9df7e0b83718ab6a82945ad`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1444,7 +1444,7 @@ Vector3d& normal
 
 **parameter** · `s-75adb8e0bc24b9e893f69873`
 
-<a href="../../../../../src/OrientedBox.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L32">Original source, line 32</a>
 
 Enclosing declaration: [OrientedBox::ReactToCollision](OrientedBox.h.md#s-7e4cbddd67663a09a16c9c8f)
 
@@ -1472,7 +1472,7 @@ double timeOfImpact
 
 **field** · `s-fbef65177119af87ede863a5`
 
-<a href="../../../../../src/OrientedBox.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L33">Original source, line 33</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1501,7 +1501,7 @@ BoxShape m_boxShape;
 
 **field** · `s-c80b15d3198d15f3abee0372`
 
-<a href="../../../../../src/OrientedBox.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L34">Original source, line 34</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1530,7 +1530,7 @@ short mMod[3];
 
 **field** · `s-c090e964c03eb232b05e6afa`
 
-<a href="../../../../../src/OrientedBox.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L35">Original source, line 35</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1559,7 +1559,7 @@ float mBoundingRadius;
 
 **field** · `s-7cf9cb7aac9b6587c1398ad8`
 
-<a href="../../../../../src/OrientedBox.h#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L36">Original source, line 36</a>
 
 Enclosing declaration: [OrientedBox](OrientedBox.h.md#s-f559c73277fb46ccfcac3dca)
 
@@ -1588,7 +1588,7 @@ AABB mAABB;
 
 **macro\_use** · `s-06e69680c268854892e2bade`
 
-<a href="../../../../../src/OrientedBox.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/OrientedBox.h#L38">Original source, line 38</a>
 
 ```cpp
 TYPEDEF_BLUECLASS( OrientedBox )

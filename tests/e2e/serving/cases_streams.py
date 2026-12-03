@@ -1,7 +1,25 @@
-from contextlib import contextmanager
+from contextlib import ExitStack, contextmanager
 
 from .client import DELTA, GRPC, HTTP, SNAP, RpcError, endpoint, expect, parallel, refkey, suite
 from .transport import protobuf
+
+
+@contextmanager
+def cohort(s, p, first, count, spawn):
+    authority = p["authority"]
+    try:
+        s.fixture(
+            "populate",
+            authority=authority,
+            affinity_key="public",
+            first_id=str(first),
+            count=count,
+            spawn=spawn,
+        )
+        yield {(i, 1) for i in range(first, first + count)}
+    finally:
+        if authority["matchId"] in s.placements:
+            s.fixture("depopulate", authority=authority, first_id=str(first), count=count)
 
 
 @contextmanager
@@ -9,42 +27,18 @@ def population(s, count=None, *, moving=False):
     p = s.place("public")
     ego = s.spawn(p, 1, isGlobal=True, isFree=False)["ball"]
     count = count or int(s.profile.get("chunk_population", 32000))
-    start = (1 << 53) + 487
-    data = {
-        "authority": p["authority"],
-        "affinity_key": "public",
-        "first_id": str(start),
-        "count": count,
-        "spawn": {
-            "massKg": 1e15,
-            "radiusM": 3.5,
-            "isGlobal": True,
-            "isInteractive": False,
-            "isFree": moving,
-            "positionM": {"x": 1e9 + 0.125, "y": 2e9 + 0.25, "z": 3e9 + 0.5},
-        },
+    spawn = {
+        "massKg": 1e15,
+        "radiusM": 3.5,
+        "isGlobal": True,
+        "isInteractive": False,
+        "isFree": moving,
+        "positionM": {"x": 1e9 + 0.125, "y": 2e9 + 0.25, "z": 3e9 + 0.5},
     }
     if moving:
-        data["spawn"]["velocityMps"] = {"x": 10.25, "y": 1.75, "z": 2.5}
-    try:
-        s.fixture("populate", **data)
-        yield p, ego, {(i, 1) for i in range(start, start + count)}
-    finally:
-        if p["authority"]["matchId"] in s.placements:
-            s.fixture("depopulate", authority=p["authority"], first_id=str(start), count=count)
-
-
-def mutate(s, p, keys, changes):
-    ids = sorted(key[0] for key in keys)
-    return int(
-        s.fixture(
-            "change_population",
-            authority=p["authority"],
-            first_id=str(ids[0]),
-            count=len(ids),
-            changes=changes,
-        )["committed_tick"]
-    )
+        spawn["velocityMps"] = {"x": 10.25, "y": 1.75, "z": 2.5}
+    with cohort(s, p, (1 << 53) + 487, count, spawn) as keys:
+        yield p, ego, keys
 
 
 def new_chunks(s, p, ego, keys):
@@ -193,40 +187,62 @@ def test_reassembling_a_snapshot_spanning_the_chunk_size_boundary_returns_every_
         assert set(frame.install()) == keys | {refkey(ego)}
 
 
+def crossing_delta(s, *, mixed):
+    p = s.place("public")
+    ego = s.spawn(p, 1, massKg=1000, maxSpeedMps=8e8, speedFraction=1)["ball"]
+    survivor = s.spawn(p, 2, isGlobal=True, isFree=False)["ball"]
+    n = large(s)
+    near_count = n // 2 if mixed else n
+    first = (1 << 53) + 487
+    near_spawn = {"positionM": {"x": 100}, "isInteractive": True, "isFree": False}
+    moving = {
+        "isGlobal": True,
+        "isInteractive": False,
+        "isFree": True,
+        "massKg": 1e15,
+        "positionM": {"x": 1e9, "y": 2e9, "z": 3e9},
+        "velocityMps": {"x": 30, "y": 4},
+    }
+    with ExitStack() as stack:
+        near = stack.enter_context(cohort(s, p, first, near_count, near_spawn))
+        distant = (
+            stack.enter_context(cohort(s, p, first + near_count, n - near_count, moving)) if mixed else set()
+        )
+        feed = stack.enter_context(s.watch(p, ego))
+        world = feed.frame().install()
+        retained = {refkey(ego), refkey(survivor)} | distant
+        assert set(world) == retained | near
+        s.control(p, ego, gotoDirection={"x": 1})
+        for _ in range(int(s.profile.get("movement_ticks", 120))):
+            frame = feed.frame()
+            world = frame.install(world)
+            if frame.removals:
+                break
+        else:
+            raise AssertionError("the ego did not leave its original observation bubble")
+        assert len(frame.chunks) > 1 and {refkey(r) for r in frame.removals} == near
+        assert set(world) == retained
+        if mixed:
+            assert distant and distant <= set(frame.records)
+        # Compare with an independent bootstrap. Verify that every intervening tick
+        # preserved the same membership while replaying motion to its exact time.
+        snapshot = s.snapshot(p, ego)
+        assert snapshot.tick >= frame.tick
+        while feed.last < snapshot.tick:
+            later = feed.frame()
+            assert not later.removals and set(later.records) <= retained
+            world = later.install(world)
+        assert snapshot.install() == world
+
+
 def test_a_many_ball_removal_spanning_chunks_removes_each_old_generation_once_and_preserves_surviving_neighbors(
     s,
 ):
-    with population(s, large(s)) as (p, ego, keys):
-        base = s.snapshot(p, ego).install()
-        tick = mutate(s, p, keys, [{"offset": 1, "count": len(keys) - 1, "remove": True}])
-        f = s.at(p, tick, ego)
-        survivors = {min(keys), refkey(ego)}
-        assert len(f.chunks) > 1 and {refkey(r) for r in f.removals} == keys - survivors
-        assert set(f.install(base)) == survivors
+    crossing_delta(s, mixed=False)
 
 
 def test_a_mixed_upsert_and_removal_delta_spanning_chunks_produces_the_same_set_as_a_snapshot_at_that_tick(s):
-    with population(s, large(s)) as (p, ego, keys):
-        world = s.snapshot(p, ego).install()
-        half = len(keys) // 2
-        tick = mutate(
-            s,
-            p,
-            keys,
-            [
-                {"offset": 0, "count": half, "remove": True},
-                {"offset": half, "count": len(keys) - half, "set_position_delta_m": {"y": 8}},
-            ],
-        )
-        f = s.at(p, tick, ego)
-        assert len(f.chunks) > 1 and len(f.removals) == half and len(f.upserts) == len(keys) - half
-        # All surviving fixtures are fixed. Intervening empty deltas preserve the identical world.
-        with s.watch(p, ego, after=tick) as deltas:
-            snapshot = s.snapshot(p, ego)
-            for _ in range(snapshot.tick - tick):
-                subsequent = deltas.frame()
-                assert subsequent.upserts == subsequent.removals == []
-        assert f.install(world) == snapshot.install()
+    crossing_delta(s, mixed=True)
 
 
 def test_disconnecting_after_a_nonfinal_chunk_then_resuming_from_the_last_installed_tick_recovers_the_whole_partial_frame(

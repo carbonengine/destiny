@@ -10,7 +10,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **macro\_definition** · `s-ab6e4c36cdb3b6339565123e`
 
-<a href="../../../../../src/MiniCapsule.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _MINICAPSULE_H_
@@ -34,7 +34,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **include** · `s-fd77be167abca127c0a945ac`
 
-<a href="../../../../../src/MiniCapsule.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L6">Original source, line 6</a>
 
 ```cpp
 #include <Blue.h>
@@ -58,7 +58,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **include** · `s-1635359db55321bf5ad51471`
 
-<a href="../../../../../src/MiniCapsule.h#L7">Original source, line 7</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L7">Original source, line 7</a>
 
 ```cpp
 #include "IBall.h"
@@ -82,7 +82,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **include** · `s-3f1334040d1a45d3533d422e`
 
-<a href="../../../../../src/MiniCapsule.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L8">Original source, line 8</a>
 
 ```cpp
 #include "IDstConstants.h"
@@ -106,7 +106,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **include** · `s-9351cc2d0006b1941cce0d38`
 
-<a href="../../../../../src/MiniCapsule.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L9">Original source, line 9</a>
 
 ```cpp
 #include "Vector3d.h"
@@ -130,7 +130,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **include** · `s-77fad5d33c06a0e39da70179`
 
-<a href="../../../../../src/MiniCapsule.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L10">Original source, line 10</a>
 
 ```cpp
 #include "DstConstants.h"
@@ -154,7 +154,7 @@ Source SHA-256: `cd8c4d73aa7e99eb816893fb0a6783d046d7b2148d2fbba754715eaf7d3e6b3
 
 **typedef** · `s-435fa1c102843aa31ec20cd4`
 
-<a href="../../../../../src/MiniCapsule.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L12">Original source, line 12</a>
 
 ```cpp
 typedef int64_t ID;
@@ -180,7 +180,7 @@ typedef int64_t ID;
 
 **class** · `s-4681f6ce2795d20199f55bbd`
 
-<a href="../../../../../src/MiniCapsule.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L14">Original source, line 14</a>
 
 ```cpp
 class MiniCapsule :
@@ -210,7 +210,7 @@ class MiniCapsule :
 
 **macro\_use** · `s-2cf77ecd08f6e55ee986fa17`
 
-<a href="../../../../../src/MiniCapsule.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -240,7 +240,7 @@ EXPOSE_TO_BLUE()
 
 **constructor** · `s-a8118ad0d2a5db6f0fdfec55`
 
-<a href="../../../../../src/MiniCapsule.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -276,7 +276,7 @@ MiniCapsule(IRoot* lockobj = NULL);
 
 **parameter** · `s-9dc9e5d695cf43d353e90879`
 
-<a href="../../../../../src/MiniCapsule.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [MiniCapsule::MiniCapsule](MiniCapsule.h.md#s-a8118ad0d2a5db6f0fdfec55)
 
@@ -305,7 +305,7 @@ IRoot* lockobj = NULL
 
 **destructor** · `s-033eb2d612beb212eee44a0a`
 
-<a href="../../../../../src/MiniCapsule.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -333,7 +333,7 @@ Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd
 
 **field** · `s-dffb130e2646bbec7a779424`
 
-<a href="../../../../../src/MiniCapsule.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L24">Original source, line 24</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -362,7 +362,7 @@ ID mId;
 
 **field** · `s-690b3214d1697c6dd53087e2`
 
-<a href="../../../../../src/MiniCapsule.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -391,7 +391,7 @@ ID mParentBallID;
 
 **field** · `s-4d8d52282ab19e8858bc820d`
 
-<a href="../../../../../src/MiniCapsule.h#L26">Original source, line 26</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L26">Original source, line 26</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -420,7 +420,7 @@ Vector3d mHemisphereA;
 
 **field** · `s-9f439b2af956180a270b5166`
 
-<a href="../../../../../src/MiniCapsule.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L27">Original source, line 27</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -449,7 +449,7 @@ Vector3d mHemisphereB;
 
 **field** · `s-8f32f8940e28eedda0deaf27`
 
-<a href="../../../../../src/MiniCapsule.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -478,7 +478,7 @@ float mRadius;
 
 **method** · `s-057f51425efb6eeeb14c7969`
 
-<a href="../../../../../src/MiniCapsule.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [MiniCapsule](MiniCapsule.h.md#s-4681f6ce2795d20199f55bbd)
 
@@ -515,7 +515,7 @@ PyObject* Py__init__ ( PyObject* args );
 
 **parameter** · `s-3859a7bf115bf028118481db`
 
-<a href="../../../../../src/MiniCapsule.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [MiniCapsule::Py\_\_init\_\_](MiniCapsule.h.md#s-057f51425efb6eeeb14c7969)
 
@@ -543,7 +543,7 @@ PyObject* args
 
 **macro\_use** · `s-51f874e4d80e82b4a83bf4f5`
 
-<a href="../../../../../src/MiniCapsule.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/MiniCapsule.h#L35">Original source, line 35</a>
 
 ```cpp
 TYPEDEF_BLUECLASS(MiniCapsule)

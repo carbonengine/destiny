@@ -10,7 +10,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-4661f899991150695f533c23`
 
-<a href="../../../../../src/autoversion.h#L8">Original source, line 8</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L8">Original source, line 8</a>
 
 ```cpp
 #define EVEVER  9
@@ -40,7 +40,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-b679577c0fd9562f9004bff1`
 
-<a href="../../../../../src/autoversion.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L9">Original source, line 9</a>
 
 ```cpp
 #define EVEDELIVERY  9
@@ -58,7 +58,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-e41c5cfbcd3b7ecb24f4c3e7`
 
-<a href="../../../../../src/autoversion.h#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L10">Original source, line 10</a>
 
 ```cpp
 #define EVEBUILD  9
@@ -76,7 +76,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-bdfa7962e51289552d5ce44a`
 
-<a href="../../../../../src/autoversion.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L11">Original source, line 11</a>
 
 ```cpp
 #define EVEPROJECTVER 9
@@ -94,7 +94,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-a0cd8660b964acfd2f7cb2e0`
 
-<a href="../../../../../src/autoversion.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L12">Original source, line 12</a>
 
 ```cpp
 #define EVEVERSIONSTRING "9.9.9.9\0"
@@ -112,7 +112,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-0607fa56bbab2ed4956d66d3`
 
-<a href="../../../../../src/autoversion.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L13">Original source, line 13</a>
 
 ```cpp
 #define EVEBUILDDATE "Sometime, someday, somewhere\0"
@@ -130,7 +130,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-312615564bb811cfa6d010cc`
 
-<a href="../../../../../src/autoversion.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L14">Original source, line 14</a>
 
 ```cpp
 #define EVECOMPANY "CCP hf.\0"
@@ -148,7 +148,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-2ee6c4ef4b8fc40701d2af7b`
 
-<a href="../../../../../src/autoversion.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L15">Original source, line 15</a>
 
 ```cpp
 #define EVECOPYRIGHT "Copyright © 2009 CCP ehf.\0"
@@ -166,7 +166,7 @@ Source SHA-256: `c708810d326bd38d1daf536a66a3a24225a16b605c82183bebcf9b426cd0e9d
 
 **macro\_definition** · `s-117bc467cb2cae5cb8b717d6`
 
-<a href="../../../../../src/autoversion.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/autoversion.h#L16">Original source, line 16</a>
 
 ```cpp
 #define EVEPRODUCTVER "9.9\0"

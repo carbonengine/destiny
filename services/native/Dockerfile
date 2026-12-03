@@ -39,8 +39,12 @@ RUN git init --quiet \
 
 RUN --mount=type=cache,target=/root/.cache/vcpkg/registries,sharing=locked \
     --mount=type=cache,target=/downloads,sharing=locked \
-    VCPKG_DOWNLOADS=/downloads pwsh -NoLogo -NoProfile -File tools/Build-Destiny.ps1 -BuildDirectory /build/native -Jobs "$BUILD_JOBS" \
-    && services/native/package-runtime.sh /build/native /opt/destiny-native \
+    VCPKG_DOWNLOADS=/downloads pwsh -NoLogo -NoProfile -File tools/Build-Destiny.ps1 -BuildDirectory /build/native -Jobs "$BUILD_JOBS"
+
+COPY .github/workflows/Cargo.toml .github/workflows/binary-provenance.json /src/.github/workflows/
+COPY .github/workflows/target/x86_64-unknown-linux-musl/release/ci-package /usr/local/bin/ci-package
+RUN python3 -c 'import hashlib, json, pathlib, sys; file = pathlib.Path("/usr/local/bin/ci-package"); expected = json.loads(pathlib.Path(".github/workflows/binary-provenance.json").read_bytes())["executables"]["ci-package"]; sys.exit(0 if hashlib.sha256(file.read_bytes()).hexdigest() == expected else "ci-package SHA-256 mismatch")' \
+    && ci-package /build/native /opt/destiny-native \
     && python3 services/native/test_driver.py /opt/destiny-native/bin/destiny-native
 
 FROM runtime-deps AS native-runtime

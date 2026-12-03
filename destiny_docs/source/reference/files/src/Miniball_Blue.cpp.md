@@ -10,7 +10,7 @@ Source SHA-256: `6b7b495b1197e6152b01ad55188f97a199a213e4c86426f24fef9706534251f
 
 **include** · `s-94d34064891aa9e541dbc304`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L3">Original source, line 3</a>
 
 ```cpp
 #include "StdAfx.h"
@@ -26,7 +26,7 @@ Source SHA-256: `6b7b495b1197e6152b01ad55188f97a199a213e4c86426f24fef9706534251f
 
 **include** · `s-d9c23182f3dec4d5fd060d96`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L4">Original source, line 4</a>
 
 ```cpp
 #include "MiniBall.h"
@@ -38,7 +38,7 @@ Source SHA-256: `6b7b495b1197e6152b01ad55188f97a199a213e4c86426f24fef9706534251f
 
 **method** · `s-8a99eefe4fa39ec8a6c4201c`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L6">Original source, line 6</a>
 
 ```cpp
 const Be::ClassInfo* MiniBall::ExposeToBlue()
@@ -60,7 +60,7 @@ const Be::ClassInfo* MiniBall::ExposeToBlue()
 
 **macro\_use** · `s-27aa0ea030eeb3df7b26c561`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L9">Original source, line 9</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -84,7 +84,7 @@ EXPOSURE_BEGIN(MiniBall, "")
 
 **macro\_use** · `s-369c00dba314110d5956e2e4`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L10">Original source, line 10</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L10">Original source, line 10</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -107,7 +107,7 @@ MAP_INTERFACE(IRoot)
 
 **macro\_use** · `s-4ebb1378fd306f1d8b07407e`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L11">Original source, line 11</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -130,7 +130,7 @@ MAP_INTERFACE(MiniBall)
 
 **macro\_use** · `s-01d3b1c67f1207d9107848b0`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L15">Original source, line 15</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -162,7 +162,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-b8f6c9824f8572aafcc156ed`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L25">Original source, line 25</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -194,7 +194,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-6e2d9e20e7f042278b16a0e3`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L35">Original source, line 35</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -226,7 +226,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-787cfeb57501e8e50ec2f4d3`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L45">Original source, line 45</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L45">Original source, line 45</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -258,7 +258,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-b7de21caa208f2bad1c875ac`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L55">Original source, line 55</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -290,7 +290,7 @@ MAP_ATTRIBUTE
 
 **macro\_use** · `s-4fbed3ce6e47f6d2fc403f0d`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L65">Original source, line 65</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 
@@ -320,7 +320,7 @@ MAP_METHOD_AS_METHOD
 
 **macro\_use** · `s-9172a2f758dbca605a99eea0`
 
-<a href="../../../../../src/Miniball_Blue.cpp#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/Miniball_Blue.cpp#L71">Original source, line 71</a>
 
 Enclosing declaration: [MiniBall::ExposeToBlue](Miniball_Blue.cpp.md#s-8a99eefe4fa39ec8a6c4201c)
 

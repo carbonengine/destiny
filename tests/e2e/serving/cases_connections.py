@@ -207,14 +207,17 @@ def test_a_truncated_request_body_applies_no_command_and_a_retry_with_a_complete
 
 def test_unsupported_content_or_wire_encoding_returns_a_client_error_without_changing_the_match(s):
     p = s.place("public")
-    payload = json.dumps(s.spawn_request(p, 10)).encode()
+    req = s.spawn_request(p, 10)
+    payload = json.dumps(req).encode()
     headers = [
         {"Content-Type": "application/x-e2e-unsupported"},
         {"Content-Type": "application/json", "Content-Encoding": "e2e-unsupported"},
     ]
     for fields in headers:
-        status, _ = send(s, p, payload, fields)
-        assert 400 <= status < 500
+        status, raw = send(s, p, payload, fields)
+        if 200 <= status < 300:
+            s.observe_result("ApplyCommand", req, json.loads(raw))
+        assert 400 <= status < 500, f"server answered unsupported headers {fields} with HTTP {status}"
     assert not s.snapshot(p).records
 
 

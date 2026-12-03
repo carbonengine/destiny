@@ -10,7 +10,7 @@ Source SHA-256: `90d722e6815d83b183a3903fcd9ffc25f1473aeb876f8615c30f0a601a5e27d
 
 **macro\_definition** · `s-fac274ac4845a36676a9c8c1`
 
-<a href="../../../../../src/IDstConstants.h#L4">Original source, line 4</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L4">Original source, line 4</a>
 
 ```cpp
 #define _IDstConstants_H_
@@ -34,7 +34,7 @@ Source SHA-256: `90d722e6815d83b183a3903fcd9ffc25f1473aeb876f8615c30f0a601a5e27d
 
 **enum** · `s-6c0c46ba5cf939a437a5d359`
 
-<a href="../../../../../src/IDstConstants.h#L11">Original source, line 11</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L11">Original source, line 11</a>
 
 ```cpp
 enum DSTBALLMODE
@@ -76,7 +76,7 @@ enum DSTBALLMODE
 
 **enumerator** · `s-37952a0d11cbec1022961fbb`
 
-<a href="../../../../../src/IDstConstants.h#L13">Original source, line 13</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L13">Original source, line 13</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -102,7 +102,7 @@ DSTBALL_GOTO
 
 **enumerator** · `s-e42641388478bb57f2798c1b`
 
-<a href="../../../../../src/IDstConstants.h#L14">Original source, line 14</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L14">Original source, line 14</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -128,7 +128,7 @@ DSTBALL_FOLLOW
 
 **enumerator** · `s-a37b968319ba293f48465ead`
 
-<a href="../../../../../src/IDstConstants.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L15">Original source, line 15</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -154,7 +154,7 @@ DSTBALL_STOP
 
 **enumerator** · `s-b535042ce962bfc385dca0bf`
 
-<a href="../../../../../src/IDstConstants.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -180,7 +180,7 @@ DSTBALL_WARP
 
 **enumerator** · `s-c997c15b78674930de95ecc5`
 
-<a href="../../../../../src/IDstConstants.h#L17">Original source, line 17</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L17">Original source, line 17</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -206,7 +206,7 @@ DSTBALL_ORBIT
 
 **enumerator** · `s-73716fb6671f0d032e0c99bc`
 
-<a href="../../../../../src/IDstConstants.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L18">Original source, line 18</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -232,7 +232,7 @@ DSTBALL_MISSILE
 
 **enumerator** · `s-6d31fc00f15f49c8f5ec20b5`
 
-<a href="../../../../../src/IDstConstants.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -258,7 +258,7 @@ DSTBALL_MUSHROOM
 
 **enumerator** · `s-fb217071f79789aa696a6ae5`
 
-<a href="../../../../../src/IDstConstants.h#L20">Original source, line 20</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L20">Original source, line 20</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -284,7 +284,7 @@ DSTBALL_BOID
 
 **enumerator** · `s-63b2e09a4ac069e6692b3629`
 
-<a href="../../../../../src/IDstConstants.h#L21">Original source, line 21</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L21">Original source, line 21</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -310,7 +310,7 @@ DSTBALL_TROLL
 
 **enumerator** · `s-67d29b6c9c736ec716c9c161`
 
-<a href="../../../../../src/IDstConstants.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L22">Original source, line 22</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -336,7 +336,7 @@ DSTBALL_MINIBALL
 
 **enumerator** · `s-1fd73a9583b585a4ed763f5d`
 
-<a href="../../../../../src/IDstConstants.h#L23">Original source, line 23</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L23">Original source, line 23</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -362,7 +362,7 @@ DSTBALL_FIELD
 
 **enumerator** · `s-5a11edb46251f30409fc9bd5`
 
-<a href="../../../../../src/IDstConstants.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L24">Original source, line 24</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -388,7 +388,7 @@ DSTBALL_RIGID
 
 **enumerator** · `s-ed44651e25b2e13a2856b52c`
 
-<a href="../../../../../src/IDstConstants.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [DSTBALLMODE](IDstConstants.h.md#s-6c0c46ba5cf939a437a5d359)
 
@@ -414,7 +414,7 @@ DSTBALL_FORMATION
 
 **enum** · `s-63360dfabd7264dce00f72f2`
 
-<a href="../../../../../src/IDstConstants.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L28">Original source, line 28</a>
 
 ```cpp
 enum DESTINYPACKETS
@@ -440,7 +440,7 @@ enum DESTINYPACKETS
 
 **enumerator** · `s-b9aecf86aee62d06204a2f64`
 
-<a href="../../../../../src/IDstConstants.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L30">Original source, line 30</a>
 
 Enclosing declaration: [DESTINYPACKETS](IDstConstants.h.md#s-63360dfabd7264dce00f72f2)
 
@@ -466,7 +466,7 @@ DESTINY_FULLSTATE
 
 **enumerator** · `s-ba8d5caf8fe760c9be8c79f6`
 
-<a href="../../../../../src/IDstConstants.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [DESTINYPACKETS](IDstConstants.h.md#s-63360dfabd7264dce00f72f2)
 
@@ -492,7 +492,7 @@ DESTINY_BALLS
 
 **enum** · `s-2b0de21de2c69e48eb57120f`
 
-<a href="../../../../../src/IDstConstants.h#L35">Original source, line 35</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L35">Original source, line 35</a>
 
 ```cpp
 enum BALLFLAGS
@@ -518,7 +518,7 @@ enum BALLFLAGS
 
 **enumerator** · `s-1538b9ea031f1e79f0dc929c`
 
-<a href="../../../../../src/IDstConstants.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L37">Original source, line 37</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -545,7 +545,7 @@ DSTBALL_ISFREE        = 0x00000001
 
 **enumerator** · `s-3ea0de08eadf4e5afe058595`
 
-<a href="../../../../../src/IDstConstants.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L38">Original source, line 38</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -572,7 +572,7 @@ DSTBALL_ISGLOBAL      = 0x00000002
 
 **enumerator** · `s-da6a9b1bf40ec1409455f33c`
 
-<a href="../../../../../src/IDstConstants.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L39">Original source, line 39</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -599,7 +599,7 @@ DSTBALL_ISMASSIVE     = 0x00000004
 
 **enumerator** · `s-aed2b22b0964b50e8c6a48c4`
 
-<a href="../../../../../src/IDstConstants.h#L40">Original source, line 40</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L40">Original source, line 40</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -626,7 +626,7 @@ DSTBALL_ISINTERACTIVE = 0x00000008
 
 **enumerator** · `s-0aa3e5f42a8f5d141e04eb51`
 
-<a href="../../../../../src/IDstConstants.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -653,7 +653,7 @@ DSTBALL_ISSPACEJUNK   = 0x00000010
 
 **enumerator** · `s-fc596cd35ba7a3905067d9c9`
 
-<a href="../../../../../src/IDstConstants.h#L42">Original source, line 42</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L42">Original source, line 42</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -680,7 +680,7 @@ DSTBALL_HASMINIBOXES  = 0x00000020
 
 **enumerator** · `s-c63c5e58b410dacd6c052c61`
 
-<a href="../../../../../src/IDstConstants.h#L43">Original source, line 43</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L43">Original source, line 43</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -707,7 +707,7 @@ DSTBALL_HASMINIBALLS  = 0x00000040
 
 **enumerator** · `s-9bc1f0e9a87a99f72411dc9c`
 
-<a href="../../../../../src/IDstConstants.h#L44">Original source, line 44</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L44">Original source, line 44</a>
 
 Enclosing declaration: [BALLFLAGS](IDstConstants.h.md#s-2b0de21de2c69e48eb57120f)
 
@@ -734,7 +734,7 @@ DSTBALL_HASMINICAPSULES  = 0x00000080
 
 **enum** · `s-572b683baf64c44d80755833`
 
-<a href="../../../../../src/IDstConstants.h#L50">Original source, line 50</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L50">Original source, line 50</a>
 
 ```cpp
 enum DSTMESSAGE
@@ -772,7 +772,7 @@ enum DSTMESSAGE
 
 **enumerator** · `s-3b714868ddf360b7e549dcce`
 
-<a href="../../../../../src/IDstConstants.h#L52">Original source, line 52</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L52">Original source, line 52</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -799,7 +799,7 @@ DST_INVALID  = -1
 
 **enumerator** · `s-bfe9f5ff179959cafc6e485c`
 
-<a href="../../../../../src/IDstConstants.h#L55">Original source, line 55</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L55">Original source, line 55</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -830,7 +830,7 @@ DST_RAW		= 0
 
 **enumerator** · `s-d40e6791c99e8df53fb15494`
 
-<a href="../../../../../src/IDstConstants.h#L61">Original source, line 61</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L61">Original source, line 61</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -868,7 +868,7 @@ DST_CREATE
 
 **enumerator** · `s-7cab9309cf6401dab8d95207`
 
-<a href="../../../../../src/IDstConstants.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L62">Original source, line 62</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -894,7 +894,7 @@ DST_DESTROY
 
 **enumerator** · `s-a06d25eed035b53267675f00`
 
-<a href="../../../../../src/IDstConstants.h#L63">Original source, line 63</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L63">Original source, line 63</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -920,7 +920,7 @@ DST_PROXIMITY
 
 **enumerator** · `s-a0e1c63a817b527be5234759`
 
-<a href="../../../../../src/IDstConstants.h#L64">Original source, line 64</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L64">Original source, line 64</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -946,7 +946,7 @@ DST_PRETICK
 
 **enumerator** · `s-82266730f95d3a0024332dbf`
 
-<a href="../../../../../src/IDstConstants.h#L65">Original source, line 65</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L65">Original source, line 65</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -972,7 +972,7 @@ DST_POSTTICK
 
 **enumerator** · `s-bb855625fcf67802a057cc0b`
 
-<a href="../../../../../src/IDstConstants.h#L66">Original source, line 66</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L66">Original source, line 66</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -998,7 +998,7 @@ DST_COLLISION
 
 **enumerator** · `s-b7f214fc9fe8546da6fa9a09`
 
-<a href="../../../../../src/IDstConstants.h#L67">Original source, line 67</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L67">Original source, line 67</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -1024,7 +1024,7 @@ DST_RANGE
 
 **enumerator** · `s-09ada1dc79282c23804dacd2`
 
-<a href="../../../../../src/IDstConstants.h#L68">Original source, line 68</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L68">Original source, line 68</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -1050,7 +1050,7 @@ DST_MODECHANGE
 
 **enumerator** · `s-c462a9ed16b9ae06106dc284`
 
-<a href="../../../../../src/IDstConstants.h#L69">Original source, line 69</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L69">Original source, line 69</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -1076,7 +1076,7 @@ DST_PARTITION
 
 **enumerator** · `s-cdcfe5c2dc5a71c1eb204c6b`
 
-<a href="../../../../../src/IDstConstants.h#L70">Original source, line 70</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L70">Original source, line 70</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -1102,7 +1102,7 @@ DST_WARPACTIVATION
 
 **enumerator** · `s-7678b9fa04e73e448cd17360`
 
-<a href="../../../../../src/IDstConstants.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [DSTMESSAGE](IDstConstants.h.md#s-572b683baf64c44d80755833)
 
@@ -1128,7 +1128,7 @@ DST_WARPEXIT
 
 **enum** · `s-3da4dc40fa8f5eb7b6098d9c`
 
-<a href="../../../../../src/IDstConstants.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L74">Original source, line 74</a>
 
 ```cpp
 enum DSTCONSTANTS
@@ -1154,7 +1154,7 @@ enum DSTCONSTANTS
 
 **enumerator** · `s-53a96b0f1d6cfa4037410f9b`
 
-<a href="../../../../../src/IDstConstants.h#L76">Original source, line 76</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L76">Original source, line 76</a>
 
 Enclosing declaration: [DSTCONSTANTS](IDstConstants.h.md#s-3da4dc40fa8f5eb7b6098d9c)
 
@@ -1181,7 +1181,7 @@ DSTLOCALBALLS = -1073741824
 
 **enumerator** · `s-7b06ab8406ca0f8f857e736a`
 
-<a href="../../../../../src/IDstConstants.h#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L77">Original source, line 77</a>
 
 Enclosing declaration: [DSTCONSTANTS](IDstConstants.h.md#s-3da4dc40fa8f5eb7b6098d9c)
 
@@ -1208,7 +1208,7 @@ DSTNORMALCLOAK = 1
 
 **enumerator** · `s-367d1975881c8be372f3060e`
 
-<a href="../../../../../src/IDstConstants.h#L78">Original source, line 78</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L78">Original source, line 78</a>
 
 Enclosing declaration: [DSTCONSTANTS](IDstConstants.h.md#s-3da4dc40fa8f5eb7b6098d9c)
 
@@ -1235,7 +1235,7 @@ DSTRESTORECLOAK = 2
 
 **enumerator** · `s-6a3fa6449b579198f9937639`
 
-<a href="../../../../../src/IDstConstants.h#L79">Original source, line 79</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/IDstConstants.h#L79">Original source, line 79</a>
 
 Enclosing declaration: [DSTCONSTANTS](IDstConstants.h.md#s-3da4dc40fa8f5eb7b6098d9c)
 

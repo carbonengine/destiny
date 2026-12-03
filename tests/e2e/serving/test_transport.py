@@ -66,9 +66,63 @@ class FixtureFallback(unittest.TestCase):
             with self.assertRaisesRegex(RemoteError, "control plane is down"):
                 serving.fixture("one_shot_proxy", method="ApplyCommand")
 
+    def test_unimplemented_service_method_does_not_authorize_a_fixture_fallback(self):
+        ctx = Mock()
+        ctx.config = {"channels": {"serving_fixture": {}}}
+        ctx.call.side_effect = RemoteError("UNIMPLEMENTED", "remote service has no such RPC")
+        with Serving(ctx) as serving:
+            with self.assertRaisesRegex(RemoteError, "remote service has no such RPC"):
+                serving.fixture("one_shot_proxy", method="ApplyCommand")
+
     def test_trailing_partial_record_cannot_be_installed(self):
         stream = ndjson([b'{"mess', b'age":1}\n{"mes', b'sage":2}\n{"m'])
         self.assertEqual(next(stream), b'{"message":1}')
         self.assertEqual(next(stream), b'{"message":2}')
         with self.assertRaisesRegex(ValueError, "inside"):
             next(stream)
+
+    def test_disconnect_between_complete_frames_interrupts_http_chunk_framing(self):
+        class Upstream(BaseHTTPRequestHandler):
+            def do_POST(self):
+                self.rfile.read(int(self.headers["Content-Length"]))
+                self.send_response(200)
+                self.send_header("Content-Type", "application/x-ndjson")
+                self.end_headers()
+                for tick in range(5):
+                    self.wfile.write(
+                        json.dumps({"message": {"header": {"tick": str(tick), "finalChunk": True}}}).encode()
+                        + b"\n"
+                    )
+
+            def log_message(self, *_):
+                pass
+
+        import http.client
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Upstream)
+        thread = threading.Thread(target=server.serve_forever, kwargs={"poll_interval": 0.025}, daemon=True)
+        thread.start()
+        try:
+            with tempfile.TemporaryDirectory() as work:
+                ctx = Mock()
+                ctx.tmp = Path(work)
+                ctx.config = {"serving": {"timeout_seconds": 3}}
+                with Serving(ctx) as serving:
+                    proxy = serving.fixture(
+                        "one_shot_proxy",
+                        method="WatchView",
+                        binding=HTTP,
+                        fault="disconnect_after_frames",
+                        frames=3,
+                        upstream=f"http://127.0.0.1:{server.server_port}",
+                    )
+                    with http_call(proxy["uri"], "WatchView", {}, {}, 3) as stream:
+                        self.assertEqual(
+                            [stream.chunk()["header"]["tick"] for _ in range(3)], ["0", "1", "2"]
+                        )
+                        with self.assertRaises((http.client.IncompleteRead, ConnectionResetError)):
+                            stream.chunk()
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join(3)

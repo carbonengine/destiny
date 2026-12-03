@@ -10,7 +10,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **macro\_definition** · `s-a1f047536d99bf5272b4e19d`
 
-<a href="../../../../../src/StdAfx.h#L9">Original source, line 9</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L9">Original source, line 9</a>
 
 ```cpp
 #define AFX_STDAFX_H__A66F166E_1592_4E0F_8679_63123BFECD49__INCLUDED_
@@ -34,7 +34,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **directive** · `s-23167d6055b6a5d675f96a29`
 
-<a href="../../../../../src/StdAfx.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L12">Original source, line 12</a>
 
 ```cpp
 #pragma once
@@ -63,7 +63,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **macro\_definition** · `s-fd6e62db78e6db931e506d32`
 
-<a href="../../../../../src/StdAfx.h#L15">Original source, line 15</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L15">Original source, line 15</a>
 
 ```cpp
 #define NOMINMAX
@@ -87,7 +87,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **macro\_definition** · `s-821f5c7cab87637fff9958e2`
 
-<a href="../../../../../src/StdAfx.h#L18">Original source, line 18</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L18">Original source, line 18</a>
 
 ```cpp
 #define VC_EXTRALEAN		// Exclude rarely-used stuff from Windows headers
@@ -115,7 +115,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **macro\_definition** · `s-938c23ff01e18deae6229475`
 
-<a href="../../../../../src/StdAfx.h#L22">Original source, line 22</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L22">Original source, line 22</a>
 
 ```cpp
 #define _HAS_EXCEPTIONS 0
@@ -149,7 +149,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **include** · `s-c82cf84dee6628d15667b8b2`
 
-<a href="../../../../../src/StdAfx.h#L24">Original source, line 24</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L24">Original source, line 24</a>
 
 ```cpp
 #include <exception>
@@ -178,7 +178,7 @@ Source SHA-256: `899ba5bbf4bcf11d57e577cd15e8a92bd8963464dc41591628e95286f0ea02d
 
 **using** · `s-13f7d4b44d8376982073aada`
 
-<a href="../../../../../src/StdAfx.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L25">Original source, line 25</a>
 
 ```cpp
 using std::exception;
@@ -207,7 +207,7 @@ using std::exception;
 
 **macro\_definition** · `s-3c904240c79f246458d48610`
 
-<a href="../../../../../src/StdAfx.h#L27">Original source, line 27</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L27">Original source, line 27</a>
 
 ```cpp
 #define _HAS_EXCEPTIONS 1
@@ -239,7 +239,7 @@ using std::exception;
 
 **include** · `s-b1b2068f6480c7e119975a70`
 
-<a href="../../../../../src/StdAfx.h#L30">Original source, line 30</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L30">Original source, line 30</a>
 
 ```cpp
 #include <CcpMath.h>
@@ -263,7 +263,7 @@ using std::exception;
 
 **macro\_definition** · `s-148e89072330779d097c8594`
 
-<a href="../../../../../src/StdAfx.h#L32">Original source, line 32</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L32">Original source, line 32</a>
 
 ```cpp
 #define BLUE_OVERRIDE_VECTOR_TYPES 1
@@ -288,7 +288,7 @@ using std::exception;
 
 **include** · `s-368c226ed38832525dccc7d0`
 
-<a href="../../../../../src/StdAfx.h#L33">Original source, line 33</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L33">Original source, line 33</a>
 
 ```cpp
 #include <BlueExposure.h>
@@ -312,7 +312,7 @@ using std::exception;
 
 **include** · `s-7a89ca3908647fac9015e412`
 
-<a href="../../../../../src/StdAfx.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L34">Original source, line 34</a>
 
 ```cpp
 #include <Blue.h>
@@ -336,7 +336,7 @@ using std::exception;
 
 **include** · `s-b805103a507ea11f7073db9d`
 
-<a href="../../../../../src/StdAfx.h#L36">Original source, line 36</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L36">Original source, line 36</a>
 
 ```cpp
 #include "destinyId.h"
@@ -360,7 +360,7 @@ using std::exception;
 
 **include** · `s-d4eee3785227ae508ce78131`
 
-<a href="../../../../../src/StdAfx.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L37">Original source, line 37</a>
 
 ```cpp
 #include <IBluePython.h>
@@ -384,7 +384,7 @@ using std::exception;
 
 **include** · `s-8db9bef676985fe62f856c6f`
 
-<a href="../../../../../src/StdAfx.h#L38">Original source, line 38</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L38">Original source, line 38</a>
 
 ```cpp
 #include <IBlueOS.h>
@@ -408,7 +408,7 @@ using std::exception;
 
 **include** · `s-138b211ee9abf3223448d7e4`
 
-<a href="../../../../../src/StdAfx.h#L39">Original source, line 39</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L39">Original source, line 39</a>
 
 ```cpp
 #include "IBluePersist.h"
@@ -432,7 +432,7 @@ using std::exception;
 
 **include** · `s-469c0325505850e55f18d004`
 
-<a href="../../../../../src/StdAfx.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/StdAfx.h#L41">Original source, line 41</a>
 
 ```cpp
 #include "BlueStatistics.h"

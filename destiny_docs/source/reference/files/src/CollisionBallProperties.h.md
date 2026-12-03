@@ -10,7 +10,7 @@ Source SHA-256: `3dac15d8d5999e10b4df0ed0c8c098170eb188ba9037805b1b2cdf27bd5790d
 
 **directive** · `s-15e09b8ba108d57516e86fa8`
 
-<a href="../../../../../src/CollisionBallProperties.h#L3">Original source, line 3</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L3">Original source, line 3</a>
 
 ```cpp
 #pragma once
@@ -26,7 +26,7 @@ Source SHA-256: `3dac15d8d5999e10b4df0ed0c8c098170eb188ba9037805b1b2cdf27bd5790d
 
 **include** · `s-e120cb095202837a97fc0154`
 
-<a href="../../../../../src/CollisionBallProperties.h#L5">Original source, line 5</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L5">Original source, line 5</a>
 
 ```cpp
 #include "CollisionStructures.h"
@@ -50,7 +50,7 @@ Source SHA-256: `3dac15d8d5999e10b4df0ed0c8c098170eb188ba9037805b1b2cdf27bd5790d
 
 **include** · `s-7609471c46f5a56e088d7f91`
 
-<a href="../../../../../src/CollisionBallProperties.h#L6">Original source, line 6</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L6">Original source, line 6</a>
 
 ```cpp
 #include "Ball.h"
@@ -74,7 +74,7 @@ Source SHA-256: `3dac15d8d5999e10b4df0ed0c8c098170eb188ba9037805b1b2cdf27bd5790d
 
 **class** · `s-16abe492d06342ebad4b07be`
 
-<a href="../../../../../src/CollisionBallProperties.h#L12">Original source, line 12</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L12">Original source, line 12</a>
 
 ```cpp
 class CollisionBallProperties
@@ -116,7 +116,7 @@ class CollisionBallProperties
 
 **field** · `s-629bea019c54013e15117e50`
 
-<a href="../../../../../src/CollisionBallProperties.h#L16">Original source, line 16</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L16">Original source, line 16</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -152,7 +152,7 @@ const double m_fuzzyDelta;
 
 **field** · `s-abae73a32bd3692d44a62c8c`
 
-<a href="../../../../../src/CollisionBallProperties.h#L19">Original source, line 19</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L19">Original source, line 19</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -185,7 +185,7 @@ Ball* m_ball;
 
 **field** · `s-1f274df67a2985a3598da9f7`
 
-<a href="../../../../../src/CollisionBallProperties.h#L25">Original source, line 25</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L25">Original source, line 25</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -230,7 +230,7 @@ std::vector<BallLocation> m_locations;
 
 **field** · `s-b71207430b43a09b39ef9746`
 
-<a href="../../../../../src/CollisionBallProperties.h#L28">Original source, line 28</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L28">Original source, line 28</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -263,7 +263,7 @@ double m_maxTime;
 
 **field** · `s-f2485238d29dc3f32594a633`
 
-<a href="../../../../../src/CollisionBallProperties.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -296,7 +296,7 @@ double m_tStart, m_tEnd;
 
 **field** · `s-455fd2a0f859a1beea5f5a36`
 
-<a href="../../../../../src/CollisionBallProperties.h#L31">Original source, line 31</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L31">Original source, line 31</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -329,7 +329,7 @@ double m_tStart, m_tEnd;
 
 **field** · `s-39f3e3686784b2a5ce628b10`
 
-<a href="../../../../../src/CollisionBallProperties.h#L34">Original source, line 34</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L34">Original source, line 34</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -362,7 +362,7 @@ float m_tau;
 
 **constructor** · `s-a76f759d9a9ac2fd2add916f`
 
-<a href="../../../../../src/CollisionBallProperties.h#L37">Original source, line 37</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L37">Original source, line 37</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -394,7 +394,7 @@ CollisionBallProperties();
 
 **method** · `s-d80eb51565c0a6f98fb06694`
 
-<a href="../../../../../src/CollisionBallProperties.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -445,7 +445,7 @@ void Initialize( Ball* ball, double t_end );
 
 **parameter** · `s-4372f3e85e3437c2e817da46`
 
-<a href="../../../../../src/CollisionBallProperties.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [CollisionBallProperties::Initialize](CollisionBallProperties.h.md#s-d80eb51565c0a6f98fb06694)
 
@@ -473,7 +473,7 @@ Ball* ball
 
 **parameter** · `s-d4a2ecf1a7c643ad2b5026d7`
 
-<a href="../../../../../src/CollisionBallProperties.h#L41">Original source, line 41</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L41">Original source, line 41</a>
 
 Enclosing declaration: [CollisionBallProperties::Initialize](CollisionBallProperties.h.md#s-d80eb51565c0a6f98fb06694)
 
@@ -501,7 +501,7 @@ double t_end
 
 **method** · `s-d52481c0b32d818a79fea9d5`
 
-<a href="../../../../../src/CollisionBallProperties.h#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L48">Original source, line 48</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -558,7 +558,7 @@ std::vector<std::pair<double, ID>> AddImpact( const CollisionImpact& impact );
 
 **parameter** · `s-909a376e5999069d9a58f44a`
 
-<a href="../../../../../src/CollisionBallProperties.h#L48">Original source, line 48</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L48">Original source, line 48</a>
 
 Enclosing declaration: [CollisionBallProperties::AddImpact](CollisionBallProperties.h.md#s-d52481c0b32d818a79fea9d5)
 
@@ -586,7 +586,7 @@ const CollisionImpact& impact
 
 **method** · `s-29dd5fd2be9fa5574ed56e63`
 
-<a href="../../../../../src/CollisionBallProperties.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -641,7 +641,7 @@ std::vector<std::pair<double, ID>> RemoveImpact( double time, ID collider );
 
 **parameter** · `s-ed81da3effc1ee33aa80cf16`
 
-<a href="../../../../../src/CollisionBallProperties.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [CollisionBallProperties::RemoveImpact](CollisionBallProperties.h.md#s-29dd5fd2be9fa5574ed56e63)
 
@@ -669,7 +669,7 @@ double time
 
 **parameter** · `s-c1152c46bad1f2b9a4da1035`
 
-<a href="../../../../../src/CollisionBallProperties.h#L53">Original source, line 53</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L53">Original source, line 53</a>
 
 Enclosing declaration: [CollisionBallProperties::RemoveImpact](CollisionBallProperties.h.md#s-29dd5fd2be9fa5574ed56e63)
 
@@ -697,7 +697,7 @@ ID collider
 
 **method** · `s-b29f0c687b0005ea7bf47ed3`
 
-<a href="../../../../../src/CollisionBallProperties.h#L58">Original source, line 58</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L58">Original source, line 58</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -738,7 +738,7 @@ void CalculateEnd();
 
 **method** · `s-e9a9fce3d711cc0b6e19e38d`
 
-<a href="../../../../../src/CollisionBallProperties.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L62">Original source, line 62</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -789,7 +789,7 @@ bool IgnoreCollision( ID colliderID, double timeOfImpact );
 
 **parameter** · `s-9b3f940c3660e22cfe9fffd9`
 
-<a href="../../../../../src/CollisionBallProperties.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L62">Original source, line 62</a>
 
 Enclosing declaration: [CollisionBallProperties::IgnoreCollision](CollisionBallProperties.h.md#s-e9a9fce3d711cc0b6e19e38d)
 
@@ -817,7 +817,7 @@ ID colliderID
 
 **parameter** · `s-ae5defe9e2a4e67806308efb`
 
-<a href="../../../../../src/CollisionBallProperties.h#L62">Original source, line 62</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L62">Original source, line 62</a>
 
 Enclosing declaration: [CollisionBallProperties::IgnoreCollision](CollisionBallProperties.h.md#s-e9a9fce3d711cc0b6e19e38d)
 
@@ -845,7 +845,7 @@ double timeOfImpact
 
 **method** · `s-89de26d6ce38652483b7ee2d`
 
-<a href="../../../../../src/CollisionBallProperties.h#L68">Original source, line 68</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L68">Original source, line 68</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -898,7 +898,7 @@ size_t FindLocationsIndex( double time );
 
 **parameter** · `s-9e1f1746434fac253aedc206`
 
-<a href="../../../../../src/CollisionBallProperties.h#L68">Original source, line 68</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L68">Original source, line 68</a>
 
 Enclosing declaration: [CollisionBallProperties::FindLocationsIndex](CollisionBallProperties.h.md#s-89de26d6ce38652483b7ee2d)
 
@@ -926,7 +926,7 @@ double time
 
 **method** · `s-b9d009b02ef00d7fe75080aa`
 
-<a href="../../../../../src/CollisionBallProperties.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -979,7 +979,7 @@ void CalculatePosition( Vector3d& position, Vector3d& velocity, double time );
 
 **parameter** · `s-1fac44827891131e63c3f689`
 
-<a href="../../../../../src/CollisionBallProperties.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculatePosition](CollisionBallProperties.h.md#s-b9d009b02ef00d7fe75080aa)
 
@@ -1007,7 +1007,7 @@ Vector3d& position
 
 **parameter** · `s-12ddb84854bd95155ec42b86`
 
-<a href="../../../../../src/CollisionBallProperties.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculatePosition](CollisionBallProperties.h.md#s-b9d009b02ef00d7fe75080aa)
 
@@ -1035,7 +1035,7 @@ Vector3d& velocity
 
 **parameter** · `s-8027e16f16e1a8b6e897d980`
 
-<a href="../../../../../src/CollisionBallProperties.h#L71">Original source, line 71</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L71">Original source, line 71</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculatePosition](CollisionBallProperties.h.md#s-b9d009b02ef00d7fe75080aa)
 
@@ -1063,7 +1063,7 @@ double time
 
 **method** · `s-9239444b1dd2ad2d4bc358f7`
 
-<a href="../../../../../src/CollisionBallProperties.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [CollisionBallProperties](CollisionBallProperties.h.md#s-16abe492d06342ebad4b07be)
 
@@ -1116,7 +1116,7 @@ void CalculateRotation( Quaternion& rotation, Vector3& omega, double time );
 
 **parameter** · `s-fcb7dd7ef90b18a510dc46fa`
 
-<a href="../../../../../src/CollisionBallProperties.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculateRotation](CollisionBallProperties.h.md#s-9239444b1dd2ad2d4bc358f7)
 
@@ -1144,7 +1144,7 @@ Quaternion& rotation
 
 **parameter** · `s-e4c465229940f18fd6b25fd6`
 
-<a href="../../../../../src/CollisionBallProperties.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculateRotation](CollisionBallProperties.h.md#s-9239444b1dd2ad2d4bc358f7)
 
@@ -1172,7 +1172,7 @@ Vector3& omega
 
 **parameter** · `s-a216e5061be85d5212aab9be`
 
-<a href="../../../../../src/CollisionBallProperties.h#L74">Original source, line 74</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L74">Original source, line 74</a>
 
 Enclosing declaration: [CollisionBallProperties::CalculateRotation](CollisionBallProperties.h.md#s-9239444b1dd2ad2d4bc358f7)
 
@@ -1200,7 +1200,7 @@ double time
 
 **macro\_definition** · `s-20e5a032e0b940b6ac23627f`
 
-<a href="../../../../../src/CollisionBallProperties.h#L77">Original source, line 77</a>
+<a href="https://github.com/QuasarRay/destiny/blob/114e89fa584f0e1a81eb0a679aabf41af8870072/src/CollisionBallProperties.h#L77">Original source, line 77</a>
 
 ```cpp
 #define COLLISION_BALL_PROPERTIES_H
