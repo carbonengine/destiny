@@ -11,7 +11,7 @@ REVISION = "114e89fa584f0e1a81eb0a679aabf41af8870072"
 SOURCE_INVENTORY = DOCS / "source-inventory.json"
 SOURCE_DIRECTORIES = ("include", "src", "tests")
 EXTENSIONS = {".h", ".hh", ".hpp", ".hxx", ".c", ".cc", ".cpp", ".cxx", ".inl", ".ipp", ".tpp", ".ixx", ".cppm"}
-EXCLUDED = {"vendor", "third_party", "build", "target", "node_modules", "__pycache__"}
+EXCLUDED = {"vendor", "third_party", "build", "target", "node_modules", "__pycache__", "e2e"}
 
 
 def digest(data):
