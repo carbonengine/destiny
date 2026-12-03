@@ -48,3 +48,4 @@ cmake-build*
 !/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-cluster
 !/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-acceptance
 !/.github/workflows/target/x86_64-unknown-linux-musl/release/ci-package
+/target/
