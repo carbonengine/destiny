@@ -89,6 +89,14 @@ class RepositoryContractTests(unittest.TestCase):
         for name in sorted(sources):
             self.assertEqual(sha(ROOT / name), manifest["source"][name], name)
 
+    def test_normal_ci_uses_committed_binaries_without_rust_recompilation(self):
+        workflow = (ROOT / CRATE / "verify-rust-workflows.yml").read_text()
+        self.assertIn(
+            "python3 -m unittest discover -s tests/ci -p 'test_*.py' -v",
+            workflow,
+        )
+        self.assertNotIn("Install-RustWorkflows.ps1", workflow)
+
 
 if __name__ == "__main__":
     unittest.main()

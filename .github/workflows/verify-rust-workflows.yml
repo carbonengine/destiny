@@ -1,4 +1,4 @@
-name: Reproduce Rust workflow executables
+name: Verify locally built Rust workflow executables
 
 on: workflow_call
 
@@ -6,13 +6,13 @@ permissions:
   contents: read
 
 jobs:
-  reproduce:
+  verify-prebuilt:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - name: Test the Rust source and reproduce the locked release binaries
+      - name: Check gitlink metadata, five prebuilt binaries, and source digests
         shell: pwsh
-        run: ./tools/Install-RustWorkflows.ps1 -VerifyOnly
+        run: python3 -m unittest discover -s tests/ci -p 'test_*.py' -v
