@@ -105,7 +105,7 @@ jobs:
             -e DESTINY_ROLE=shadow -e DESTINY_BIND=0.0.0.0 -e DESTINY_HTTP_PORT=8080 \
             destiny-services:ci
           origin="http://$(docker port destiny-shadow-candidate 8080/tcp)"
-          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-connrefused \
+          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-all-errors --retry-connrefused \
             --retry-delay 1 --retry-max-time 60 "$origin/readyz"
           printf 'endpoint=%s/shadow/v1/step\n' "$origin" >> "$GITHUB_OUTPUT"
       - name: Record and mirror the native scenarios
@@ -147,7 +147,7 @@ jobs:
             -e DATABASE_URL=postgres://shadow:shadow@destiny-shadow-db:5432/shadow \
             -e DESTINY_ROLE=shadow -e DESTINY_BIND=0.0.0.0 -e DESTINY_HTTP_PORT=8080 destiny-services:ci
           origin="http://$(docker port destiny-shadow-faulty 8080/tcp)"
-          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-connrefused \
+          curl --silent --show-error --fail --max-time 2 --retry 30 --retry-all-errors --retry-connrefused \
             --retry-delay 1 --retry-max-time 60 "$origin/readyz"
           status=0
           python -m shadow replay build/shadow/ordered-reference-v1.ndjson \
