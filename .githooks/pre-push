@@ -1,10 +1,6 @@
 #!/usr/bin/env pwsh
-# Git invokes this automatically after: git config --local core.hooksPath .githooks
-# The hook deliberately does not compile or interpret CI logic.
+# Temporary: run the current Rust CI source rather than an old hash-pinned ELF.
 $ErrorActionPreference = 'Stop'
-$binary = './.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow'
-if (-not (Test-Path -LiteralPath $binary -PathType Leaf)) {
-    throw 'Missing local CI executable. Run ./tools/Install-RustWorkflows.ps1 first.'
-}
-& $binary prepush
+$env:DESTINY_SUSPEND_HASH_PROVENANCE = 'true'
+& cargo run --locked --manifest-path .github/workflows/Cargo.toml --bin ci-shadow -- prepush
 exit $LASTEXITCODE

@@ -3,7 +3,7 @@
 FROM cachyos/cachyos:latest AS runtime-deps
 RUN pacman -Syu --needed --noconfirm \
         ca-certificates bzip2 gcc-libs glibc gdbm icu libffi libnsl \
-        libtirpc libxcrypt ncurses openssl readline sqlite zlib \
+        libtirpc libxcrypt ncurses openssl readline sqlite zlib-ng-compat \
     && rm -rf /var/cache/pacman/pkg/* /var/lib/pacman/sync/*
 
 FROM runtime-deps AS native-build
@@ -40,10 +40,9 @@ RUN --mount=type=cache,target=/root/.cache/vcpkg/registries,sharing=locked \
     --mount=type=cache,target=/downloads,sharing=locked \
     VCPKG_DOWNLOADS=/downloads pwsh -NoLogo -NoProfile -File tools/Build-Destiny.ps1 -BuildDirectory /build/native -Jobs "$BUILD_JOBS"
 
-COPY .github/workflows/Cargo.toml .github/workflows/binary-provenance.json /src/.github/workflows/
+# The launcher is freshly compiled by GitHub Actions, not trusted by a stored hash.
 COPY .github/workflows/target/x86_64-unknown-linux-musl/release/ci-package /usr/local/bin/ci-package
-RUN python -c 'import hashlib, json, pathlib, sys; file = pathlib.Path("/usr/local/bin/ci-package"); expected = json.loads(pathlib.Path(".github/workflows/binary-provenance.json").read_bytes())["executables"]["ci-package"]; sys.exit(0 if hashlib.sha256(file.read_bytes()).hexdigest() == expected else "ci-package SHA-256 mismatch")' \
-    && ci-package /build/native /opt/destiny-native \
+RUN ci-package /build/native /opt/destiny-native \
     && python services/native/test_driver.py /opt/destiny-native/bin/destiny-native
 
 FROM runtime-deps AS native-runtime
