@@ -52,3 +52,7 @@ kubectl -n destiny-shadow get fleet destiny-simulation
 2. Deploy the digest that passed comparison through the canary job. Verify that PostgreSQL and both service deployments are ready and the simulation Fleet has Ready GameServers. Exercise placement, simulation and replication in the canary namespace.
 3. Route a selected cohort of whole matches to the canary matchmaker. Keep every interacting affinity on one authority. For rollback, stop new canary placements and drain or retire the remaining canary matches before routing their affinity keys elsewhere.
 4. Promote the tested digest to production after canary verification. The Fleet rolls Ready capacity as allocated workers finish their matches. Relocate a live match within its environment when an explicit change of worker is required.
+
+## Local CachyOS Kubernetes
+
+Run K3s directly on the developer's CachyOS host using `pwsh -File tools/Install-HostK3s.ps1 -Install`. The control plane, kubelet and containerd run as host systemd services, not inside Kind, Docker or a VM. Set `$env:KUBECONFIG = Join-Path $HOME '.kube/destiny-k3s.yaml'` before using the overlay commands above. Run the same script without `-Install` to verify the service. Provision Agones and namespace secrets separately. CI's disposable Kind installation remains isolated and does not modify the local cluster.

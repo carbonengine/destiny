@@ -33,3 +33,7 @@ The image entrypoint is `/opt/destiny-native/bin/destiny-native`. Pass `--python
 Send a reset line containing `op`, `solar_system_id` (int64 decimal string) and `tick_interval_ms`. Then send one line containing `op` set to `tick` and `commands` in application order. Command objects use Protobuf JSON. The service validates authority and command IDs before sending the batch.
 
 Each response contains `tick` (uint64 decimal string), one `outcomes` entry per command, all replicated `records` at the tick boundary, and `live_ball_count` including native private balls. Outcomes contain either `ball` or a gRPC `code` and `message`. An uncaught native or adapter failure terminates the process. Diagnostics go to stderr.
+
+## CachyOS runtime
+
+The project-owned native build and runtime stages now use the official headless CachyOS base. Development packages, system Python and PowerShell stay in the builder. The runtime includes only the packages needed by the native Carbon bundle, without Tk or other desktop GUI packages. Rebuild and validate this rolling-release image for dependency and ABI compatibility when upstream CachyOS changes.

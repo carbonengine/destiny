@@ -71,3 +71,17 @@ To change the worker ports, update its listener environment, the Agones port nam
 The worker holds the fenced match row through each native tick and PostgreSQL commit. Lost RPC replies can be retried under the same caller and command ID. A new owner replays ordered inputs against a fresh native process, verifies every recorded frame, then accepts traffic under the new epoch. Recovery time and retained journal size grow with match length. The bundled database uses a single PostgreSQL replica and a persistent volume. [Journal and recovery](src/simulation.rs) · [Database configuration](../deploy/base/postgres.yaml)
 
 CI compares the candidate against independently recorded monolith observations, checks that a deliberate physics error fails, and runs an in-cluster Blue client through both Summer bindings. A live monolith capture and its approved digest gate promotion of the tested image to canary. Live capture v1 begins with an empty default-configured park and covers the represented command types. An unmapped mutation invalidates the capture. [Capture and replay](../shadow/README.md) · [Canary workflow](../.github/workflows/destiny-shadow.yml)
+
+## CachyOS images and host Kubernetes
+
+Project-owned native and microservice images use the official headless CachyOS base, with build tools isolated in build stages. The runtime has no desktop environment, X11, Tk or display manager. Third-party PostgreSQL and Agones images are unchanged. GitHub's Ubuntu runners remain orchestration hosts; CI uses disposable Kind nodes, while **local development uses host-native K3s**.
+
+From the repository root on CachyOS, run:
+
+~~~powershell
+pwsh -NoProfile -File tools/Install-HostK3s.ps1 -Install
+$env:KUBECONFIG = Join-Path $HOME '.kube/destiny-k3s.yaml'
+kubectl get nodes -o wide
+~~~
+
+Use the script without `-Install` to verify an existing installation, and `-RefreshKubeconfig` if credentials rotate. It rejects containerized hosts, keeps a dedicated private kubeconfig instead of overwriting your default, and does not deploy secrets or Agones automatically. Kubernetes Pods still use containers through host-managed K3s/containerd. See [Agones cluster setup](../deploy/README.md).

@@ -97,6 +97,14 @@ jobs:
           DESTINY_PROMOTE_CANARY: ${{ inputs.promote_canary }}
           DESTINY_E2E_LEGACY_IMAGE: destiny-native:ci
         run: ./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow differential
+      - name: Verify CachyOS runtime and absence of desktop packages
+        run: |
+          $packages = @(docker run --rm --entrypoint /usr/bin/pacman destiny-services:ci -Qq)
+          if ($LASTEXITCODE -ne 0) { throw 'Could not inspect service runtime packages.' }
+          if ($packages -notcontains 'cachyos-keyring') { throw 'Service runtime is not CachyOS.' }
+          $desktop = @('xorg-server', 'plasma-desktop', 'gnome-shell', 'sddm', 'gdm', 'xfce4-session', 'tk')
+          $installed = @($packages | Where-Object { $_ -in $desktop })
+          if ($installed.Count -gt 0) { throw "Desktop packages in runtime: $($installed -join ', ')" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always() && hashFiles('build/ci/logs/*.log') != ''
         with:

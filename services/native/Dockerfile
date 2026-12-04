@@ -1,18 +1,17 @@
 # The Carbon Linux port provides an x86-64 Release triplet.
-FROM debian:trixie-slim AS runtime-deps
-RUN apt-get update && apt-get install -y --no-install-recommends \
-        ca-certificates libbz2-1.0 libcrypt1 libgdbm-compat4t64 libgomp1 libncursesw6 \
-        libnsl2 libreadline8t64 libstdc++6 libtcl8.6 libtk8.6 zlib1g \
-    && rm -rf /var/lib/apt/lists/*
+# Official CachyOS base has no desktop environment or distrobox layer.
+FROM cachyos/cachyos:latest AS runtime-deps
+RUN pacman -Syu --needed --noconfirm \
+        ca-certificates bzip2 gcc-libs glibc gdbm icu libffi libnsl \
+        libtirpc libxcrypt ncurses openssl readline sqlite zlib \
+    && rm -rf /var/cache/pacman/pkg/* /var/lib/pacman/sync/*
 
 FROM runtime-deps AS native-build
 ARG BUILD_JOBS=4
-RUN apt-get update && apt-get install -y --no-install-recommends \
-        autoconf autoconf-archive automake build-essential cmake curl git \
-        libbz2-dev libcrypt-dev libgdbm-compat-dev libicu76 libncurses-dev \
-        libnsl-dev libreadline-dev libtirpc-dev libtool ninja-build patchelf \
-        perl pkg-config python3 tk-dev unzip xz-utils zip zlib1g-dev \
-    && rm -rf /var/lib/apt/lists/*
+RUN pacman -Syu --needed --noconfirm \
+        autoconf autoconf-archive automake base-devel cmake curl git \
+        libtool ninja patchelf perl pkgconf python unzip xz zip \
+    && rm -rf /var/cache/pacman/pkg/* /var/lib/pacman/sync/*
 RUN curl --retry 2 --connect-timeout 10 --max-time 180 -fsSLo /tmp/powershell.tar.gz \
         https://github.com/PowerShell/PowerShell/releases/download/v7.4.22/powershell-7.4.22-linux-x64.tar.gz \
     && echo '9de443bef974f219c98a33b0f4096aace7f30b42188f37a1b14c5da7e82c8a6a  /tmp/powershell.tar.gz' | sha256sum -c - \
@@ -43,9 +42,9 @@ RUN --mount=type=cache,target=/root/.cache/vcpkg/registries,sharing=locked \
 
 COPY .github/workflows/Cargo.toml .github/workflows/binary-provenance.json /src/.github/workflows/
 COPY .github/workflows/target/x86_64-unknown-linux-musl/release/ci-package /usr/local/bin/ci-package
-RUN python3 -c 'import hashlib, json, pathlib, sys; file = pathlib.Path("/usr/local/bin/ci-package"); expected = json.loads(pathlib.Path(".github/workflows/binary-provenance.json").read_bytes())["executables"]["ci-package"]; sys.exit(0 if hashlib.sha256(file.read_bytes()).hexdigest() == expected else "ci-package SHA-256 mismatch")' \
+RUN python -c 'import hashlib, json, pathlib, sys; file = pathlib.Path("/usr/local/bin/ci-package"); expected = json.loads(pathlib.Path(".github/workflows/binary-provenance.json").read_bytes())["executables"]["ci-package"]; sys.exit(0 if hashlib.sha256(file.read_bytes()).hexdigest() == expected else "ci-package SHA-256 mismatch")' \
     && ci-package /build/native /opt/destiny-native \
-    && python3 services/native/test_driver.py /opt/destiny-native/bin/destiny-native
+    && python services/native/test_driver.py /opt/destiny-native/bin/destiny-native
 
 FROM runtime-deps AS native-runtime
 COPY --from=native-build /opt/destiny-native /opt/destiny-native
