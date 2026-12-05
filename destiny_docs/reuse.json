@@ -1,0 +1,26 @@
+{
+  "origin": "supplied trinity_docs starter",
+  "files": [
+    {
+      "path": "trinity_docs/Doxyfile.in",
+      "sha256": "52cadd412a9160eed6bc8ea47ff546c1d318d2034701fc6fad81024c541d9dce"
+    },
+    {
+      "path": "trinity_docs/source/conf.py",
+      "sha256": "7b235a8561305ef161fc99853e8382c3e8da1b6f9f87729bf79a14f6fd68d8ee"
+    },
+    {
+      "path": "trinity_docs/source/eve/generic-pp-effects.rst",
+      "sha256": "90ccfd3acbbb6851fa748ed6503214eb15087528a6ac91b9b64667050f081ff7"
+    },
+    {
+      "path": "trinity_docs/source/eve/modular-assembly.rst",
+      "sha256": "353699b2ba6dbf521430fbfee28d5cd2ce833357ae0744eeb8cb47bc8772f633"
+    },
+    {
+      "path": "trinity_docs/source/index.rst",
+      "sha256": "a667cb016eb3a4877efe66a67d5c88ff44801ccb37ad0fe03722281f2fbdd76a"
+    }
+  ],
+  "adaptation": "Doxyfile and Sphinx configuration adapted; index replaced; Trinity rendering guides excluded."
+}

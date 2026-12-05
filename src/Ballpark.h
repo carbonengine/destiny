@@ -1195,6 +1195,8 @@ public:
 	PyObject* PyGetBallBox ( PyObject* args );
 	PyObject* PyGetStaticCollidableBox ( PyObject* args );
 	PyObject* PyEvolve ( PyObject* args );
+	PyObject* PyConfigureFixedTicks ( PyObject* args );
+	PyObject* PyStepFixedTick ( PyObject* args );
 	PyObject* PyPause ( PyObject* args );
 	PyObject* PyStart ( PyObject* args );
 	PyObject* PyReadFullStateFromStream ( PyObject* args );

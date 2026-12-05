@@ -1,0 +1,227 @@
+name: Destiny shadow comparison
+
+on:
+  pull_request:
+  push:
+    branches: [main, master, distributed-dev]
+  workflow_dispatch:
+    inputs:
+      promote_canary:
+        description: Promote the compared image to the canary environment
+        type: boolean
+        default: false
+      capture_run_id:
+        description: Approved run containing destiny-live-capture-v1
+        type: string
+      capture_sha256:
+        description: Approved SHA-256 of live.ndjson in that artifact
+        type: string
+
+defaults:
+  run:
+    shell: pwsh
+
+permissions:
+  contents: read
+
+jobs:
+  verify-workflows:
+    uses: ./.github/workflows/verify-rust-workflows.yml
+  acceptance-contract:
+    needs: verify-workflows
+    runs-on: ubuntu-24.04
+    env:
+      DESTINY_SUSPEND_HASH_PROVENANCE: 'true'
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: destiny-ci-executables
+          path: .github/workflows/target/x86_64-unknown-linux-musl/release
+      - name: Restore mode of freshly compiled CI binaries
+        run: |
+          $bin = '.github/workflows/target/x86_64-unknown-linux-musl/release'
+          foreach ($name in @('ci-acceptance', 'ci-cluster', 'ci-docs', 'ci-package', 'ci-shadow')) {
+            $file = Join-Path $bin $name
+            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing $name" }
+            chmod 755 -- $file
+            if ($LASTEXITCODE -ne 0) { throw "chmod failed for $name" }
+          }
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Audit the roadmap, test runner, and public comparator
+        run: ./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow contract
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && hashFiles('comparison.json') != ''
+        with:
+          name: destiny-acceptance-comparison
+          path: comparison.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && hashFiles('build/ci/logs/*.log') != ''
+        with:
+          name: destiny-acceptance-logs
+          path: build/ci/logs/*.log
+          retention-days: 14
+
+  differential:
+    needs: verify-workflows
+    runs-on: ubuntu-24.04
+    env:
+      DESTINY_SUSPEND_HASH_PROVENANCE: 'true'
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      candidate_id: ${{ steps.pipeline.outputs.candidate_id }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: destiny-ci-executables
+          path: .github/workflows/target/x86_64-unknown-linux-musl/release
+      - name: Restore mode of freshly compiled CI binaries
+        run: |
+          $bin = '.github/workflows/target/x86_64-unknown-linux-musl/release'
+          foreach ($name in @('ci-acceptance', 'ci-cluster', 'ci-docs', 'ci-package', 'ci-shadow')) {
+            $file = Join-Path $bin $name
+            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing $name" }
+            chmod 755 -- $file
+            if ($LASTEXITCODE -ne 0) { throw "chmod failed for $name" }
+          }
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: azure/setup-kubectl@776406bce94f63e41d621b960d78ee25c8b76ede # v4
+        with:
+          version: v1.34.3
+      - name: Check the approved capture run and its producing workflow
+        if: false
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          CAPTURE_RUN_ID: ${{ inputs.capture_run_id }}
+          CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+          DESTINY_CAPTURE_WORKFLOW_ID: ${{ vars.DESTINY_CAPTURE_WORKFLOW_ID }}
+          DESTINY_PROMOTE_CANARY: 'true'
+        run: ./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow verify-capture
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        if: false
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.capture_run_id }}
+          name: destiny-live-capture-v1
+          path: build/approved-capture
+      - name: Reject promotion while provenance is suspended
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary
+        run: throw 'Canary promotion is disabled while provenance is suspended.'
+      - name: Run original tests, differential replay, negative controls, and Agones acceptance
+        id: pipeline
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          CAPTURE_RUN_ID: ${{ inputs.capture_run_id }}
+          CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+          DESTINY_PROMOTE_CANARY: 'false'
+          DESTINY_E2E_LEGACY_IMAGE: destiny-native:ci
+        run: ./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow differential
+      - name: Verify CachyOS runtime and absence of desktop packages
+        run: |
+          $packages = @(docker run --rm --entrypoint /usr/bin/pacman destiny-services:ci -Qq)
+          if ($LASTEXITCODE -ne 0) { throw 'Could not inspect service runtime packages.' }
+          if ($packages -notcontains 'cachyos-keyring') { throw 'Service runtime is not CachyOS.' }
+          $desktop = @('xorg-server', 'plasma-desktop', 'gnome-shell', 'sddm', 'gdm', 'xfce4-session', 'tk')
+          $installed = @($packages | Where-Object { $_ -in $desktop })
+          if ($installed.Count -gt 0) { throw "Desktop packages in runtime: $($installed -join ', ')" }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && hashFiles('build/ci/logs/*.log') != ''
+        with:
+          name: destiny-differential-logs
+          path: build/ci/logs/*.log
+          retention-days: 14
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && hashFiles('build/shadow/e2e-*.json') != ''
+        with:
+          name: destiny-acceptance-runtime
+          path: build/shadow/e2e-*.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: github.event_name == 'workflow_dispatch' && inputs.promote_canary && success()
+        with:
+          name: destiny-compared-candidate-v1
+          path: |
+            build/shadow/candidate.tar.gz
+            build/shadow/promotion-v1.json
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && (hashFiles('build/shadow/*-v1.ndjson', 'build/shadow/*-differential-v1.json', 'build/shadow/expected-divergence.txt', 'build/shadow/cluster-smoke.txt') != '')
+        with:
+          name: destiny-shadow-fixture-v1
+          path: |
+            build/shadow/*-reference-v1.ndjson
+            build/shadow/*-differential-v1.json
+            build/shadow/expected-divergence.txt
+            build/shadow/cluster-smoke.txt
+          if-no-files-found: error
+          retention-days: 14
+
+  canary:
+    needs: [differential, acceptance-contract]
+    # Disabled until provenance enforcement is restored.
+    if: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: destiny-canary
+    concurrency:
+      group: destiny-canary
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      packages: write
+    env:
+      EXPECTED_IMAGE_ID: ${{ needs.differential.outputs.candidate_id }}
+      CAPTURE_SHA256: ${{ inputs.capture_sha256 }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      CAPTURE_RUN_ID: ${{ inputs.capture_run_id }}
+      DESTINY_PROMOTE_CANARY: 'true'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: destiny-ci-executables
+          path: .github/workflows/target/x86_64-unknown-linux-musl/release
+      - name: Restore mode of freshly compiled CI binaries
+        run: |
+          $bin = '.github/workflows/target/x86_64-unknown-linux-musl/release'
+          foreach ($name in @('ci-acceptance', 'ci-cluster', 'ci-docs', 'ci-package', 'ci-shadow')) {
+            $file = Join-Path $bin $name
+            if (-not (Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing $name" }
+            chmod 755 -- $file
+            if ($LASTEXITCODE -ne 0) { throw "chmod failed for $name" }
+          }
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: destiny-compared-candidate-v1
+          path: compared-candidate
+      - uses: azure/setup-kubectl@776406bce94f63e41d621b960d78ee25c8b76ede # v4
+        with:
+          version: v1.34.3
+      - name: Verify the approved image, publish by digest, and roll out canary
+        id: publish
+        env:
+          REGISTRY_TOKEN: ${{ github.token }}
+          CANARY_KUBECONFIG: ${{ secrets.CANARY_KUBECONFIG }}
+        run: ./.github/workflows/target/x86_64-unknown-linux-musl/release/ci-shadow canary
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always() && hashFiles('build/ci/logs/*.log') != ''
+        with:
+          name: destiny-canary-logs
+          path: build/ci/logs/*.log
+          retention-days: 14

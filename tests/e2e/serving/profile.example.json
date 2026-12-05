@@ -1,0 +1,26 @@
+{
+  "serving": {
+    "binding": "http-protojson",
+    "matchmaker": {
+      "http-protojson": "http://destiny-matchmaker:8080",
+      "grpc": "http://destiny-matchmaker:50051"
+    },
+    "timeout_seconds": 30,
+    "identities": {
+      "gameplay": {"authorization": "env:DESTINY_E2E_GAMEPLAY", "application_instance_uuid": "env:DESTINY_E2E_GAMEPLAY_INSTANCE"},
+      "gameplay2": {"authorization": "env:DESTINY_E2E_SECOND_GAMEPLAY"},
+      "bound_gameplay": {"authorization": "env:DESTINY_E2E_GAMEPLAY", "application_instance_uuid": "env:DESTINY_E2E_GAMEPLAY_INSTANCE"},
+      "replicator": {"authorization": "env:DESTINY_E2E_REPLICATOR"},
+      "scheduler": {"authorization": "env:DESTINY_E2E_SCHEDULER"},
+      "gateway": {"authorization": "env:DESTINY_E2E_GATEWAY"},
+      "resolver": {"authorization": "env:DESTINY_E2E_RESOLVER"},
+      "shadow": {"authorization": "env:DESTINY_E2E_SHADOW"}
+    }
+  },
+  "channels": {
+    "carbon_client": {
+      "argv": ["/opt/destiny-native/bin/destiny-native", "--python", "{suite}/serving/carbon_peer.py"],
+      "timeoutSeconds": 45
+    }
+  }
+}

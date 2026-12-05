@@ -1,0 +1,6 @@
+#!/usr/bin/env pwsh
+# Temporary: run the current Rust CI source rather than an old hash-pinned ELF.
+$ErrorActionPreference = 'Stop'
+$env:DESTINY_SUSPEND_HASH_PROVENANCE = 'true'
+& cargo run --locked --manifest-path .github/workflows/Cargo.toml --bin ci-shadow -- prepush
+exit $LASTEXITCODE

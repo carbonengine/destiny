@@ -1,0 +1,11 @@
+apiVersion: allocation.agones.dev/v1
+kind: GameServerAllocation
+spec:
+  scheduling: Packed
+  selectors:
+    - gameServerState: Ready
+      matchLabels:
+        agones.dev/fleet: destiny-simulation
+      matchExpressions:
+        - key: destiny.carbon/allocation-id
+          operator: DoesNotExist

@@ -1,0 +1,230 @@
+{
+  "sourceRevision": "10eaed5fdd4f4e95d92a0936897f8476d242b580",
+  "packet": {
+    "bytes": "AAMAAAALAAAAAAAAAAAAAFBA3uuIVk7/bEB3D4HR8ogfwFtpn8vR1BNACQAAAACAhC5BAP////////////////////8AAEhCtN5w9MLdRkCQvKrsJUkrQPUyBCubCPY/AACAPwAAgD//AAAAAACQgEAAAAAAAABUQAAAAAAAACxADAAAAAAAAAACAADwQAAAAAAAADTAAAAAAAAAIkAAAAAAAABZQAkAAAAAgIQuQQD/////////////////////AABIQgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgD8AAIA//w=="
+  },
+  "frames": [
+    {
+      "tick": 4,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            278.5221547241622,
+            5.940703006108307,
+            6.363394202467555
+          ],
+          "velocity": [
+            47.12660552018584,
+            13.954863318467545,
+            1.4260060547781224
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            325.9491019390884,
+            19.95596430862706,
+            7.800390809712615
+          ],
+          "velocity": [
+            47.64267719658683,
+            14.058644076938288,
+            1.4448909213667889
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            373.7033886328251,
+            34.03299089057711,
+            9.24963670560278
+          ],
+          "velocity": [
+            47.834453767422964,
+            14.090230401261552,
+            1.4523739949537111
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            421.57965454273545,
+            48.127401481291685,
+            10.703822628383993
+          ],
+          "velocity": [
+            47.9062988120679,
+            14.097413144838203,
+            1.4554873976141818
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            469.5019445363377,
+            62.22426250539408,
+            12.160146393123947
+          ],
+          "velocity": [
+            47.93377616871404,
+            14.096464445810739,
+            1.4569245120483196
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "balls": [
+        {
+          "id": "11",
+          "mode": "GOTO",
+          "target": "0",
+          "radius": 3.25,
+          "position": [
+            517.4423100274447,
+            76.3180995808985,
+            13.617575529312335
+          ],
+          "velocity": [
+            47.94509848164376,
+            14.091949883156776,
+            1.457791598538403
+          ]
+        },
+        {
+          "id": "12",
+          "mode": "STOP",
+          "target": "0",
+          "radius": 7.5,
+          "position": [
+            -20.0,
+            9.0,
+            100.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

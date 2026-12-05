@@ -1,0 +1,46 @@
+name: Build Rust CI tools while provenance is suspended
+
+on: workflow_call
+
+permissions:
+  contents: read
+
+jobs:
+  build-workflow-tools:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      DESTINY_SUSPEND_HASH_PROVENANCE: 'true'
+      # Keep the host linker for native tests and build scripts.
+      CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_RUSTFLAGS: '-Clinker=rust-lld -Clinker-flavor=ld.lld -Clink-self-contained=yes'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install Rust and musl target
+        shell: pwsh
+        run: |
+          rustup toolchain install 1.97.0 --profile minimal --component rustfmt
+          if ($LASTEXITCODE -ne 0) { throw 'Rust installation failed.' }
+          rustup target add x86_64-unknown-linux-musl --toolchain 1.97.0
+          if ($LASTEXITCODE -ne 0) { throw 'Rust musl target install failed.' }
+      - name: Run repository policy tests
+        shell: pwsh
+        run: |
+          python3 -m unittest discover -s tests/ci -p 'test_*.py' -v
+          if ($LASTEXITCODE -ne 0) { throw 'Repository policy tests failed.' }
+      - name: Test and build Rust CI tools from source
+        shell: pwsh
+        run: |
+          cargo +1.97.0 fmt --all --manifest-path .github/workflows/Cargo.toml -- --check
+          if ($LASTEXITCODE -ne 0) { throw 'Rustfmt failed.' }
+          cargo +1.97.0 test --locked --manifest-path .github/workflows/Cargo.toml
+          if ($LASTEXITCODE -ne 0) { throw 'Rust CI tests failed.' }
+          cargo +1.97.0 build --release --locked --manifest-path .github/workflows/Cargo.toml --target x86_64-unknown-linux-musl --bins
+          if ($LASTEXITCODE -ne 0) { throw 'Rust CI compilation failed.' }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: destiny-ci-executables
+          path: .github/workflows/target/x86_64-unknown-linux-musl/release/ci-*
+          retention-days: 1
+          if-no-files-found: error

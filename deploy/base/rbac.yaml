@@ -1,0 +1,48 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: destiny-matchmaker
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: destiny-matchmaker
+rules:
+  - apiGroups: ["allocation.agones.dev"]
+    resources: ["gameserverallocations"]
+    verbs: ["create"]
+  - apiGroups: ["agones.dev"]
+    resources: ["gameservers"]
+    verbs: ["get", "list", "delete"]
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: destiny-matchmaker
+subjects:
+  - kind: ServiceAccount
+    name: destiny-matchmaker
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: destiny-matchmaker
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: agones-sdk
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: destiny-agones-sdk
+subjects:
+  - kind: ServiceAccount
+    name: agones-sdk
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: agones-sdk

@@ -1,0 +1,9 @@
+{
+  "channels": {
+    "ops": {
+      "argv": ["python3", "{suite}/operations/kubernetes.py"],
+      "timeoutSeconds": 180,
+      "shutdownSeconds": 180
+    }
+  }
+}

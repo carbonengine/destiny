@@ -1,0 +1,116 @@
+syntax = "proto3";
+
+package carbon.destiny.v1;
+
+import "carbon/destiny/v1/ballpark.proto";
+
+service SimulationService {
+  // Returns after the command's tick commits. Retry with the same command_id.
+  rpc ApplyCommand(ApplyCommandRequest) returns (ApplyCommandResponse);
+  // Trusted replication workers only. Includes cloaked and out-of-view balls.
+  rpc WatchBallpark(WatchBallparkRequest) returns (stream WatchBallparkResponse);
+}
+
+message SpawnBall {
+  string affinity_key = 1; // Must already be assigned to this match.
+  // Required. A positive ID addresses an item, zero allocates a replicated
+  // non-item ID, and a negative value asks Destiny to allocate a private ID.
+  optional sint64 object_id = 2;
+  Vector3d position_m = 3; // Required. An empty vector denotes the origin.
+  Vector3d velocity_mps = 4; // Absent means at rest.
+  double mass_kg = 5; // Positive for free balls, nonnegative for fixed balls.
+  float radius_m = 6; // Nonnegative.
+  float max_speed_mps = 7; // Nonnegative.
+  optional float agility = 8; // Positive when present. Defaults to 1.
+  float speed_fraction = 9; // Inclusive range [0, 1].
+  bool is_free = 10;
+  bool is_global = 11;
+  bool is_massive = 12;
+  bool is_interactive = 13;
+  bool is_space_junk = 14;
+  // Used by parks with dynamical orientation. Initialize facing the velocity.
+  float max_angular_speed_rad_s = 15; // Nonnegative.
+  optional float angular_agility = 16; // Positive when present. Defaults to 1.
+}
+
+// At application time the target must be a distinct, live, uncloaked ball
+// with the same current bubble ID as the subject.
+message TargetRange {
+  BallRef target = 1; // FollowBall and Orbit take a positive target ID.
+  optional float surface_range_m = 2; // Nonnegative. Defaults to 1 metre.
+}
+
+message WarpTo {
+  Vector3d destination_m = 1; // Required.
+  optional double min_range_m = 2; // Nonnegative. Native default is 20000.
+  optional int32 warp_factor = 3; // Positive, in milli-AU/s. Native default is 20.
+}
+
+enum CloakMode {
+  CLOAK_MODE_UNSPECIFIED = 0;
+  CLOAK_MODE_NORMAL = 1;
+  CLOAK_MODE_RESTORE = 2;
+  CLOAK_MODE_GM = 3;
+}
+
+message CloakBall {
+  CloakMode mode = 1;
+  float uncloak_range_m = 2; // Nonnegative proximity range for normal cloak.
+}
+
+message RemoveBall {}
+message StopBall {}
+message UncloakBall {}
+
+message ControlBall {
+  BallRef subject = 1; // Required. Resolve both ID and generation at application.
+  oneof action {
+    RemoveBall remove = 2;
+    StopBall stop = 3;
+    Vector3d goto_point_m = 4;
+    Vector3d goto_direction = 5; // Unit vector in the ballpark frame.
+    TargetRange follow = 6;
+    TargetRange orbit = 7;
+    WarpTo warp_to = 8;
+    float set_speed_fraction = 9; // Inclusive range [0, 1]. Zero is a command.
+    bool set_global = 10;
+    CloakBall cloak = 11;
+    UncloakBall uncloak = 12;
+  }
+}
+
+message ApplyCommandRequest {
+  MatchAuthority authority = 1;
+  bytes command_id = 2; // Exactly 16 bytes, unique per caller and logical match.
+  oneof command {
+    SpawnBall spawn = 3;
+    ControlBall control = 4;
+  }
+}
+
+message ApplyCommandResponse {
+  MatchAuthority committed_by = 1; // Original owner, including on a replay.
+  bytes command_id = 2;
+  BallRef ball = 3; // Actual ball lifetime, including any ID allocated by spawn.
+  uint64 committed_tick = 4;
+  uint32 command_index = 5; // Zero-based order of applied commands in this tick.
+}
+
+message WatchBallparkRequest {
+  MatchAuthority authority = 1;
+  optional uint64 after_tick = 2; // Absent requests a snapshot, present is exclusive.
+}
+
+// Visibility metadata is internal to server-to-server replication.
+message BallRecord {
+  BallState state = 1;
+  optional int64 bubble_id = 2; // Absent for the native unassigned bubble (-1).
+  bool is_global = 3;
+  bool is_cloaked = 4;
+}
+
+message WatchBallparkResponse {
+  TickHeader header = 1;
+  repeated BallRecord upserts = 2;
+  repeated BallRef removals = 3;
+}

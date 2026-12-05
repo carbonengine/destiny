@@ -1,0 +1,7 @@
+*.zip
+*.bundle
+*.jsonl
+__pycache__/
+*.pyc
+*-test-results.txt
+results.xml

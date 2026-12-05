@@ -29,6 +29,7 @@ class ParkUpdateBatcher(object):
         self._character_interests = character_interests
         self._client_interests = client_interests
         self._bubble_updater = bubble_updater
+        self._shadow_post_tick = None
         self.on_add_to_character_history = Signal(signalName="on_add_to_character_history")
         self.on_add_to_bubble_history = Signal(signalName="on_add_to_bubble_history")
 
@@ -54,6 +55,8 @@ class ParkUpdateBatcher(object):
         Performs narrowcasts and singlecasts.
         Should be called in the ballparks DoPostTick method.
         """
+        if self._shadow_post_tick is not None:
+            self._shadow_post_tick()
         clients_waiting_for_bubble = set()
         clients_with_character_history = self.get_clients_with_character_history()
         # We send the total number of DoDestinyUpdate batches that
@@ -222,6 +225,18 @@ class ParkUpdateBatcher(object):
         ball_stream = dump.Read()
         return 'AddBallsToPark', ((ball_stream),)
 
+    def _characters_for_bubble_delta(self, ball_id):
+        # Characters observing the same ball have the same visibility delta.
+        # Send it once per connection, without merging character-specific history.
+        seen_clients = set()
+        for character_id in self._character_interests.get_interested_character_ids_for_ball(ball_id):
+            client_id = self._character_interests.get_client_id_for_character(character_id)
+            if client_id is not None:
+                if client_id in seen_clients:
+                    continue
+                seen_clients.add(client_id)
+            yield character_id
+
     def update_bubbles(self):
         """
         Send updates to clients about balls that have changed bubbles and
@@ -271,7 +286,6 @@ class ParkUpdateBatcher(object):
 
             # Now 'deletions' and 'additions' contain the actions for each user
             # Let's build that into the history
-            getter = self._character_interests.get_interested_character_ids_for_ball
 
             with Timer("destiny.net::parkupdatebatcher::update_bubbles::Deletions"):
                 for ball_id, dels in deletions_per_player.items():
@@ -280,10 +294,10 @@ class ParkUpdateBatcher(object):
                     if isinstance(dels, int):
                         deletions = deletions_per_bubble[dels]
                         if deletions:
-                            for character_id in getter(ball_id):
+                            for character_id in self._characters_for_bubble_delta(ball_id):
                                 self.add_to_character_history(character_id, deletions)
                     elif len(dels) > 0:
-                        for character_id in getter(ball_id):
+                        for character_id in self._characters_for_bubble_delta(ball_id):
                             self.add_to_character_history(
                                 character_id, (self._park.currentTime, ('RemoveBalls', (dels,)))
                             )
@@ -296,10 +310,10 @@ class ParkUpdateBatcher(object):
                     if isinstance(adds, int):
                         additions = add_actions_per_bubble.get(adds, [])
                         if additions:
-                            for character_id in getter(ball_id):
+                            for character_id in self._characters_for_bubble_delta(ball_id):
                                 self.add_to_character_history(character_id, additions)
                     elif len(adds) > 0:
-                        characters = getter(ball_id)
+                        characters = list(self._characters_for_bubble_delta(ball_id))
                         if characters:
                             # Collect up all the user actions, and add them to the history in a single packaged action
                             user_actions = [

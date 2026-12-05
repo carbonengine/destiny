@@ -1,0 +1,7 @@
+{
+  "channels": {
+    "gameplay": {
+      "argv": ["sh", "{suite}/gameplay/run-carbon.sh"]
+    }
+  }
+}

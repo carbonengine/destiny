@@ -1,0 +1,43 @@
+{
+  "target": "x86_64-unknown-linux-musl",
+  "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)\nbinary: rustc\ncommit-hash: 2d8144b7880597b6e6d3dfd63a9a9efae3f533d3\ncommit-date: 2026-07-07\nhost: x86_64-unknown-linux-gnu\nrelease: 1.97.0\nLLVM version: 22.1.6",
+  "flags": [
+    "-Ctarget-cpu=x86-64",
+    "-Clinker=rust-lld",
+    "-Clinker-flavor=ld.lld",
+    "-Clink-self-contained=yes",
+    "--remap-path-prefix=<repo>=/workspace",
+    "--remap-path-prefix=<cargo-home>=/cargo"
+  ],
+  "source": {
+    ".github/workflows/Cargo.lock": "7e4b9031f8be960b77a75e49d244e9ef49af6cb4c8eeb4225e477ef6d3d75d20",
+    ".github/workflows/Cargo.toml": "72d70974b9f88378103d763a2d588461685bda27f0d5ac9326417c2cad68d2d7",
+    ".github/workflows/rust-toolchain.toml": "87d238446ad549c0e8ba4449cfdb450631f2ef3ac5a59b97c8a30f344fb97b22",
+    ".github/workflows/src/acceptance.rs": "8bb2d6efb361d48477680a71a6c553cf12b95ad03f011f5f204f2c8aef0377a5",
+    ".github/workflows/src/bin/ci-acceptance.rs": "732641f2b88210b4ed2fdb677106623b9ebb44670f1db94a5d2f860fa05a53fd",
+    ".github/workflows/src/bin/ci-cluster.rs": "15c024194c76b11adb0e6c1396bedd2d9f5472c58e56053e6d2faacc48c2fbe1",
+    ".github/workflows/src/bin/ci-docs.rs": "ff2cf4b52bbc35eeb7a3981501623b50bb5a9962e1fe207dcf228567f34f4cb5",
+    ".github/workflows/src/bin/ci-package.rs": "c65532a1d66c3efc9a9e37a9762ca60e6926aacde95432dbca591f48753cef2c",
+    ".github/workflows/src/bin/ci-shadow.rs": "c79039cc19bbe7e5e8eddf0ee702ec705a11d1ba1eb5a72bdcfdf7fef425e612",
+    ".github/workflows/src/canary.rs": "71b6e7e2c23007b3dcd8be901768388eeefaf034c4afffa3ec9f2d9d10b8d823",
+    ".github/workflows/src/cluster.rs": "3d642413681a4dd1670975e1381c5f5132b1283d56f308b4af2b56a27ac8c48e",
+    ".github/workflows/src/docs.rs": "ef8165b1fa2283093ad7a19048c5a94a3e7b94534010f32a5b7b6e9902426792",
+    ".github/workflows/src/external.rs": "34b5730e502d0ab73f98db52cf194a4ae3d05736d1e1ad7501c1fca401693871",
+    ".github/workflows/src/github.rs": "8bb83ee13753209bb09863a8e08ca95bab6b12a37424e0c8a81284626e940765",
+    ".github/workflows/src/lib.rs": "e5158d27790d27b463675ad06e8ab97a5164d634b990203a3b756f8edae62239",
+    ".github/workflows/src/native_package.rs": "5875d33db2c21bbbea9263cff58b1e91182dd52d692a6dfde0f1a420bc5a8479",
+    ".github/workflows/src/provenance.rs": "268f490e0b30eb5e7666a0933f33e562a8478401a0b28865af6b63de70dafc3a",
+    ".github/workflows/src/shadow.rs": "251a89cc1e8520e72b33b350011769c2dfe5d712c82a31acbb21b41d82350c2e",
+    ".github/workflows/src/stage.rs": "849653bfe32d7d82f259d727c582fa1ca19f9a67ad568e6e65613dadce66b199",
+    ".github/workflows/tests/orchestration.rs": "56ddca7940d490e9ef9e364e1e43050b46701b971cdfc1f7425687380f34d147",
+    ".github/workflows/tests/release_controls.rs": "bf08f351da46534c446c9557770940554af5906aae81060799386fba905f0edb",
+    "tools/Install-RustWorkflows.ps1": "99912c94050eba0d10fe42bf4ae00dfbd12834ec1be8aafc61d12bb28515ceb7"
+  },
+  "executables": {
+    "ci-acceptance": "69e0d8823daee6a4f38851d6764ad3b2a366920764d76969e48f184751da68c3",
+    "ci-cluster": "5426dcec3df9a423f50e7bd6b8b243cc9aee338881301bb77b9d6f59809d087b",
+    "ci-docs": "eb0120c9eb55e9425233111f9d50cfb81d6db744ba5e82a57da5e3508db0a69e",
+    "ci-package": "7148f1d76075a96d410640a276db8e7c035d6da56ccc0b0c0aa937451f07cd06",
+    "ci-shadow": "0a167eca86857e3e456504592cd2c4ef3d1b6b721638f8ec3142f23fd712e5a2"
+  }
+}

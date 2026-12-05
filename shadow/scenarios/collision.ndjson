@@ -1,0 +1,7 @@
+{"format":"destiny-shadow","version":1,"kind":"scenario","name":"same-tick-massive-ball-collision"}
+{"op":"reset","solar_system_id":"43","tick_interval_ms":1000}
+{"op":"tick","commands":[{"authority":{"solarSystemId":"43","matchId":"shadow","epoch":"1"},"commandId":"AAAAAAAAAAAAAAAAAAAAAQ==","spawn":{"affinityKey":"migration","objectId":"541321","positionM":{"x":-20},"velocityMps":{"x":15},"isFree":true,"isMassive":true,"isInteractive":true,"massKg":13000000,"radiusM":5,"maxSpeedMps":100,"agility":0.9,"speedFraction":0.8}},{"authority":{"solarSystemId":"43","matchId":"shadow","epoch":"1"},"commandId":"AAAAAAAAAAAAAAAAAAAAAg==","spawn":{"affinityKey":"migration","objectId":"541322","positionM":{"x":20},"velocityMps":{"x":-15},"isFree":true,"isMassive":true,"isInteractive":true,"massKg":13000000,"radiusM":5,"maxSpeedMps":100,"agility":0.9,"speedFraction":0.8}},{"authority":{"solarSystemId":"43","matchId":"shadow","epoch":"1"},"commandId":"AAAAAAAAAAAAAAAAAAAAAw==","control":{"subject":{"ballId":"541321","generation":"1"},"gotoDirection":{"x":1}}},{"authority":{"solarSystemId":"43","matchId":"shadow","epoch":"1"},"commandId":"AAAAAAAAAAAAAAAAAAAABA==","control":{"subject":{"ballId":"541322","generation":"1"},"gotoDirection":{"x":-1}}}]}
+{"op":"tick","commands":[]}
+{"op":"tick","commands":[]}
+{"op":"tick","commands":[]}
+{"op":"tick","commands":[]}

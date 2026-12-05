@@ -36,13 +36,68 @@ class Ticker(BaseTicker):
         "RemoveGlobalBall": "_handle_remove_global_ball_action",
     }
 
-    def __init__(self, park, ball_info, actions, update_batcher):
+    def __init__(self, park, ball_info, actions, update_batcher, shadow_observer=None):
         super(Ticker, self).__init__(park, ball_info)
         self._actions = actions
         self._update_batcher = update_batcher
+        self._shadow_observer = None
+        if shadow_observer is not None:
+            self.attach_shadow_observer(shadow_observer)
         self.on_ball_cloaking = Signal()
         self.on_ball_uncloaking = Signal()
         self.on_set_ball_position = Signal()
+
+    def attach_shadow_observer(self, observer):
+        """Enable observation on one park before its first captured actions."""
+        self.detach_shadow_observer()
+        self._shadow_observer = observer
+        self._actions._shadow_native_call = self.shadow_native_call
+        self._update_batcher._shadow_post_tick = self.shadow_post_tick
+
+    def detach_shadow_observer(self):
+        """Stop observation when the host retires or replaces the capture."""
+        if self._shadow_observer is None:
+            return
+        self._notify_shadow("invalidate", "ticker detached before capture seal")
+        self._shadow_observer = None
+        self._actions._shadow_native_call = None
+        self._update_batcher._shadow_post_tick = None
+
+    def _notify_shadow(self, event, *args):
+        if self._shadow_observer is None:
+            return
+        try:
+            getattr(self._shadow_observer, event)(*args)
+        except Exception as error:
+            observer, self._shadow_observer = self._shadow_observer, None
+            self._actions._shadow_native_call = None
+            self._update_batcher._shadow_post_tick = None
+            try:
+                observer.invalidate(str(error))
+            except Exception:
+                logger.exception("Could not invalidate the Destiny shadow capture")
+            logger.warning("Disabled Destiny shadow capture: %s", error)
+
+    def shadow_native_call(self, action, native_method, *args):
+        """Call an immediate gameplay mutation through the observed park boundary."""
+        if self._shadow_observer is None:
+            return native_method(*args)
+        self._notify_shadow("before_action", action, args)
+        try:
+            result = native_method(*args)
+        except Exception:
+            self._notify_shadow("invalidate", "native action failed: " + action)
+            raise
+        self._notify_shadow("after_action", action, args, result)
+        return result
+
+    def shadow_post_tick(self):
+        """Observe the native result at the start of post-tick update delivery."""
+        self._notify_shadow("commit_tick")
+
+    def shadow_unobserved_mutation(self, reason):
+        """Invalidate an active capture if the host uses another mutation path."""
+        self._notify_shadow("invalidate", reason)
 
     def _get_parent_methods(self):
         if Ticker._parent_methods is None:
@@ -77,6 +132,7 @@ class Ticker(BaseTicker):
 
     def _post_update_bubbles(self):
         self._apply_history()
+        self._notify_shadow("prepare_tick")
 
     def _apply_history(self):
         with Timer("Ticker::_apply_history"):
@@ -111,15 +167,18 @@ class Ticker(BaseTicker):
                 if action == 'CloakBall':
                     continue  # Skip the cloaking bit in destiny until after we update bubbles
                 elif action in PARK_METHODS_THAT_GET_CALLED_DIRECTLY:
+                    self._notify_shadow("skipped_action", action, args)
                     continue  # RemoveBall gets called directly by gameplay server park.
                 parent_action_name = '_parent_' + action
                 if parent_action_name in self._get_parent_methods():
                     fn = getattr(self._park, parent_action_name)
                     try:
-                        fn(*args)
+                        self.shadow_native_call(action, fn, *args)
                     except Exception:
                         logger.exception("Bummer in park, fn %s args %s", action, args)
                         continue
+                else:
+                    self._notify_shadow("skipped_action", action, args)
 
     def _handle_cloak_ball_action(self, args, event, event_ball_id, local_args, stamp):
         ball_id = args[0]
@@ -127,7 +186,7 @@ class Ticker(BaseTicker):
             self.on_ball_cloaking(ball_id)
         event_bubble_id = local_args
         self._update_batcher.add_to_bubble_history(event_bubble_id, (stamp, event))
-        self._park.CloakBall(*args)
+        self.shadow_native_call("CloakBall", self._park.CloakBall, *args)
         return True
 
     def generate_add_balls_update(self, ball_id):
