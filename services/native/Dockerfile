@@ -40,6 +40,8 @@ RUN --mount=type=cache,target=/root/.cache/vcpkg/registries,sharing=locked \
     --mount=type=cache,target=/downloads,sharing=locked \
     VCPKG_DOWNLOADS=/downloads pwsh -NoLogo -NoProfile -File tools/Build-Destiny.ps1 -BuildDirectory /build/native -Jobs "$BUILD_JOBS"
 
+# ci-package uses this manifest to identify the repository root.
+COPY .github/workflows/Cargo.toml /src/.github/workflows/Cargo.toml
 # The launcher is freshly compiled by GitHub Actions, not trusted by a stored hash.
 COPY .github/workflows/target/x86_64-unknown-linux-musl/release/ci-package /usr/local/bin/ci-package
 RUN ci-package /build/native /opt/destiny-native \
