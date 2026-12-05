@@ -196,15 +196,22 @@ pub fn run(
         )));
     }
     let scratch = external::private_tempdir("destiny-acceptance-")?;
+    // Render the Pod even when the requested image matches the template.
+    let image_patch = json!([
+        {"op": "test", "path": "/spec/containers/0/name", "value": "probe"},
+        {"op": "replace", "path": "/spec/containers/0/image", "value": image},
+    ])
+    .to_string();
     let pod = external::output(
         "kubectl",
         &[
-            "set",
-            "image",
+            "patch",
             "--local",
+            "--type=json",
             "-f",
             "shadow/ci/acceptance-pod.yaml",
-            &format!("probe={image}"),
+            "--patch",
+            &image_patch,
             "-o",
             "json",
         ],
