@@ -11,7 +11,8 @@ jobs:
     timeout-minutes: 45
     env:
       DESTINY_SUSPEND_HASH_PROVENANCE: 'true'
-      RUSTFLAGS: '-Clinker=rust-lld -Clinker-flavor=ld.lld -Clink-self-contained=yes'
+      # Keep the host linker for native tests and build scripts.
+      CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_RUSTFLAGS: '-Clinker=rust-lld -Clinker-flavor=ld.lld -Clink-self-contained=yes'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
