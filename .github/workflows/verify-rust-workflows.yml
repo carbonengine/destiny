@@ -19,7 +19,7 @@ jobs:
       - name: Install Rust and musl target
         shell: pwsh
         run: |
-          rustup toolchain install 1.97.0 --profile minimal
+          rustup toolchain install 1.97.0 --profile minimal --component rustfmt
           if ($LASTEXITCODE -ne 0) { throw 'Rust installation failed.' }
           rustup target add x86_64-unknown-linux-musl --toolchain 1.97.0
           if ($LASTEXITCODE -ne 0) { throw 'Rust musl target install failed.' }
