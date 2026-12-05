@@ -634,16 +634,23 @@ pub fn probe(kubeconfig: &Path, namespace: &str, image: &str, report: &str) -> R
     }
     let scratch = external::private_tempdir("destiny-role-smoke-")?;
     let name = format!("destiny-role-smoke-{}", hex(&random_bytes::<8>()?));
+    // Unlike set image, a local JSON patch prints the Job even when the image is unchanged.
+    let image_patch = json!([
+        {"op": "test", "path": "/spec/template/spec/containers/0/name", "value": "smoke"},
+        {"op": "replace", "path": "/spec/template/spec/containers/0/image", "value": image},
+    ])
+    .to_string();
     let mut baseline: Value = serde_json::from_str(&kube_output(
         kubeconfig,
         namespace,
         &[
-            "set",
-            "image",
+            "patch",
             "--local",
+            "--type=json",
             "-f",
             "shadow/ci/cluster-smoke.yaml",
-            &format!("smoke={image}"),
+            "--patch",
+            &image_patch,
             "-o",
             "json",
         ],
