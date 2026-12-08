@@ -6,26 +6,20 @@
     },
     {
       "name": "carbon-blue",
-      "version>=": "6.2.0"
+      "version>=": "6.4.1"
     },
     {
       "name": "carbon-core",
-      "version>=": "3.1.0"
+      "version>=": "3.3.1"
     },
     {
       "name": "carbon-math",
-      "version>=": "1.2.1"
+      "version>=": "1.2.3"
     },
     {
       "name": "carbon-exefile-interpreter",
-      "version>=": "1.1.1",
+      "version>=": "1.2.0",
       "host": true
-    }
-  ],
-  "overrides": [
-    {
-      "name": "openssl",
-      "version": "1.1.1k#8"
     }
   ]
 }
