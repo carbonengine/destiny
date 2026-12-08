@@ -89,7 +89,8 @@ function(add_trinity_dev_debug_flags target)
         # Disable /GL and /LTCG for /ZI support
         set_target_properties(${target} PROPERTIES INTERPROCEDURAL_OPTIMIZATION_TRINITYDEV OFF)
         target_link_options(${target} PRIVATE "$<IF:$<CONFIG:TrinityDev>,/LTCG:OFF,>")
-    elseif(APPLE)
+    elseif(${CMAKE_CXX_COMPILER_ID} IN_LIST "AppleClang;Clang;GNU")
+        # -Og is recommended for AppleClang, Clang and GNU for edit-and-compile
         target_compile_options(${target} PRIVATE "$<IF:$<CONFIG:TrinityDev>,-Og,>")
     endif()
 endfunction()
