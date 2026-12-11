@@ -2351,7 +2351,7 @@ Vector3d Ballpark::ApproximateEllipsePointOfImpact(Ball* ball, BallLocation& bal
 			// of outward normal and shipDirection.  Store it in shipDirection
 			shipDirection.Cross( collision.normal ); // The normal actually points inwards.
 
-			const auto alpha = std::asinf( static_cast<float>(sinAlpha) );
+			const auto alpha = std::asin( static_cast<float>(sinAlpha) );
 			const auto rotMat = RotationMatrix( shipDirection.AsVector3(), alpha );
 
 			pointOfImpact = TransformCoord( pointOfImpact.AsVector3(), rotMat ) * ball->mRadius;
