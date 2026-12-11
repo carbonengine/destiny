@@ -2,7 +2,6 @@
 
 ccp_add_executable(DestinyTest)
 find_package(GTest REQUIRED)
-find_package(Tracy REQUIRED NO_CMAKE_PATH)
 set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 target_link_libraries(DestinyTest PRIVATE destinyStatic GTest::GTest GTest::Main)
 
@@ -27,6 +26,7 @@ if(APPLE)
 endif()
 
 if (WIN32)
+    find_package(Tracy REQUIRED NO_CMAKE_PATH)
     # Copy shared library dependencies to folder containing test executable.
     add_custom_command(TARGET DestinyTest POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
